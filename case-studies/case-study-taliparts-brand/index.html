@@ -41,7 +41,259 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
     <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
 
-    
+    <!-- Componentes visuais isolados (.tb-*) para Paleta, Monograma, Tipografia e Packaging -->
+    <style>
+        .tb-mono {
+            font-family: var(--font-mono, "JetBrains Mono", "Consolas", monospace);
+            font-variant-numeric: tabular-nums;
+        }
+
+        /* Monograma Strip */
+        .tb-monogram-strip {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin: 24px 0 32px;
+            padding: 20px 24px;
+            border-radius: var(--radius-md, 12px);
+            background: var(--bg-subtle, #f1f5f9);
+            border: 1px solid var(--border-color, #e2e8f0);
+        }
+        .tb-monogram-info {
+            max-width: 52ch;
+        }
+        .tb-monogram-kicker {
+            display: block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--brand-accent, #238f9c);
+            margin-bottom: 4px;
+        }
+        .tb-monogram-title {
+            margin: 0 0 6px;
+            font-size: 1.05rem;
+            font-weight: 700;
+            color: var(--text-primary, #0f172a);
+        }
+        .tb-monogram-desc {
+            margin: 0;
+            font-size: 0.92rem;
+            line-height: 1.5;
+            color: var(--text-secondary, #334155);
+        }
+        .tb-monogram-badges {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            flex-shrink: 0;
+        }
+
+        /* Paleta de 5 Cores */
+        .tb-palette-grid {
+            display: grid;
+            grid-template-columns: repeat(5, minmax(0, 1fr));
+            gap: 14px;
+            margin: 18px 0 16px;
+        }
+        .tb-swatch {
+            border-radius: 10px;
+            overflow: hidden;
+            background: var(--bg-surface, #ffffff);
+            border: 1px solid var(--border-color, #e2e8f0);
+            display: flex;
+            flex-direction: column;
+        }
+        .tb-swatch--primary {
+            border-color: #238F9C;
+        }
+        .tb-swatch__chip {
+            height: 76px;
+            padding: 8px 10px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: space-between;
+            gap: 6px;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+        .tb-swatch__body {
+            padding: 12px;
+            display: flex;
+            flex-direction: column;
+            gap: 3px;
+        }
+        .tb-swatch__name {
+            font-size: 0.94rem;
+            font-weight: 700;
+            color: var(--text-primary, #0f172a);
+            margin-bottom: 2px;
+        }
+        .tb-swatch__meta {
+            font-size: 0.78rem;
+            line-height: 1.4;
+            color: var(--text-secondary, #334155);
+        }
+
+        /* Barra de Proporção 60/25/15 */
+        .tb-proportion {
+            padding: 16px 20px;
+            border-radius: 10px;
+            background: var(--bg-subtle, #f1f5f9);
+            border: 1px solid var(--border-color, #e2e8f0);
+            margin-bottom: 28px;
+        }
+        .tb-proportion__bar {
+            display: flex;
+            height: 14px;
+            border-radius: 999px;
+            overflow: hidden;
+            border: 1px solid var(--border-color, #cbd5e1);
+            margin: 8px 0;
+        }
+        .tb-proportion__legend {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 8px 16px;
+            font-size: 0.84rem;
+            color: var(--text-secondary, #334155);
+        }
+
+        /* Espécime Tipográfico 2 Colunas */
+        .tb-type-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 20px;
+            margin: 16px 0 8px;
+        }
+        .tb-type-card {
+            padding: 20px;
+            border-radius: 10px;
+            background: var(--bg-surface, #ffffff);
+            border: 1px solid var(--border-color, #e2e8f0);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            gap: 10px;
+        }
+        .tb-type-sample {
+            font-size: 1.55rem;
+            font-weight: 800;
+            line-height: 1.15;
+            color: var(--text-primary, #0f172a);
+        }
+        .tb-type-chars {
+            padding-top: 10px;
+            border-top: 1px solid var(--border-color, #e2e8f0);
+            font-size: 0.84rem;
+            color: var(--text-muted, #475569);
+            line-height: 1.5;
+        }
+
+        /* Mockup da Etiqueta de Inspeção 12V DC */
+        .tb-label-mockup {
+            background: #ffffff;
+            color: #0f172a;
+            border: 2px solid #0f172a;
+            border-radius: 8px;
+            padding: 16px 18px;
+            font-family: var(--font-sans, "Source Sans 3", sans-serif);
+        }
+        .tb-label-head {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            padding-bottom: 10px;
+            border-bottom: 1.5px solid #0f172a;
+        }
+        .tb-label-alert {
+            background: #b91c1c;
+            color: #ffffff;
+            font-weight: 800;
+            font-size: 0.92rem;
+            letter-spacing: 0.08em;
+            text-align: center;
+            padding: 7px 10px;
+            border-radius: 4px;
+            margin: 10px 0;
+        }
+        .tb-label-row {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 7px 0;
+            border-bottom: 1px dashed #cbd5e1;
+            font-size: 0.86rem;
+            line-height: 1.4;
+            color: #1e293b;
+        }
+        .tb-label-row:last-of-type {
+            border-bottom: none;
+        }
+        .tb-label-box {
+            width: 14px;
+            height: 14px;
+            border: 1.5px solid #0f172a;
+            border-radius: 3px;
+            flex-shrink: 0;
+            margin-top: 2px;
+        }
+        .tb-label-foot {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin-top: 10px;
+            padding-top: 8px;
+            border-top: 1.5px solid #0f172a;
+            font-size: 0.76rem;
+            color: #0f172a;
+        }
+
+        /* Dark Mode */
+        [data-theme="dark"] .tb-monogram-strip,
+        [data-theme="dark"] .tb-proportion {
+            background: rgba(255, 255, 255, 0.035);
+            border-color: rgba(255, 255, 255, 0.12);
+        }
+        [data-theme="dark"] .tb-swatch,
+        [data-theme="dark"] .tb-type-card {
+            background: rgba(255, 255, 255, 0.025);
+            border-color: rgba(255, 255, 255, 0.12);
+        }
+        [data-theme="dark"] .tb-swatch--primary {
+            border-color: #2eaec0;
+        }
+        [data-theme="dark"] .tb-type-chars {
+            border-top-color: rgba(255, 255, 255, 0.12);
+        }
+
+        /* Responsividade */
+        @media (max-width: 960px) {
+            .tb-palette-grid {
+                grid-template-columns: repeat(3, minmax(0, 1fr));
+            }
+        }
+        @media (max-width: 720px) {
+            .tb-palette-grid {
+                grid-template-columns: repeat(2, minmax(0, 1fr));
+            }
+            .tb-type-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        @media (max-width: 480px) {
+            .tb-palette-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
 
     <!-- Schema.org structured data -->
     <script type="application/ld+json">
@@ -57,7 +309,7 @@
         "jobTitle": "Brand Designer, Visual Identity System & Industrial Packaging"
       },
       "datePublished": "2023-01-01",
-      "dateModified": "2026-11-19",
+      "dateModified": "2026-11-30",
       "image": "https://tarcisiobispo.github.io/portfolio/images/taliparts/brandbook_preview.png",
       "url": "https://tarcisiobispo.github.io/portfolio/case-studies/case-study-taliparts-brand/",
       "about": {
@@ -72,8 +324,7 @@
 </head>
 <body data-case="taliparts-brand">
     <a class="skip-link" href="#conteudo">Pular para conteúdo</a>
-    <!-- Skip link de acessibilidade -->
-<!-- Navegação Superior Oficial do Portfólio -->
+    <!-- Navegação Superior Oficial do Portfólio -->
     <nav class="site-nav site-nav--light" role="navigation" aria-label="Navegação principal">
         <div class="site-nav__inner">
             <a href="../../" class="site-nav__brand">Tarcisio Bispo de Araujo</a>
@@ -220,7 +471,7 @@
                     </div>
                 </section>
 
-                <!-- MÓDULO 02: WORDMARK INTERATIVO, PALETA & TIPOGRAFIA -->
+                <!-- MÓDULO 02: WORDMARK INTERATIVO, MONOGRAMA, PALETA & TIPOGRAFIA -->
                 <section class="ce-section" id="wordmark-sistema">
                     <h2><span class="underline-text">02. Malha modular 4,44:1, sistema cromático e tipografia técnica</span></h2>
                     <p class="case-study-text ce-prose">
@@ -229,85 +480,215 @@
 
                     <div class="ce-stage">
                         <div class="wordmark-showcase-box">
-<div class="wordmark-showcase-head">
-<div class="wordmark-showcase-title">
-<svg aria-hidden="true" fill="none" height="18" stroke="#238f9c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
-<polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
-<polyline points="2 17 12 22 22 17"></polyline>
-<polyline points="2 12 12 17 22 12"></polyline>
-</svg>
-<span>LOGOTIPO OFICIAL: WORDMARK TALIPARTS (LETTERING INDUSTRIAL PURO)</span>
-</div>
-<span class="case-meta-tag case-meta-tag--teal">VETOR PRIMÁRIO • RAZÃO 4,44 : 1</span>
-</div>
-<div class="wordmark-display-area" id="wordmark-canvas">
-<div class="wordmark-svg-container">
-<!-- Vetor SVG Real do Wordmark TALIPARTS com Camada de Malha Construtiva Técnica -->
-<svg aria-label="Logotipo oficial Wordmark TALIPARTS em vetor puro" id="talipartsWordmarkSvg" role="img" viewbox="820 268 710 254" xmlns="http://www.w3.org/2000/svg">
-<!-- Camada de Malha Construtiva (Oculta por padrão, ativada via botão) -->
-<g class="is-hidden" id="blueprintGridLayer">
-<!-- Área de Não Interferência 2X (34,4u ao redor de 609x137) -->
-<rect fill="none" height="205.9" stroke="#0284c7" stroke-dasharray="6,4" stroke-width="1.2" width="677.8" x="835.6" y="295.6"></rect>
-<!-- Caixa Limite do Wordmark (609u x 137u) -->
-<rect fill="rgba(56, 189, 248, 0.06)" height="137.1" stroke="#38bdf8" stroke-width="1.2" width="609" x="870" y="330"></rect>
-<!-- Linha Central Horizontal -->
-<line stroke="#38bdf8" stroke-dasharray="3,3" stroke-width="0.8" x1="845" x2="1504" y1="398.5" y2="398.5"></line>
-<!-- Indicador do Módulo X (Haste do I = 17,2u) -->
-<rect fill="#0284c7" height="15" rx="2" width="17.2" x="1098.8" y="310"></rect>
-<text fill="#ffffff" font-family="monospace" font-size="9" font-weight="bold" text-anchor="middle" x="1107.4" y="321.5">X</text>
-<!-- Cotas Técnicas -->
-<text fill="#0284c7" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle" x="1174.5" y="287">LARGURA TOTAL: 609u (RAZÃO 4,44 : 1) • MARGEM DE SEGURANÇA 2X (34,4u)</text>
-<text fill="#0284c7" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle" x="1174.5" y="516">CAP-HEIGHT: 137,1u • HASTE PADRÃO X (17,2u) • PROPORÇÃO INDUSTRIAL</text>
-</g>
-<!-- Grupo Principal do Lettering Oficial TALIPARTS (Vetor Original dos Brand Assets) -->
-<g fill="#238F9C" id="wordmarkPaths" transform="translate(-7.65,-9.24)">
-<path d="M 898.16,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z" id="path1"></path>
-<path d="m 941.59,474.58 25.2,-134.38 h 17.87 l 25,134.38 h -16.6 l -4.79,-29.59 h -24.8 l -5.27,29.59 H 941.6 Z M 966,428.97 h 19.24 l -9.38,-55.96 h -0.49 l -9.38,55.96 z" id="path2"></path>
-<path d="M 1029.84,474.58 V 340.99 h 17.19 v 117.58 h 33.01 v 16.02 h -50.2 z" id="path3"></path>
-<path d="M 1098.85,474.58 V 340.99 h 17.19 v 133.59 z" id="path4"></path>
-<path d="M 1146.67,474.58 V 340.99 h 18.16 c 12.3,0 22.09,3.29 29.35,9.86 7.26,6.58 10.89,15.62 10.89,27.15 0,11.53 -3.35,21.06 -10.06,27.83 -6.71,6.77 -15.89,10.16 -27.54,10.16 h -3.61 v 58.59 z m 17.19,-74.61 h 3.03 c 14,0 21,-7.65 21,-22.95 0,-13.74 -8.01,-20.41 -24.02,-20.02 v 42.97 z" id="path5"></path>
-<path d="m 1212.65,474.58 25.2,-134.38 h 17.87 l 25,134.38 h -16.6 l -4.79,-29.59 h -24.8 l -5.27,29.59 h -16.6 z m 24.41,-45.61 h 19.24 l -9.38,-55.96 h -0.49 l -9.38,55.96 z" id="path6"></path>
-<path d="M 1300.9,474.58 V 340.99 h 14.36 c 11.46,0 20.2,3.37 26.22,10.11 6.02,6.74 9.03,15.71 9.03,26.9 0,12.7 -4.62,22.23 -13.87,28.61 7.16,5.08 13.25,18.59 18.26,40.53 l 6.15,27.44 h -18.01 l -5.17,-23.05 c -3.69,-16.15 -6.9,-26.42 -9.63,-30.81 -2.73,-4.39 -6.12,-6.36 -10.16,-5.91 v 59.77 h -17.19 z m 17.19,-75.78 h 0.78 c 9.63,0 14.45,-6.74 14.45,-20.21 0,-14.32 -5.08,-21.52 -15.23,-21.58 v 41.8 z" id="path7"></path>
-<path d="M 1388.66,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z" id="path8"></path>
-<path d="M 1442.15,471.17 V 453.4 c 5.14,4.88 10.12,7.32 14.94,7.32 3.58,0 6.64,-1.26 9.18,-3.78 2.54,-2.52 3.81,-5.56 3.81,-9.11 0,-3.06 -0.72,-6.77 -2.15,-11.13 -1.43,-4.36 -5.29,-12.42 -11.57,-24.17 -6.28,-11.75 -10.37,-20.65 -12.26,-26.71 -1.89,-6.05 -2.83,-11.39 -2.83,-16.02 0,-8.98 2.55,-16.32 7.67,-22.02 5.11,-5.7 11.64,-8.54 19.58,-8.54 4.49,0 9.28,1.17 14.36,3.52 v 16.21 c -4.69,-2.73 -8.69,-4.1 -12.01,-4.1 -8.66,0 -12.99,4.23 -12.99,12.7 0,3.12 0.73,6.88 2.2,11.28 1.47,4.4 5.34,12.4 11.62,24.02 6.28,11.62 10.35,20.48 12.21,26.56 1.86,6.09 2.78,11.47 2.78,16.16 0,9.12 -2.56,16.52 -7.67,22.22 -5.11,5.7 -11.74,8.54 -19.87,8.54 -5.86,0 -11.52,-1.73 -16.99,-5.18 z" id="path9"></path>
-</g>
-</svg>
-</div>
-</div>
-<div class="wordmark-controls">
-<span class="wordmark-controls-label">Superfícies Homologadas:</span>
-<button class="wordmark-theme-btn active" data-bg="#f8fafc" data-border="#e2e8f0" data-fill="#238F9C" type="button">
-<span class="wordmark-theme-dot wordmark-theme-dot--teal"></span>
-<span>Azul Petróleo / Claro</span>
-</button>
-<button class="wordmark-theme-btn" data-bg="#575756" data-border="#3f3f3e" data-fill="#FFFFFF" type="button">
-<span class="wordmark-theme-dot wordmark-theme-dot--graphite"></span>
-<span>Grafite Chassi / Branco</span>
-</button>
-<button class="wordmark-theme-btn" data-bg="#238f9c" data-border="#1b6f7a" data-fill="#FFFFFF" type="button">
-<span class="wordmark-theme-dot wordmark-theme-dot--teal"></span>
-<span>Azul Petróleo / Branco</span>
-</button>
-<button class="wordmark-theme-btn" data-bg="#ffffff" data-border="#cbd5e1" data-fill="#0F172A" type="button">
-<span class="wordmark-theme-dot wordmark-theme-dot--black"></span>
-<span>Monocromático Preto</span>
-</button>
-<button class="wordmark-grid-toggle" id="toggleBlueprintBtn" type="button">
-<svg fill="none" height="14" stroke="currentColor" stroke-width="2.2" viewbox="0 0 24 24" width="14"><rect height="18" rx="2" width="18" x="3" y="3"></rect><line x1="3" x2="21" y1="9" y2="9"></line><line x1="3" x2="21" y1="15" y2="15"></line><line x1="9" x2="9" y1="3" y2="21"></line><line x1="15" x2="15" y1="3" y2="21"></line></svg>
-<span>Exibir Malha Construtiva (4,44:1)</span>
-</button>
-</div>
-</div>
+                            <div class="wordmark-showcase-head">
+                                <div class="wordmark-showcase-title">
+                                    <svg aria-hidden="true" fill="none" height="18" stroke="#238f9c" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                                        <polygon points="12 2 2 7 12 12 22 7 12 2"></polygon>
+                                        <polyline points="2 17 12 22 22 17"></polyline>
+                                        <polyline points="2 12 12 17 22 12"></polyline>
+                                    </svg>
+                                    <span>LOGOTIPO OFICIAL: WORDMARK TALIPARTS (LETTERING INDUSTRIAL PURO)</span>
+                                </div>
+                                <span class="case-meta-tag case-meta-tag--teal">VETOR PRIMÁRIO • RAZÃO 4,44 : 1</span>
+                            </div>
+                            <div class="wordmark-display-area" id="wordmark-canvas">
+                                <div class="wordmark-svg-container">
+                                    <!-- Vetor SVG Real do Wordmark TALIPARTS com Camada de Malha Construtiva Técnica -->
+                                    <svg aria-label="Logotipo oficial Wordmark TALIPARTS em vetor puro" id="talipartsWordmarkSvg" role="img" viewBox="820 268 710 254" xmlns="http://www.w3.org/2000/svg">
+                                        <!-- Camada de Malha Construtiva (Oculta por padrão, ativada via botão) -->
+                                        <g class="is-hidden" id="blueprintGridLayer">
+                                            <!-- Área de Não Interferência 2X (34,4u ao redor de 609x137) -->
+                                            <rect fill="none" height="205.9" stroke="#0284c7" stroke-dasharray="6,4" stroke-width="1.2" width="677.8" x="835.6" y="295.6"></rect>
+                                            <!-- Caixa Limite do Wordmark (609u x 137u) -->
+                                            <rect fill="rgba(56, 189, 248, 0.06)" height="137.1" stroke="#38bdf8" stroke-width="1.2" width="609" x="870" y="330"></rect>
+                                            <!-- Linha Central Horizontal -->
+                                            <line stroke="#38bdf8" stroke-dasharray="3,3" stroke-width="0.8" x1="845" x2="1504" y1="398.5" y2="398.5"></line>
+                                            <!-- Indicador do Módulo X (Haste do I = 17,2u) -->
+                                            <rect fill="#0284c7" height="15" rx="2" width="17.2" x="1098.8" y="310"></rect>
+                                            <text fill="#ffffff" font-family="monospace" font-size="9" font-weight="bold" text-anchor="middle" x="1107.4" y="321.5">X</text>
+                                            <!-- Cotas Técnicas -->
+                                            <text fill="#0284c7" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle" x="1174.5" y="287">LARGURA TOTAL: 609u (RAZÃO 4,44 : 1) • MARGEM DE SEGURANÇA 2X (34,4u)</text>
+                                            <text fill="#0284c7" font-family="monospace" font-size="11" font-weight="bold" text-anchor="middle" x="1174.5" y="516">CAP-HEIGHT: 137,1u • HASTE PADRÃO X (17,2u) • PROPORÇÃO INDUSTRIAL</text>
+                                        </g>
+                                        <!-- Grupo Principal do Lettering Oficial TALIPARTS (Vetor Original dos Brand Assets) -->
+                                        <g fill="#238F9C" id="wordmarkPaths" transform="translate(-7.65,-9.24)">
+                                            <path d="M 898.16,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z" id="path1"></path>
+                                            <path d="m 941.59,474.58 25.2,-134.38 h 17.87 l 25,134.38 h -16.6 l -4.79,-29.59 h -24.8 l -5.27,29.59 H 941.6 Z M 966,428.97 h 19.24 l -9.38,-55.96 h -0.49 l -9.38,55.96 z" id="path2"></path>
+                                            <path d="M 1029.84,474.58 V 340.99 h 17.19 v 117.58 h 33.01 v 16.02 h -50.2 z" id="path3"></path>
+                                            <path d="M 1098.85,474.58 V 340.99 h 17.19 v 133.59 z" id="path4"></path>
+                                            <path d="M 1146.67,474.58 V 340.99 h 18.16 c 12.3,0 22.09,3.29 29.35,9.86 7.26,6.58 10.89,15.62 10.89,27.15 0,11.53 -3.35,21.06 -10.06,27.83 -6.71,6.77 -15.89,10.16 -27.54,10.16 h -3.61 v 58.59 z m 17.19,-74.61 h 3.03 c 14,0 21,-7.65 21,-22.95 0,-13.74 -8.01,-20.41 -24.02,-20.02 v 42.97 z" id="path5"></path>
+                                            <path d="m 1212.65,474.58 25.2,-134.38 h 17.87 l 25,134.38 h -16.6 l -4.79,-29.59 h -24.8 l -5.27,29.59 h -16.6 z m 24.41,-45.61 h 19.24 l -9.38,-55.96 h -0.49 l -9.38,55.96 z" id="path6"></path>
+                                            <path d="M 1300.9,474.58 V 340.99 h 14.36 c 11.46,0 20.2,3.37 26.22,10.11 6.02,6.74 9.03,15.71 9.03,26.9 0,12.7 -4.62,22.23 -13.87,28.61 7.16,5.08 13.25,18.59 18.26,40.53 l 6.15,27.44 h -18.01 l -5.17,-23.05 c -3.69,-16.15 -6.9,-26.42 -9.63,-30.81 -2.73,-4.39 -6.12,-6.36 -10.16,-5.91 v 59.77 h -17.19 z m 17.19,-75.78 h 0.78 c 9.63,0 14.45,-6.74 14.45,-20.21 0,-14.32 -5.08,-21.52 -15.23,-21.58 v 41.8 z" id="path7"></path>
+                                            <path d="M 1388.66,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z" id="path8"></path>
+                                            <path d="M 1442.15,471.17 V 453.4 c 5.14,4.88 10.12,7.32 14.94,7.32 3.58,0 6.64,-1.26 9.18,-3.78 2.54,-2.52 3.81,-5.56 3.81,-9.11 0,-3.06 -0.72,-6.77 -2.15,-11.13 -1.43,-4.36 -5.29,-12.42 -11.57,-24.17 -6.28,-11.75 -10.37,-20.65 -12.26,-26.71 -1.89,-6.05 -2.83,-11.39 -2.83,-16.02 0,-8.98 2.55,-16.32 7.67,-22.02 5.11,-5.7 11.64,-8.54 19.58,-8.54 4.49,0 9.28,1.17 14.36,3.52 v 16.21 c -4.69,-2.73 -8.69,-4.1 -12.01,-4.1 -8.66,0 -12.99,4.23 -12.99,12.7 0,3.12 0.73,6.88 2.2,11.28 1.47,4.4 5.34,12.4 11.62,24.02 6.28,11.62 10.35,20.48 12.21,26.56 1.86,6.09 2.78,11.47 2.78,16.16 0,9.12 -2.56,16.52 -7.67,22.22 -5.11,5.7 -11.74,8.54 -19.87,8.54 -5.86,0 -11.52,-1.73 -16.99,-5.18 z" id="path9"></path>
+                                        </g>
+                                    </svg>
+                                </div>
+                            </div>
+                            <div class="wordmark-controls">
+                                <span class="wordmark-controls-label">Superfícies Homologadas:</span>
+                                <button class="wordmark-theme-btn active" data-bg="#f8fafc" data-border="#e2e8f0" data-fill="#238F9C" type="button">
+                                    <span class="wordmark-theme-dot wordmark-theme-dot--teal"></span>
+                                    <span>Azul Petróleo / Claro</span>
+                                </button>
+                                <button class="wordmark-theme-btn" data-bg="#575756" data-border="#3f3f3e" data-fill="#FFFFFF" type="button">
+                                    <span class="wordmark-theme-dot wordmark-theme-dot--graphite"></span>
+                                    <span>Grafite Chassi / Branco</span>
+                                </button>
+                                <button class="wordmark-theme-btn" data-bg="#238f9c" data-border="#1b6f7a" data-fill="#FFFFFF" type="button">
+                                    <span class="wordmark-theme-dot wordmark-theme-dot--teal"></span>
+                                    <span>Azul Petróleo / Branco</span>
+                                </button>
+                                <button class="wordmark-theme-btn" data-bg="#ffffff" data-border="#cbd5e1" data-fill="#0F172A" type="button">
+                                    <span class="wordmark-theme-dot wordmark-theme-dot--black"></span>
+                                    <span>Monocromático Preto</span>
+                                </button>
+                                <button class="wordmark-grid-toggle" id="toggleBlueprintBtn" type="button">
+                                    <svg fill="none" height="14" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24" width="14"><rect height="18" rx="2" width="18" x="3" y="3"></rect><line x1="3" x2="21" y1="9" y2="9"></line><line x1="3" x2="21" y1="15" y2="15"></line><line x1="9" x2="9" y1="3" y2="21"></line><line x1="15" x2="15" y1="3" y2="21"></line></svg>
+                                    <span>Exibir Malha Construtiva (4,44:1)</span>
+                                </button>
+                            </div>
+                        </div>
                     </div>
 
-                    <div class="ce-prose">
-                        <h3 class="case-study-subheading">Sistema cromático (Digital + Pantone) e tipografia</h3>
-                        <ul class="process-list">
-                            <li><span class="token-swatch swatch--taliparts-teal" aria-hidden="true"></span><strong>Azul Petróleo / Teal Industrial (<code>#238F9C</code> • Pantone 7710 C):</strong> cor primária unindo precisão eletrônica e sobriedade técnica.</li>
-                            <li><span class="token-swatch swatch--taliparts-graphite" aria-hidden="true"></span><strong>Grafite Chassi (<code>#575756</code> • Cool Gray 11 C):</strong> contraste mecânico para títulos, fichas técnicas e usinagem.</li>
-                            <li><span class="token-swatch swatch--taliparts-gray" aria-hidden="true"></span><strong>Cinza Mecânico (<code>#F3F4F5</code>):</strong> superfície neutra para cards, pranchas e catálogo.</li>
-                            <li><strong>Tipografia oficial:</strong> <code>Segoe UI / Inter</code> para máxima legibilidade em UI e fichas; <code>Bahnschrift / Consolas</code> para SKUs, códigos Anatel e cotas técnicas.</li>
-                        </ul>
+                    <!-- Monograma para Microespaços (< 96 px) -->
+                    <div class="tb-monogram-strip" aria-label="Versão reduzida em monograma para microespaços">
+                        <div class="tb-monogram-info">
+                            <span class="tb-monogram-kicker">Versão Reduzida • Gatilho &lt; 96 px ou &lt; 28 mm</span>
+                            <h3 class="tb-monogram-title">Monograma para Microespaços</h3>
+                            <p class="tb-monogram-desc">Extraído diretamente da geometria da letra "T" do Wordmark oficial, assegurando reconhecimento imediato em favicons, avatares de 32 px e selos compactos de embalagem.</p>
+                        </div>
+                        <div class="tb-monogram-badges" role="img" aria-label="Três versões homologadas do monograma TALIPARTS em Azul Petróleo, Slate Industrial e Grafite Chassi">
+                            <svg width="56" height="56" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <rect x="0" y="0" width="100" height="100" rx="16" fill="#238F9C"></rect>
+                                <g fill="#FFFFFF" transform="translate(50, 50) scale(0.46) translate(-906.75, -407.78)">
+                                    <path d="M 898.16,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z"></path>
+                                </g>
+                            </svg>
+                            <svg width="56" height="56" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <rect x="0" y="0" width="100" height="100" rx="16" fill="#0F172A"></rect>
+                                <g fill="#FFFFFF" transform="translate(50, 50) scale(0.46) translate(-906.75, -407.78)">
+                                    <path d="M 898.16,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z"></path>
+                                </g>
+                            </svg>
+                            <svg width="56" height="56" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                <rect x="0" y="0" width="100" height="100" rx="16" fill="#575756"></rect>
+                                <g fill="#FFFFFF" transform="translate(50, 50) scale(0.46) translate(-906.75, -407.78)">
+                                    <path d="M 898.16,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z"></path>
+                                </g>
+                            </svg>
+                        </div>
+                    </div>
+
+                    <!-- Sistema Cromático Oficial (5 Tokens) -->
+                    <h3 class="case-study-subheading">Sistema cromático oficial (HEX, CMYK &amp; Pantone)</h3>
+                    <div class="tb-palette-grid" aria-label="Paleta oficial de 5 cores da TALIPARTS">
+                        <div class="tb-swatch tb-swatch--primary">
+                            <div class="tb-swatch__chip" style="background:#238F9C; color:#FFFFFF;">
+                                <span>Primária</span>
+                                <span class="tb-mono">7710 C</span>
+                            </div>
+                            <div class="tb-swatch__body">
+                                <span class="tb-swatch__name">Azul Petróleo</span>
+                                <span class="tb-swatch__meta tb-mono">HEX #238F9C</span>
+                                <span class="tb-swatch__meta tb-mono">CMYK 78 8 0 39</span>
+                                <span class="tb-swatch__meta">Pantone 7710 C</span>
+                            </div>
+                        </div>
+
+                        <div class="tb-swatch">
+                            <div class="tb-swatch__chip" style="background:#575756; color:#FFFFFF;">
+                                <span>Suporte</span>
+                                <span class="tb-mono">CG 11 C</span>
+                            </div>
+                            <div class="tb-swatch__body">
+                                <span class="tb-swatch__name">Grafite Chassi</span>
+                                <span class="tb-swatch__meta tb-mono">HEX #575756</span>
+                                <span class="tb-swatch__meta tb-mono">CMYK 0 0 1 66</span>
+                                <span class="tb-swatch__meta">Cool Gray 11 C</span>
+                            </div>
+                        </div>
+
+                        <div class="tb-swatch">
+                            <div class="tb-swatch__chip" style="background:#0F172A; color:#FFFFFF;">
+                                <span>Contraste</span>
+                                <span class="tb-mono">532 C</span>
+                            </div>
+                            <div class="tb-swatch__body">
+                                <span class="tb-swatch__name">Slate Industrial</span>
+                                <span class="tb-swatch__meta tb-mono">HEX #0F172A</span>
+                                <span class="tb-swatch__meta tb-mono">CMYK 64 45 0 84</span>
+                                <span class="tb-swatch__meta">Pantone 532 C</span>
+                            </div>
+                        </div>
+
+                        <div class="tb-swatch">
+                            <div class="tb-swatch__chip" style="background:#F3F4F5; color:#334155; border-bottom:1px solid #E2E8F0;">
+                                <span>Superfície</span>
+                                <span class="tb-mono">UI</span>
+                            </div>
+                            <div class="tb-swatch__body">
+                                <span class="tb-swatch__name">Cinza Mecânico</span>
+                                <span class="tb-swatch__meta tb-mono">HEX #F3F4F5</span>
+                                <span class="tb-swatch__meta tb-mono">CMYK 1 0 0 4</span>
+                                <span class="tb-swatch__meta">Cards e catálogo</span>
+                            </div>
+                        </div>
+
+                        <div class="tb-swatch">
+                            <div class="tb-swatch__chip" style="background:#F8FAFC; color:#334155; border-bottom:1px solid #E2E8F0;">
+                                <span>Fundo Base</span>
+                                <span class="tb-mono">CG 1 C</span>
+                            </div>
+                            <div class="tb-swatch__body">
+                                <span class="tb-swatch__name">Branco Lab.</span>
+                                <span class="tb-swatch__meta tb-mono">HEX #F8FAFC</span>
+                                <span class="tb-swatch__meta tb-mono">CMYK 2 1 0 1</span>
+                                <span class="tb-swatch__meta">Cool Gray 1 C</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="tb-proportion">
+                        <span class="tb-monogram-kicker">Proporção de Uso Recomendada</span>
+                        <div class="tb-proportion__bar" aria-hidden="true">
+                            <div style="width:60%; background:#F8FAFC; border-right:1px solid #CBD5E1;"></div>
+                            <div style="width:25%; background:#575756;"></div>
+                            <div style="width:15%; background:#238F9C;"></div>
+                        </div>
+                        <div class="tb-proportion__legend">
+                            <span><strong>60%</strong> Neutros claros (#F8FAFC / #F3F4F5)</span>
+                            <span><strong>25%</strong> Grafite Chassi &amp; Slate Industrial</span>
+                            <span><strong>15%</strong> Azul Petróleo (#238F9C) em marca e destaques</span>
+                        </div>
+                    </div>
+
+                    <!-- Tipografia & Espécime Técnico -->
+                    <h3 class="case-study-subheading">Tipografia técnica de suporte</h3>
+                    <div class="tb-type-grid">
+                        <div class="tb-type-card">
+                            <div>
+                                <span class="tb-monogram-kicker">Interface, Fichas &amp; Pós-Venda</span>
+                                <div class="tb-type-sample">Segoe UI / Inter</div>
+                                <p class="tb-monogram-desc" style="margin-top:6px;">Máxima legibilidade em telas mobile, fichas de produto e orientações técnicas para oficinas instaladoras.</p>
+                            </div>
+                            <div class="tb-type-chars">
+                                Aa Bb Cc Dd Ee Ff Gg Hh Ii Jj Kk Ll Mm Nn Oo Pp Qq Rr Ss Tt Uu Vv Ww Xx Yy Zz<br>
+                                <strong>Pesos:</strong> Regular 400 • SemiBold 600 • Bold 700
+                            </div>
+                        </div>
+
+                        <div class="tb-type-card">
+                            <div>
+                                <span class="tb-monogram-kicker">Tabelas Numéricas, SKUs &amp; Normas ISO</span>
+                                <div class="tb-type-sample tb-mono">Bahnschrift / Consolas</div>
+                                <p class="tb-monogram-desc" style="margin-top:6px;">Alinhamento tabular preciso para códigos Anatel, medidas <strong>ISO 7736</strong> e pinagem <strong>ISO 10487</strong>.</p>
+                            </div>
+                            <div class="tb-type-chars tb-mono">
+                                1-DIN: 178 × 50 mm • 2-DIN: 178 × 100 mm<br>
+                                Conector ISO 16 vias • EXCLUSIVO 12V DC • 10A
+                            </div>
+                        </div>
                     </div>
                 </section>
 
@@ -328,6 +709,100 @@
                             <p class="ce-strip__desc">Selo com checklist de bancada (teste de áudio, chicote ISO 10487 conferido e fusível 10A validado) elevando a segurança percebida no recebimento.</p>
                         </div>
                     </div>
+
+                    <!-- Prova Visual de Packaging: Esquema da Caixa + Mockup da Etiqueta -->
+                    <div class="ce-gallery-2" aria-label="Pranchas visuais do sistema de embalagens e etiqueta de inspeção">
+                        <figure>
+                            <div style="background:#f8fafc; border-radius:6px; padding:12px;">
+                                <svg viewBox="-12 0 578 286" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Esquema estrutural da caixa kraft onda dupla B/C com fita gomada de nylon e serigrafia em 1 cor">
+                                    <defs>
+                                        <pattern id="packNylonMesh" width="12" height="12" patternUnits="userSpaceOnUse">
+                                            <path d="M 0 6 L 12 6 M 6 0 L 6 12 M 0 0 L 12 12 M 12 0 L 0 12" stroke="#1E293B" stroke-opacity="0.22" stroke-width="0.9" fill="none"></path>
+                                        </pattern>
+                                    </defs>
+                                    <polygon points="85,78 260,26 435,78 260,130" fill="#D4B78C" stroke="#8C6D46" stroke-width="1.5"></polygon>
+                                    <polygon points="85,78 260,130 260,245 85,193" fill="#C7A77B" stroke="#8C6D46" stroke-width="1.5"></polygon>
+                                    <polygon points="260,130 435,78 435,193 260,245" fill="#B69466" stroke="#8C6D46" stroke-width="1.5"></polygon>
+                                    <polygon points="155,57 195,45 365,97 325,109" fill="#E2E8F0" stroke="#475569" stroke-width="1.2"></polygon>
+                                    <polygon points="155,57 195,45 365,97 325,109" fill="url(#packNylonMesh)"></polygon>
+                                    <polygon points="325,109 365,97 365,148 325,160" fill="#CBD5E1" stroke="#475569" stroke-width="1.2"></polygon>
+                                    <polygon points="325,109 365,97 365,148 325,160" fill="url(#packNylonMesh)"></polygon>
+                                    <g transform="translate(115, 134) skewY(16.5) scale(0.20)">
+                                        <g fill="#0F172A" transform="translate(-870, -340)">
+                                            <path d="M 898.16,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z"></path>
+                                            <path d="m 941.59,474.58 25.2,-134.38 h 17.87 l 25,134.38 h -16.6 l -4.79,-29.59 h -24.8 l -5.27,29.59 H 941.6 Z M 966,428.97 h 19.24 l -9.38,-55.96 h -0.49 l -9.38,55.96 z"></path>
+                                            <path d="M 1029.84,474.58 V 340.99 h 17.19 v 117.58 h 33.01 v 16.02 h -50.2 z"></path>
+                                            <path d="M 1098.85,474.58 V 340.99 h 17.19 v 133.59 z"></path>
+                                            <path d="M 1146.67,474.58 V 340.99 h 18.16 c 12.3,0 22.09,3.29 29.35,9.86 7.26,6.58 10.89,15.62 10.89,27.15 0,11.53 -3.35,21.06 -10.06,27.83 -6.71,6.77 -15.89,10.16 -27.54,10.16 h -3.61 v 58.59 z m 17.19,-74.61 h 3.03 c 14,0 21,-7.65 21,-22.95 0,-13.74 -8.01,-20.41 -24.02,-20.02 v 42.97 z"></path>
+                                            <path d="m 1212.65,474.58 25.2,-134.38 h 17.87 l 25,134.38 h -16.6 l -4.79,-29.59 h -24.8 l -5.27,29.59 h -16.6 z m 24.41,-45.61 h 19.24 l -9.38,-55.96 h -0.49 l -9.38,55.96 z"></path>
+                                            <path d="M 1300.9,474.58 V 340.99 h 14.36 c 11.46,0 20.2,3.37 26.22,10.11 6.02,6.74 9.03,15.71 9.03,26.9 0,12.7 -4.62,22.23 -13.87,28.61 7.16,5.08 13.25,18.59 18.26,40.53 l 6.15,27.44 h -18.01 l -5.17,-23.05 c -3.69,-16.15 -6.9,-26.42 -9.63,-30.81 -2.73,-4.39 -6.12,-6.36 -10.16,-5.91 v 59.77 h -17.19 z m 17.19,-75.78 h 0.78 c 9.63,0 14.45,-6.74 14.45,-20.21 0,-14.32 -5.08,-21.52 -15.23,-21.58 v 41.8 z"></path>
+                                            <path d="M 1388.66,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z"></path>
+                                            <path d="M 1442.15,471.17 V 453.4 c 5.14,4.88 10.12,7.32 14.94,7.32 3.58,0 6.64,-1.26 9.18,-3.78 2.54,-2.52 3.81,-5.56 3.81,-9.11 0,-3.06 -0.72,-6.77 -2.15,-11.13 -1.43,-4.36 -5.29,-12.42 -11.57,-24.17 -6.28,-11.75 -10.37,-20.65 -12.26,-26.71 -1.89,-6.05 -2.83,-11.39 -2.83,-16.02 0,-8.98 2.55,-16.32 7.67,-22.02 5.11,-5.7 11.64,-8.54 19.58,-8.54 4.49,0 9.28,1.17 14.36,3.52 v 16.21 c -4.69,-2.73 -8.69,-4.1 -12.01,-4.1 -8.66,0 -12.99,4.23 -12.99,12.7 0,3.12 0.73,6.88 2.2,11.28 1.47,4.4 5.34,12.4 11.62,24.02 6.28,11.62 10.35,20.48 12.21,26.56 1.86,6.09 2.78,11.47 2.78,16.16 0,9.12 -2.56,16.52 -7.67,22.22 -5.11,5.7 -11.74,8.54 -19.87,8.54 -5.86,0 -11.52,-1.73 -16.99,-5.18 z"></path>
+                                        </g>
+                                    </g>
+                                    <polygon points="278,162 342,143 342,195 278,214" fill="#FFFFFF" stroke="#0F172A" stroke-width="1.2"></polygon>
+                                    <polygon points="282,167 338,150 338,161 282,178" fill="#B91C1C"></polygon>
+                                    <line x1="278" y1="68" x2="352" y2="28" stroke="#0F172A" stroke-width="1.2"></line>
+                                    <circle cx="278" cy="68" r="3.5" fill="#238F9C"></circle>
+                                    <text x="358" y="25" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#0F172A">Fita Gomada com Nylon</text>
+                                    <text x="358" y="39" font-family="Source Sans 3, sans-serif" font-size="10" fill="#475569">Filamentos cruzados antiviolação</text>
+                                    <line x1="125" y1="158" x2="62" y2="112" stroke="#0F172A" stroke-width="1.2"></line>
+                                    <circle cx="125" cy="158" r="3.5" fill="#238F9C"></circle>
+                                    <text x="-8" y="96" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#0F172A">Serigrafia 1 Cor</text>
+                                    <text x="-8" y="110" font-family="Source Sans 3, sans-serif" font-size="10" fill="#475569">Preto 100% + 2X</text>
+                                    <line x1="175" y1="220" x2="115" y2="256" stroke="#0F172A" stroke-width="1.2"></line>
+                                    <circle cx="175" cy="220" r="3.5" fill="#238F9C"></circle>
+                                    <text x="10" y="254" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#0F172A">Onda Dupla B/C</text>
+                                    <text x="10" y="268" font-family="Source Sans 3, sans-serif" font-size="10" fill="#475569">Proteção telas touch 7"</text>
+                                    <line x1="342" y1="184" x2="392" y2="218" stroke="#0F172A" stroke-width="1.2"></line>
+                                    <circle cx="342" cy="184" r="3.5" fill="#B91C1C"></circle>
+                                    <text x="398" y="216" font-family="Source Sans 3, sans-serif" font-size="11" font-weight="700" fill="#0F172A">Selo de Inspeção</text>
+                                    <text x="398" y="230" font-family="Source Sans 3, sans-serif" font-size="10" fill="#475569">Alerta 12V + Checklist</text>
+                                </svg>
+                            </div>
+                            <figcaption>Prancha 10 — Esquema normativo da caixa kraft onda dupla B/C com serigrafia 1 cor e lacre de fita gomada com nylon.</figcaption>
+                        </figure>
+
+                        <figure>
+                            <div class="tb-label-mockup" aria-label="Mockup da Etiqueta de Inspeção Técnica de Bancada">
+                                <div class="tb-label-head">
+                                    <svg viewBox="866 328 618 142" width="120" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                        <g fill="#0F172A" transform="translate(-7.65,-9.24)">
+                                            <path d="M 898.16,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z"></path>
+                                            <path d="m 941.59,474.58 25.2,-134.38 h 17.87 l 25,134.38 h -16.6 l -4.79,-29.59 h -24.8 l -5.27,29.59 H 941.6 Z M 966,428.97 h 19.24 l -9.38,-55.96 h -0.49 l -9.38,55.96 z"></path>
+                                            <path d="M 1029.84,474.58 V 340.99 h 17.19 v 117.58 h 33.01 v 16.02 h -50.2 z"></path>
+                                            <path d="M 1098.85,474.58 V 340.99 h 17.19 v 133.59 z"></path>
+                                            <path d="M 1146.67,474.58 V 340.99 h 18.16 c 12.3,0 22.09,3.29 29.35,9.86 7.26,6.58 10.89,15.62 10.89,27.15 0,11.53 -3.35,21.06 -10.06,27.83 -6.71,6.77 -15.89,10.16 -27.54,10.16 h -3.61 v 58.59 z m 17.19,-74.61 h 3.03 c 14,0 21,-7.65 21,-22.95 0,-13.74 -8.01,-20.41 -24.02,-20.02 v 42.97 z"></path>
+                                            <path d="m 1212.65,474.58 25.2,-134.38 h 17.87 l 25,134.38 h -16.6 l -4.79,-29.59 h -24.8 l -5.27,29.59 h -16.6 z m 24.41,-45.61 h 19.24 l -9.38,-55.96 h -0.49 l -9.38,55.96 z"></path>
+                                            <path d="M 1300.9,474.58 V 340.99 h 14.36 c 11.46,0 20.2,3.37 26.22,10.11 6.02,6.74 9.03,15.71 9.03,26.9 0,12.7 -4.62,22.23 -13.87,28.61 7.16,5.08 13.25,18.59 18.26,40.53 l 6.15,27.44 h -18.01 l -5.17,-23.05 c -3.69,-16.15 -6.9,-26.42 -9.63,-30.81 -2.73,-4.39 -6.12,-6.36 -10.16,-5.91 v 59.77 h -17.19 z m 17.19,-75.78 h 0.78 c 9.63,0 14.45,-6.74 14.45,-20.21 0,-14.32 -5.08,-21.52 -15.23,-21.58 v 41.8 z"></path>
+                                            <path d="M 1388.66,474.58 V 357 h -20.51 v -16.02 h 58.2 V 357 h -20.51 v 117.58 h -17.19 z"></path>
+                                            <path d="M 1442.15,471.17 V 453.4 c 5.14,4.88 10.12,7.32 14.94,7.32 3.58,0 6.64,-1.26 9.18,-3.78 2.54,-2.52 3.81,-5.56 3.81,-9.11 0,-3.06 -0.72,-6.77 -2.15,-11.13 -1.43,-4.36 -5.29,-12.42 -11.57,-24.17 -6.28,-11.75 -10.37,-20.65 -12.26,-26.71 -1.89,-6.05 -2.83,-11.39 -2.83,-16.02 0,-8.98 2.55,-16.32 7.67,-22.02 5.11,-5.7 11.64,-8.54 19.58,-8.54 4.49,0 9.28,1.17 14.36,3.52 v 16.21 c -4.69,-2.73 -8.69,-4.1 -12.01,-4.1 -8.66,0 -12.99,4.23 -12.99,12.7 0,3.12 0.73,6.88 2.2,11.28 1.47,4.4 5.34,12.4 11.62,24.02 6.28,11.62 10.35,20.48 12.21,26.56 1.86,6.09 2.78,11.47 2.78,16.16 0,9.12 -2.56,16.52 -7.67,22.22 -5.11,5.7 -11.74,8.54 -19.87,8.54 -5.86,0 -11.52,-1.73 -16.99,-5.18 z"></path>
+                                        </g>
+                                    </svg>
+                                    <span class="tb-mono" style="font-size:0.72rem; font-weight:700; text-align:right; line-height:1.3;">CONTROLE DE EXPEDIÇÃO<br>INSPEÇÃO DE BANCADA</span>
+                                </div>
+                                <div class="tb-label-alert tb-mono">ALERTA BINÁRIO: EXCLUSIVO 12V DC</div>
+                                <div class="tb-label-row">
+                                    <span class="tb-label-box" aria-hidden="true"></span>
+                                    <span><strong>01. Teste de Bancada (Áudio &amp; Tela):</strong> validação funcional pré-despacho.</span>
+                                </div>
+                                <div class="tb-label-row">
+                                    <span class="tb-label-box" aria-hidden="true"></span>
+                                    <span><strong>02. Chicote ISO 16 vias (ISO 10487):</strong> conferência física do conector.</span>
+                                </div>
+                                <div class="tb-label-row">
+                                    <span class="tb-label-box" aria-hidden="true"></span>
+                                    <span><strong>03. Fusível Lâmina Vermelho 10A:</strong> validação visual no chassi traseiro.</span>
+                                </div>
+                                <div class="tb-label-foot tb-mono">
+                                    <span><strong>LOTE:</strong> ______</span>
+                                    <span><strong>DATA:</strong> __/__/__</span>
+                                    <span><strong>VISTO:</strong> _____</span>
+                                </div>
+                            </div>
+                            <figcaption>Prancha 11 — Selo adesivo de inspeção técnica aplicado no despacho para prevenir queima em 24V e comprovar conferência.</figcaption>
+                        </figure>
+                    </div>
                 </section>
 
                 <!-- MÓDULO 04: BRANDBOOK OFICIAL & APRENDIZADOS -->
@@ -335,25 +810,25 @@
                     <h2><span class="underline-text">04. Brandbook oficial (12 pranchas) e aprendizados</span></h2>
 
                     <div class="brandbook-download-card">
-<div class="brandbook-info">
-<span class="kpi-micro-label text-brand-accent">Documento Oficial Normativo</span>
-<h3>Manual de Identidade Visual Completo (Brandbook TALIPARTS • 12 Páginas)</h3>
-<p>Consulte ou baixe o manual completo em PDF contendo as 12 pranchas normativas de grid, tipografia, paleta HEX/Pantone e especificações normativas de embalagem industrial.</p>
-</div>
-<div class="brandbook-actions">
-<a class="brandbook-btn" download="TALIPARTS_Brandbook_12_Pranchas.pdf" href="taliparts-brandbook.pdf">
-<svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewbox="0 0 24 24" width="18">
-<path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-<polyline points="7 10 12 15 17 10"></polyline>
-<line x1="12" x2="12" y1="15" y2="3"></line>
-</svg>
-                                        Baixar Brandbook (PDF)
-                                    </a>
-<a class="brandbook-btn brandbook-btn--outline" href="taliparts-brandbook.pdf" target="_blank">
-                                        Visualizar em Nova Aba
-                                    </a>
-</div>
-</div>
+                        <div class="brandbook-info">
+                            <span class="kpi-micro-label text-brand-accent">Documento Oficial Normativo</span>
+                            <h3>Manual de Identidade Visual Completo (Brandbook TALIPARTS • 12 Páginas)</h3>
+                            <p>Consulte ou baixe o manual completo em PDF contendo as 12 pranchas normativas de grid 4,44:1, monograma, tipografia, paleta HEX/CMYK/Pantone, proibições visuais e especificações de embalagem industrial.</p>
+                        </div>
+                        <div class="brandbook-actions">
+                            <a class="brandbook-btn" download="TALIPARTS_Brandbook_12_Pranchas.pdf" href="taliparts-brandbook.pdf">
+                                <svg aria-hidden="true" fill="none" height="18" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" viewBox="0 0 24 24" width="18">
+                                    <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                    <polyline points="7 10 12 15 17 10"></polyline>
+                                    <line x1="12" x2="12" y1="15" y2="3"></line>
+                                </svg>
+                                Baixar Brandbook (PDF)
+                            </a>
+                            <a class="brandbook-btn brandbook-btn--outline" href="taliparts-brandbook.pdf" target="_blank">
+                                Visualizar em Nova Aba
+                            </a>
+                        </div>
+                    </div>
 
                     <div class="ce-prose">
                         <ul class="process-list">
