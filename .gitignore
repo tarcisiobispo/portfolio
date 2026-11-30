@@ -1,0 +1,102 @@
+# ==============================================================================
+# Portfólio Tarcisio Bispo de Araujo - .gitignore
+# ==============================================================================
+
+# Sistema Operacional e Arquivos Temporários
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+*.tmp
+*.temp
+*.bak
+*.orig
+
+# Editores, IDEs e Ferramentas de IA
+.vscode/
+.idea/
+.cursor/
+.claude/
+.gemini/
+.antigravity/
+.windsurf/
+.agent/
+.github/agents/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*.swo
+*~
+
+# Dependências e Logs (Node / Python)
+node_modules/
+package-lock.json
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Variáveis de Ambiente, Chaves e Certificados
+.env*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+*.crt
+*.secret
+*credentials*.json
+
+# Backups, Documentações Internas e Compactados
+backups-images/
+backups-cases/
+backups-html/
+backups/
+docs/
+*.zip
+*.rar
+*.7z
+
+# Arquivos Fonte de Design (Binários Locais)
+*.penpot
+*.psd
+*.kra
+*.ai
+*.indd
+*.idml
+*.fig
+*.eps
+*.sketch
+*.xcf
+
+# Templates Internos e Scripts Locais de Manutenção
+# (Mantém publicados os JS de runtime: nav.js, case-study.js, theme-init.js, shared-motion.js, taliparts-case.js)
+/case-studies/microcase-template.html
+/scripts/generate-and-update-srcset.js
+/scripts/sync-reading-time.js
+/scripts/fix-alts-and-scripts.js
+/scripts/convert-menu-direito-final.js
+/scripts/count-reading-time.ps1
+/scripts/README-optimize-images.md
+
+# Pastas Brutas / Rascunhos na Raiz (Não Publicados)
+/Taliparts/
+/FGV DIREITO GV/
+Dominique Smith/
+
+
+# Agentes de IA, testes locais e backups
+.github/agents/
+scripts/sync-reading-time.js
+images/taliparts/test_*.png
+*bak.html
+*_bak.html
+*.bak
