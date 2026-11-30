@@ -54,7 +54,6 @@
       "url": "https://tarcisiobispo.github.io/portfolio/",
       "sameAs": [
         "https://www.linkedin.com/in/tarcisiobispouxdesigner",
-        "https://www.coroflot.com/tarcisio_bispo",
         "https://medium.com/@tarcisiobispodearaujo"
       ],
       "knowsAbout": ["Product Design", "UX Design", "UX Research", "Design Systems", "Arquitetura de Informação", "UI Design"]
@@ -72,6 +71,55 @@
       } catch (e) {}
     })();
     </script>
+    <style>
+        .visual-archive-banner {
+            margin-top: 32px;
+            padding: 24px 28px;
+            border-radius: var(--radius-lg, 16px);
+            background: var(--color-accent-primary);
+            border: 1px solid var(--color-light-border);
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 24px;
+            flex-wrap: wrap;
+            transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+        }
+        .visual-archive-banner:hover {
+            border-color: #cbd5e1;
+            box-shadow: 0 8px 24px rgba(15, 23, 42, 0.06);
+            transform: translateY(-2px);
+        }
+        html[data-theme="dark"] .visual-archive-banner:hover {
+            border-color: rgba(255, 255, 255, 0.28);
+            box-shadow: 0 8px 28px rgba(0, 0, 0, 0.35);
+        }
+        .visual-archive-banner__copy {
+            max-width: 64ch;
+        }
+        .visual-archive-banner__eyebrow {
+            display: block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--color-text-subtle);
+            margin-bottom: 6px;
+        }
+        .visual-archive-banner__title {
+            margin: 0 0 6px;
+            font-family: var(--font-family-sans);
+            font-size: 1.2rem;
+            font-weight: 700;
+            color: var(--color-text-main);
+        }
+        .visual-archive-banner__desc {
+            margin: 0;
+            font-size: 0.95rem;
+            line-height: 1.55;
+            color: var(--color-text-muted);
+        }
+    </style>
 </head>
 <body>
 
@@ -278,6 +326,18 @@
             </div>
         </section>
 
+        <section class="visual-archive-banner portfolio-reveal" aria-label="Arquivo de Design Visual e Key Visuals">
+            <div class="visual-archive-banner__copy">
+                <span class="visual-archive-banner__eyebrow">Direção de Arte, Branding &amp; Key Visuals</span>
+                <h2 class="visual-archive-banner__title">Arquivo de Design Visual e Construção de KVs</h2>
+                <p class="visual-archive-banner__desc">Seleção curada de 6 projetos entre editorial impresso, campanhas multiformato e branding com racional criativo e desdobramentos reais.</p>
+            </div>
+            <a href="visual/" class="btn btn--primary" aria-label="Explorar Arquivo de Design Visual e Key Visuals">
+                <span>Explorar arquivo visual</span>
+                <svg class="case-card__cta-arrow" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+            </a>
+        </section>
+
         <footer class="site-footer portfolio-reveal" aria-label="Rodapé e contato">
             <div class="site-footer__inner">
                 <div>
@@ -293,7 +353,6 @@
                 <span>Tarcisio Bispo de Araujo</span>
                 <div class="site-footer__links">
                     <a href="https://www.linkedin.com/in/tarcisiobispouxdesigner" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="https://www.coroflot.com/tarcisio_bispo" target="_blank" rel="noopener noreferrer">Coroflot</a>
                     <a href="https://medium.com/@tarcisiobispodearaujo" target="_blank" rel="noopener noreferrer">Medium</a>
                 </div>
             </div>

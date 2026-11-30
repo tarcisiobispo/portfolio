@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Tarcisio Bispo de Araujo">
+    <title>Arquivo Visual &amp; Key Visuals | Tarcisio Bispo de Araujo</title>
+
+    <meta name="description" content="Seleção curada de Key Visuals, direção de arte, campanhas multiformato e design editorial com racional criativo, grade e desdobramentos.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="../favicon_uxproduct.webp">
+    <link rel="icon" type="image/png" href="../favicon_uxproduct.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_uxproduct.png">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://tarcisiobispo.github.io/portfolio/visual/">
+
+    <!-- Portfolio Core Stylesheets -->
+    <link rel="stylesheet" href="../css/design-tokens.css?v=1.3">
+    <link rel="stylesheet" href="../css/base-style.css?v=1.5">
+    <link rel="stylesheet" href="../css/nav.css?v=1.5">
+    <link rel="stylesheet" href="../css/shared-motion.css?v=1.1">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&amp;family=Source+Serif+4:wght@400;600;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&family=Source+Serif+4:wght@400;600;700&display=swap"></noscript>
+
+    <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          t = 'dark';
+        }
+        document.documentElement.setAttribute('data-theme', t || 'light');
+      } catch (e) {}
+    })();
+    </script>
+
+    <!-- Scoped Styles for Visual Archive (.va-*) -->
+    <style>
+        .va-hero {
+            max-width: 820px;
+            padding-top: 40px;
+            margin-bottom: 40px;
+        }
+        .va-back-link {
+            display: flex;
+            width: fit-content;
+            align-items: center;
+            gap: 6px;
+            min-height: 44px;
+            font-size: 0.92rem;
+            font-weight: 600;
+            color: var(--color-text-muted);
+            margin-bottom: 12px;
+        }
+        .va-back-link:hover {
+            color: var(--color-text-main);
+            text-decoration: underline;
+            text-underline-offset: 4px;
+        }
+
+        /* Filter Bar */
+        .va-toolbar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 28px;
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--color-light-border);
+        }
+        .va-filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+        .va-filter-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 40px;
+            padding: 0 16px;
+            border-radius: 999px;
+            border: 1px solid var(--color-light-border);
+            background: var(--color-accent-primary);
+            color: var(--color-text-muted);
+            font-family: var(--font-family-sans);
+            font-size: 0.88rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+        .va-filter-btn:hover {
+            border-color: var(--color-text-main);
+            color: var(--color-text-main);
+        }
+        .va-filter-btn.is-active {
+            background: var(--color-text-main);
+            border-color: var(--color-text-main);
+            color: var(--color-text-inverse);
+        }
+        .va-filter-btn:focus-visible {
+            outline: 2px solid var(--color-text-main);
+            outline-offset: 2px;
+        }
+        .va-count {
+            font-size: 0.85rem;
+            font-weight: 600;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            color: var(--color-text-subtle);
+        }
+
+        /* Archive Card Grid */
+        .va-grid {
+            display: grid;
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 28px;
+            align-items: stretch;
+        }
+        .va-card {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+            padding: 20px 20px 24px;
+            border-radius: var(--radius-lg, 16px);
+            background: var(--color-accent-primary);
+            border: 1px solid var(--color-light-border);
+            transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+            cursor: pointer;
+            position: relative;
+        }
+        .va-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 12px 28px rgba(15, 23, 42, 0.08);
+            border-color: #cbd5e1;
+        }
+        html[data-theme="dark"] .va-card:hover {
+            box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+            border-color: rgba(255, 255, 255, 0.28);
+        }
+        .va-card__media {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            border-radius: var(--radius-md, 12px);
+            overflow: hidden;
+            background: var(--color-light-surface);
+            border: 1px solid var(--color-light-border);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .va-card__media img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            display: block;
+            transition: transform 0.25s ease;
+        }
+        .va-card:hover .va-card__media img {
+            transform: scale(1.02);
+        }
+        .va-card__body {
+            display: flex;
+            flex-direction: column;
+            flex: 1;
+            gap: 8px;
+        }
+        .va-card__top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            flex-wrap: wrap;
+        }
+        .va-card__meta-right {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.78rem;
+            font-weight: 600;
+            color: var(--color-text-subtle);
+            font-family: var(--font-mono);
+        }
+        .va-card__title {
+            margin: 0;
+            font-family: var(--font-family-sans);
+            font-size: 1.22rem;
+            font-weight: 700;
+            line-height: 1.3;
+            color: var(--color-text-main);
+        }
+        .va-card__client {
+            margin: 0;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--color-text-subtle);
+        }
+        .va-card__summary {
+            margin: 0 0 auto 0;
+            font-size: 0.95rem;
+            line-height: 1.55;
+            color: var(--color-text-muted);
+        }
+        .va-card__action {
+            margin-top: 12px;
+            align-self: flex-start;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: var(--color-text-main);
+            background: none;
+            border: none;
+            padding: 8px 0;
+            min-height: 44px;
+            cursor: pointer;
+        }
+        .va-card__action::after {
+            content: "";
+            position: absolute;
+            inset: 0;
+            border-radius: inherit;
+        }
+        .va-card:focus-within {
+            outline: 2px solid var(--color-text-main);
+            outline-offset: 4px;
+        }
+
+        /* Editorial KV Breakdown Modal */
+        .va-modal-overlay {
+            position: fixed;
+            inset: 0;
+            z-index: 2000;
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(6px);
+            -webkit-backdrop-filter: blur(6px);
+            display: none;
+            align-items: center;
+            justify-content: center;
+            padding: 24px;
+            overflow-y: auto;
+        }
+        .va-modal-overlay.is-open {
+            display: flex;
+        }
+        .va-modal {
+            width: 100%;
+            max-width: 1140px;
+            max-height: calc(100vh - 48px);
+            overflow-y: auto;
+            border-radius: var(--radius-lg, 16px);
+            background: var(--color-accent-primary);
+            border: 1px solid var(--color-light-border);
+            color: var(--color-text-main);
+            box-shadow: 0 24px 64px rgba(0, 0, 0, 0.35);
+            display: flex;
+            flex-direction: column;
+        }
+        .va-modal__header {
+            display: flex;
+            align-items: flex-start;
+            justify-content: space-between;
+            gap: 16px;
+            padding: 22px 28px;
+            border-bottom: 1px solid var(--color-light-border);
+            position: sticky;
+            top: 0;
+            background: var(--color-accent-primary);
+            z-index: 5;
+        }
+        .va-modal__kicker {
+            display: block;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--color-text-subtle);
+            margin-bottom: 4px;
+        }
+        .va-modal__title {
+            margin: 0;
+            font-family: var(--font-family-serif);
+            font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+            line-height: 1.2;
+            color: var(--color-text-main);
+        }
+        .va-modal__close {
+            width: 44px;
+            height: 44px;
+            min-width: 44px;
+            border-radius: 8px;
+            border: 1px solid var(--color-light-border);
+            background: transparent;
+            color: var(--color-text-main);
+            font-size: 1.5rem;
+            line-height: 1;
+            cursor: pointer;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+        }
+        .va-modal__close:hover {
+            background: var(--color-light-surface);
+        }
+        .va-modal__body {
+            display: grid;
+            grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+            gap: 28px;
+            padding: 28px;
+        }
+        .va-stage-tabs {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-bottom: 12px;
+        }
+        .va-stage-tab {
+            min-height: 34px;
+            padding: 0 12px;
+            border-radius: 999px;
+            border: 1px solid var(--color-light-border);
+            background: transparent;
+            color: var(--color-text-muted);
+            font-size: 0.82rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+        }
+        .va-stage-tab:hover {
+            border-color: var(--color-text-main);
+            color: var(--color-text-main);
+        }
+        .va-stage-tab.is-active {
+            background: var(--color-text-main);
+            border-color: var(--color-text-main);
+            color: var(--color-text-inverse);
+        }
+        .va-modal__stage {
+            border-radius: var(--radius-md, 12px);
+            overflow: hidden;
+            background: var(--color-light-surface);
+            border: 1px solid var(--color-light-border);
+            min-height: 260px;
+            max-height: 540px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 12px;
+        }
+        .va-modal__stage img {
+            max-width: 100%;
+            max-height: 510px;
+            width: auto;
+            height: auto;
+            object-fit: contain;
+            border-radius: 6px;
+            display: block;
+        }
+        .va-modal__caption {
+            margin: 10px 0 0;
+            font-size: 0.86rem;
+            color: var(--color-text-subtle);
+            line-height: 1.45;
+        }
+
+        /* Editorial Breakdown Blocks */
+        .va-breakdown {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+        .va-block {
+            padding-bottom: 16px;
+            border-bottom: 1px solid var(--color-light-border);
+        }
+        .va-block:last-child {
+            border-bottom: none;
+            padding-bottom: 0;
+        }
+        .va-block__label {
+            display: block;
+            font-size: 0.74rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            color: var(--color-text-subtle);
+            margin-bottom: 6px;
+        }
+        .va-block__text {
+            margin: 0;
+            font-size: 0.95rem;
+            line-height: 1.58;
+            color: var(--color-text-muted);
+        }
+        .va-swatches {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+            margin-top: 8px;
+        }
+        .va-swatch-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            border: 1px solid var(--color-light-border);
+            font-family: var(--font-mono);
+            font-size: 0.76rem;
+            color: var(--color-text-main);
+        }
+        .va-swatch-dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            border: 1px solid rgba(15, 23, 42, 0.2);
+        }
+        .va-modal-link {
+            margin-top: 14px;
+            display: inline-flex;
+        }
+
+        @media (max-width: 900px) {
+            .va-grid {
+                grid-template-columns: minmax(0, 1fr);
+            }
+            .va-modal__body {
+                grid-template-columns: minmax(0, 1fr);
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#conteudo">Pular para conteúdo</a>
+
+    <!-- Navigation -->
+    <nav class="site-nav" role="navigation" aria-label="Navegação principal">
+        <div class="site-nav__inner">
+            <a href="../" class="site-nav__brand">Tarcisio Bispo de Araujo</a>
+
+            <button class="site-nav__toggle" aria-label="Menu" aria-expanded="false">
+                <span class="site-nav__toggle-icon"></span>
+            </button>
+
+            <ul class="site-nav__menu">
+                <li><a href="../sobre/" class="site-nav__link">Sobre</a></li>
+                <li><a href="../contato/" class="site-nav__link">Entre em Contato</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema de cor" title="Alternar tema claro/escuro">
+                        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" id="conteudo">
+        <header class="va-hero">
+            <a href="../" class="va-back-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                <span>Voltar aos Estudos de Caso de Produto</span>
+            </a>
+            <p class="hero__eyebrow">Direção de Arte, Branding &amp; Key Visuals</p>
+            <h1 class="hero__title">Arquivo de Design Visual e Construção de KVs</h1>
+            <p class="hero__subtitle">Seleção curada de Key Visuals, identidades editoriais e campanhas multiformato documentadas com racional criativo, sistema visual e desdobramentos reais.</p>
+        </header>
+
+        <section aria-label="Galeria curada de peças visuais">
+            <div class="va-toolbar">
+                <div class="va-filters" role="group" aria-label="Filtrar trabalhos por categoria">
+                    <button type="button" class="va-filter-btn is-active" data-filter="all">Todos</button>
+                    <button type="button" class="va-filter-btn" data-filter="branding">Branding &amp; Editorial</button>
+                    <button type="button" class="va-filter-btn" data-filter="key-visual">Key Visuals</button>
+                    <button type="button" class="va-filter-btn" data-filter="campanha">Campanhas</button>
+                </div>
+                <span class="va-count" id="vaCount">06 projetos selecionados</span>
+            </div>
+
+            <div class="va-grid" id="vaGrid"></div>
+        </section>
+
+        <footer class="site-footer" aria-label="Rodapé e contato">
+            <div class="site-footer__inner">
+                <div>
+                    <p class="site-footer__title">Vamos conversar sobre produto, marca e direção de arte?</p>
+                    <p class="site-footer__desc">Disponível para oportunidades de Product Design, UX Research, Design Systems e Branding.</p>
+                </div>
+                <div class="site-footer__actions">
+                    <a href="../contato/" class="btn btn--primary">Entre em Contato</a>
+                    <a href="mailto:tarcisiobispodearaujo@gmail.com" class="site-footer__email">tarcisiobispodearaujo@gmail.com</a>
+                </div>
+            </div>
+            <div class="site-footer__bottom">
+                <span>Tarcisio Bispo de Araujo</span>
+                <div class="site-footer__links">
+                    <a href="https://www.linkedin.com/in/tarcisiobispouxdesigner" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://medium.com/@tarcisiobispodearaujo" target="_blank" rel="noopener noreferrer">Medium</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <!-- Editorial KV Breakdown Modal -->
+    <div class="va-modal-overlay" id="vaModal" role="dialog" aria-modal="true" aria-labelledby="vaModalTitle" aria-hidden="true">
+        <div class="va-modal">
+            <div class="va-modal__header">
+                <div>
+                    <span class="va-modal__kicker" id="vaModalKicker"></span>
+                    <h2 class="va-modal__title" id="vaModalTitle"></h2>
+                </div>
+                <button type="button" class="va-modal__close" id="vaModalClose" aria-label="Fechar detalhes do projeto">&times;</button>
+            </div>
+            <div class="va-modal__body">
+                <div>
+                    <div class="va-stage-tabs" id="vaStageTabs" role="tablist" aria-label="Alternar entre desdobramentos da peça"></div>
+                    <div class="va-modal__stage" id="vaModalStage"></div>
+                    <p class="va-modal__caption" id="vaModalCaption"></p>
+                </div>
+
+                <div class="va-breakdown">
+                    <div class="va-block">
+                        <span class="va-block__label">01. Briefing &amp; Objetivo</span>
+                        <p class="va-block__text" id="vaModalBriefing"></p>
+                    </div>
+                    <div class="va-block">
+                        <span class="va-block__label">02. Conceito &amp; Direção de Arte</span>
+                        <p class="va-block__text" id="vaModalDirection"></p>
+                    </div>
+                    <div class="va-block">
+                        <span class="va-block__label">03. Construção &amp; Desdobramentos</span>
+                        <p class="va-block__text" id="vaModalProcess"></p>
+                    </div>
+                    <div class="va-block">
+                        <span class="va-block__label">04. Entregas &amp; Paleta</span>
+                        <p class="va-block__text" id="vaModalSpecs"></p>
+                        <div class="va-swatches" id="vaModalSwatches"></div>
+                        <div id="vaModalLinkWrap"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../scripts/nav.js"></script>
+    <script src="../scripts/shared-motion.js"></script>
+
+    <script>
+    (function () {
+        const VISUAL_WORKS = [
+            {
+                id: "fgv-san-paolo",
+                category: "branding",
+                categoryLabel: "Branding & Editorial",
+                year: "2013",
+                client: "FGV Direito GV • Publifolha",
+                title: "Cinta e Selo Editorial — Livro San Paolo",
+                summary: "Aplicação institucional bilíngue criada para envolver o livro de arte de Vincenzo Scarpellini sem competir com a obra original.",
+                cover: "../images/visual/fgv-san-paolo-cinta-editorial.jpg",
+                briefing: "Integrar a marca da FGV Direito GV à edição bilíngue do livro 'San Paolo — Desenhos e prosa da cidade' (Publifolha, apresentação de Gilberto Dimenstein), equilibrando presença institucional e respeito editorial.",
+                direction: "Em vez de aplicar o selo institucional de forma rígida, a moldura da marca e o traço sob o slogan ('Vibrante como a cidade de São Paulo / Vibrant as São Paulo') absorvem o gesto de pastel e nanquim das ilustrações originais.",
+                process: "Desdobramento em dois pontos físicos complementares: a cinta vermelha com textura sutil envolvendo a capa dura e o selo editorial aplicado na folha de rosto interna em diálogo direto com o desenho em bico de pena.",
+                specs: "Design Editorial Impresso • Entregas: Cinta de capa dura + Selo interno (folha de rosto) bilíngue.",
+                palette: ["#B91C1C", "#FFFFFF", "#1E293B", "#60A5FA"],
+                media: [
+                    {
+                        label: "Cinta Editorial",
+                        src: "../images/visual/fgv-san-paolo-cinta-editorial.jpg",
+                        caption: "Cinta institucional em vermelho FGV envolvendo a capa dura, com assinatura bilíngue e traço gestual integrado à ilustração."
+                    },
+                    {
+                        label: "Selo Folha de Rosto",
+                        src: "../images/visual/fgv-san-paolo-selo-folha-rosto.jpg",
+                        caption: "Aplicação do selo editorial na folha de rosto interna em harmonia com a tipografia da Publifolha e o traço em nanquim."
+                    }
+                ]
+            },
+            {
+                id: "taliparts-brand",
+                category: "branding",
+                categoryLabel: "Branding & Editorial",
+                year: "2023",
+                client: "TALIPARTS",
+                title: "Identidade Visual, Malha 4,44:1 e Packaging Industrial",
+                summary: "Sistema de marca industrial puro (Wordmark geométrico, paleta Pantone 7710 C e Brandbook de 12 pranchas) projetado para combater o estigma da peça paralela.",
+                cover: "../images/taliparts/brandbook_preview.png",
+                briefing: "Construir uma identidade de autoridade técnica para e-commerce automotivo B2B/B2C, descartando clichês figurativos (engrenagens/pistões) e assegurando legibilidade em laser, tampografia e papelão kraft.",
+                direction: "Wordmark condensado em malha modular 4,44:1 (609u x 137,1u) com terminações ortogonais de 90 graus, contraste elevado em Slate Industrial (#0F172A) e assinatura em Azul Petróleo (#238F9C • Pantone 7710 C).",
+                process: "Sistema consolidado em Brandbook normativo de 12 pranchas cobrindo monograma (< 96 px), zona de proteção 2X, proibições visuais, caixa onda dupla B/C com fita gomada de nylon e etiqueta de inspeção 12V DC.",
+                specs: "Brand Identity & Packaging • Entregas: Wordmark SVG, Brandbook PDF (12 pranchas) e especificações gráficas.",
+                palette: ["#238F9C", "#575756", "#0F172A", "#F3F4F5", "#F8FAFC"],
+                caseUrl: "../case-studies/case-study-taliparts-brand/",
+                caseLabel: "Abrir estudo de caso completo de Brand",
+                media: [
+                    {
+                        label: "Capa do Brandbook",
+                        src: "../images/taliparts/brandbook_preview.png",
+                        caption: "Capa oficial do Brandbook TALIPARTS (12 pranchas) sobre grade técnica em Slate Industrial (#0F172A)."
+                    }
+                ]
+            },
+            {
+                id: "fgv-protecao-dados",
+                category: "key-visual",
+                categoryLabel: "Key Visual",
+                year: "2013",
+                client: "FGV Direito GV",
+                title: "Estado e Cidadão — Proteção de Dados Pessoais",
+                summary: "Sistema visual modular de inspiração tecnológica traduzindo o debate jurídico sobre Big Data e privacidade em uma suíte digital completa.",
+                cover: "../images/visual/fgv-protecao-dados-kv-master.jpg",
+                briefing: "Comunicar o seminário interdisciplinar sobre proteção de dados pessoais e Big Data para público jurídico e acadêmico, com leitura imediata de data, horário e inscrição.",
+                direction: "Malha geométrica pixelada em ciano, azul e amarelo sobre fundo branco limpo, criando uma metáfora visual de fluxos de dados sem sacrificar a sobriedade tipográfica da FGV.",
+                process: "Construção do KV Master 16:9 com grid modular flexível, adaptado sem perda de hierarquia para card quadrado 1:1, banner web estático, versão animada em GIF e e-mail convite completo.",
+                specs: "Direção de Arte Digital • Entregas: KV Master 16:9, Social 1:1, Banners Web (PNG + GIF) e E-mail Convite.",
+                palette: ["#00B4D8", "#334155", "#EAB308", "#FFFFFF"],
+                media: [
+                    {
+                        label: "KV Master 16:9",
+                        src: "../images/visual/fgv-protecao-dados-kv-master.jpg",
+                        caption: "Key Visual principal (1400 x 788 px) estabelecendo o sistema de grade pixelada, paleta ciano/amarelo e blocos de data/local."
+                    },
+                    {
+                        label: "Social 1:1",
+                        src: "../images/visual/fgv-protecao-dados-social-quadrado.png",
+                        caption: "Desdobramento quadrado (600 x 600 px) para redes sociais mantendo respiro central para o título."
+                    },
+                    {
+                        label: "Banner Web",
+                        src: "../images/visual/fgv-protecao-dados-banner-web.png",
+                        caption: "Banner horizontal de portal (700 x 236 px) com foco em leitura rápida e chamada INSCREVA-SE."
+                    },
+                    {
+                        label: "Banner Animado",
+                        src: "../images/visual/fgv-protecao-dados-banner-animado.gif",
+                        caption: "Versão animada em GIF do banner web para destaque rotativo no portal institucional."
+                    },
+                    {
+                        label: "E-mail Convite",
+                        src: "../images/visual/fgv-protecao-dados-email-convite.jpg",
+                        caption: "Peça vertical completa de e-mail marketing integrando o KV no topo, texto institucional e CTA de inscrição."
+                    }
+                ]
+            },
+            {
+                id: "fgv-iniciacao-cientifica",
+                category: "key-visual",
+                categoryLabel: "Key Visual",
+                year: "2013",
+                client: "FGV Direito GV",
+                title: "Programa de Iniciação Científica",
+                summary: "Linguagem minimalista baseada em malha de nós e conexões geométricas para atrair estudantes de graduação para pesquisa jurídica.",
+                cover: "../images/visual/fgv-iniciacao-cientifica-kv-master.jpg",
+                briefing: "Divulgar o processo seletivo nacional de Iniciação Científica da FGV Direito GV, transmitindo rigor analítico, rede de conhecimento e abertura para graduandos de todo o Brasil.",
+                direction: "Composição assimétrica limpa sobre fundo claro neutro, utilizando polígonos translúcidos e nós conectados (vermelho institucional, azul-petróleo e verde) para representar cruzamento de ideias e método científico.",
+                process: "Sistema desdobrado em 5 formatos coordenados (KV Master 16:9, card social 1:1, duas variações de banner horizontal e versão animada GIF) preservando o ponto focal geométrico em todos os recortes.",
+                specs: "Key Visual & Desdobramentos • Entregas: KV Master 16:9, Social 1:1, Banners Web (PNG/JPG) e GIF animado.",
+                palette: ["#C81E1E", "#1E3A5F", "#65A30D", "#E5E7EB"],
+                media: [
+                    {
+                        label: "KV Master 16:9",
+                        src: "../images/visual/fgv-iniciacao-cientifica-kv-master.jpg",
+                        caption: "Key Visual principal (1400 x 788 px) com malha de nós e hierarquia tipográfica limpa em vermelho FGV."
+                    },
+                    {
+                        label: "Social 1:1",
+                        src: "../images/visual/fgv-iniciacao-cientifica-social-quadrado.jpg",
+                        caption: "Adaptação quadrada (600 x 600 px) com caixa de informações de prazo ancorada sobre o grafismo."
+                    },
+                    {
+                        label: "Banner Inscrições",
+                        src: "../images/visual/fgv-iniciacao-cientifica-banner-inscricoes.png",
+                        caption: "Banner horizontal completo (700 x 236 px) com subtítulo de abrangência nacional e botão SAIBA MAIS."
+                    },
+                    {
+                        label: "Banner Simples",
+                        src: "../images/visual/fgv-iniciacao-cientifica-banner-simples.jpg",
+                        caption: "Variação enxuta para destaque rápido em áreas de menor leitura no portal."
+                    },
+                    {
+                        label: "Banner Animado",
+                        src: "../images/visual/fgv-iniciacao-cientifica-banner-animado.gif",
+                        caption: "Versão GIF animada mantendo a mesma grade e contraste da peça estática."
+                    }
+                ]
+            },
+            {
+                id: "fgv-ibgm-joalheiros",
+                category: "campanha",
+                categoryLabel: "Campanha",
+                year: "2013",
+                client: "FGV Direito GV • IBGM",
+                title: "Guia de Prevenção à Lavagem de Dinheiro para Joalheiros",
+                summary: "Campanha multiformato unindo metáfora visual poligonal (gema rubi) e tipografia leve para tornar um tema regulatório do COAF convidativo e claro.",
+                cover: "../images/visual/fgv-ibgm-joalheiros-kv-master.png",
+                briefing: "Divulgar o lançamento do Guia de Prevenção à Lavagem de Dinheiro (convênio FGV Direito GV, IBGM e COAF), equilibrando sofisticação do setor joalheiro e seriedade jurídica.",
+                direction: "Ilustração 3D poligonal em tons rubi/bordô contrastando com fundo geométrico quase branco, acompanhada por tipografia sem serifa leve em caixa alta para máxima elegância e clareza.",
+                process: "Sistema unificado em 3 formatos essenciais: KV Master horizontal para auditório/divulgação, banner web enxuto para portal e convite vertical completo com agenda de palestrantes e CTA.",
+                specs: "Campanha Institucional • Entregas: KV Master, Banner Web e E-mail Marketing / Convite vertical.",
+                palette: ["#881337", "#BE123C", "#F8FAFC", "#334155"],
+                media: [
+                    {
+                        label: "KV Master",
+                        src: "../images/visual/fgv-ibgm-joalheiros-kv-master.png",
+                        caption: "Key Visual horizontal principal integrando a gema poligonal, faixa superior bordô e assinaturas FGV + IBGM."
+                    },
+                    {
+                        label: "Banner Web",
+                        src: "../images/visual/fgv-ibgm-joalheiros-banner-web.png",
+                        caption: "Recorte horizontal de portal focado em título, data e leitura instantânea."
+                    },
+                    {
+                        label: "E-mail Convite",
+                        src: "../images/visual/fgv-ibgm-joalheiros-email-convite.png",
+                        caption: "Peça vertical completa estruturando contexto legal (Lei 12.683 / COAF), agenda de palestrantes, local e botão INSCREVA-SE."
+                    }
+                ]
+            },
+            {
+                id: "fgv-inovacao-aberta",
+                category: "campanha",
+                categoryLabel: "Campanha",
+                year: "2013",
+                client: "FGV Direito GV",
+                title: "Inovação Aberta — P&D e Propriedade Intelectual",
+                summary: "Suíte de campanha com 8 desdobramentos integrando ilustração infográfica de progresso, barra de carregamento e organização de programação densa.",
+                cover: "../images/visual/fgv-inovacao-aberta-kv-master.png",
+                briefing: "Promover o evento sobre arranjos contratuais em P&D, Propriedade Intelectual e Transferência de Tecnologia, atendendo tanto público presencial quanto audiência de transmissão ao vivo.",
+                direction: "Base branca de alto respiro com contraste energético entre laranja (inovação/data) e azul institucional (CTA), usando a silhueta composta por ícones subindo degraus e o símbolo 'loading' como metáfora de evolução contínua.",
+                process: "Desdobramento completo para múltiplos pontos de contato: KVs Master e institucional, card quadrado 1:1, variações de banner presencial e transmissão ao vivo, além de e-mail marketing longo com grade completa de palestras.",
+                specs: "Campanha Multiformato • Entregas: KV Master, Social 1:1, 4 Banners Web e E-mail de Programação.",
+                palette: ["#EA580C", "#1D4ED8", "#475569", "#F8FAFC"],
+                media: [
+                    {
+                        label: "KV Master",
+                        src: "../images/visual/fgv-inovacao-aberta-kv-master.png",
+                        caption: "Key Visual principal (1400 x 788 px) com CTA PARTICIPE!, ilustração de ícones e selo de evento gratuito."
+                    },
+                    {
+                        label: "KV Institucional",
+                        src: "../images/visual/fgv-inovacao-aberta-kv-institucional.png",
+                        caption: "Variação limpa do KV Master para projeção e divulgação institucional sem botão clicável."
+                    },
+                    {
+                        label: "Social 1:1",
+                        src: "../images/visual/fgv-inovacao-aberta-social-quadrado.png",
+                        caption: "Card quadrado (600 x 600 px) reorganizando a escada gráfica e o bloco de data/local."
+                    },
+                    {
+                        label: "Banner Web",
+                        src: "../images/visual/fgv-inovacao-aberta-banner-web.png",
+                        caption: "Banner horizontal padrão (700 x 236 px) destacando o ícone loading, título e data 22/03."
+                    },
+                    {
+                        label: "Banner Site",
+                        src: "../images/visual/fgv-inovacao-aberta-banner-site.png",
+                        caption: "Variação de banner com endereço de inscrição explícito (700 x 259 px)."
+                    },
+                    {
+                        label: "Transmissão ao Vivo",
+                        src: "../images/visual/fgv-inovacao-aberta-banner-transmissao.png",
+                        caption: "Adaptação modular com tarja laranja de TRANSMISSÃO AO VIVO para audiência remota."
+                    },
+                    {
+                        label: "E-mail Programação",
+                        src: "../images/visual/fgv-inovacao-aberta-email-programacao.png",
+                        caption: "E-mail marketing longo com arquitetura de informação clara para blocos de palestras, horários e apoiadores."
+                    },
+                    {
+                        label: "Detalhe Ilustração",
+                        src: "../images/visual/fgv-inovacao-aberta-ilustracao-detalhe.png",
+                        caption: "Estudo do elemento ilustrativo central: silhueta formada por ícones de tecnologia e negócios."
+                    }
+                ]
+            }
+        ];
+
+        const grid = document.getElementById("vaGrid");
+        const countEl = document.getElementById("vaCount");
+        const filterBtns = document.querySelectorAll(".va-filter-btn");
+        const modal = document.getElementById("vaModal");
+        const modalClose = document.getElementById("vaModalClose");
+        const stageTabsEl = document.getElementById("vaStageTabs");
+
+        let activeFilter = "all";
+        let currentItem = null;
+        let currentMediaIdx = 0;
+        let lastFocused = null;
+
+        function renderGrid() {
+            const items = activeFilter === "all"
+                ? VISUAL_WORKS
+                : VISUAL_WORKS.filter(function (w) { return w.category === activeFilter; });
+
+            countEl.textContent = String(items.length).padStart(2, "0") + (items.length === 1 ? " projeto selecionado" : " projetos selecionados");
+
+            grid.innerHTML = items.map(function (item) {
+                var mediaCount = item.media.length;
+                var countLabel = mediaCount > 1 ? mediaCount + " peças" : "01 peça";
+                return (
+                    '<article class="va-card" data-id="' + item.id + '">' +
+                        '<div class="va-card__media">' +
+                            '<img src="' + item.cover + '" alt="' + item.title + ' — ' + item.client + '" loading="lazy" decoding="async">' +
+                        '</div>' +
+                        '<div class="va-card__body">' +
+                            '<div class="va-card__top">' +
+                                '<span class="case-card__tag">' + item.categoryLabel + '</span>' +
+                                '<span class="va-card__meta-right">' + countLabel + ' • ' + item.year + '</span>' +
+                            '</div>' +
+                            '<h2 class="va-card__title">' + item.title + '</h2>' +
+                            '<p class="va-card__client">' + item.client + '</p>' +
+                            '<p class="va-card__summary">' + item.summary + '</p>' +
+                            '<button type="button" class="va-card__action" data-open-id="' + item.id + '" aria-label="Ver construção e desdobramentos: ' + item.title + '">' +
+                                '<span>Ver construção e peças</span>' +
+                                '<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>' +
+                            '</button>' +
+                        '</div>' +
+                    '</article>'
+                );
+            }).join("");
+        }
+
+        function renderModalStage() {
+            if (!currentItem) return;
+            const mediaItem = currentItem.media[currentMediaIdx] || currentItem.media[0];
+            const stage = document.getElementById("vaModalStage");
+            const caption = document.getElementById("vaModalCaption");
+
+            stage.innerHTML = '<img src="' + mediaItem.src + '" alt="' + currentItem.title + ' — ' + mediaItem.label + '" decoding="async">';
+            caption.textContent = mediaItem.caption;
+
+            stageTabsEl.innerHTML = currentItem.media.map(function (m, idx) {
+                var active = idx === currentMediaIdx;
+                return (
+                    '<button type="button" class="va-stage-tab' + (active ? ' is-active' : '') + '" data-media-idx="' + idx + '" role="tab" aria-selected="' + (active ? 'true' : 'false') + '">' +
+                        m.label +
+                    '</button>'
+                );
+            }).join("");
+        }
+
+        function openModal(id) {
+            const item = VISUAL_WORKS.find(function (w) { return w.id === id; });
+            if (!item) return;
+
+            currentItem = item;
+            currentMediaIdx = 0;
+            lastFocused = document.activeElement;
+
+            document.getElementById("vaModalKicker").textContent = item.categoryLabel + " • " + item.client + " • " + item.year;
+            document.getElementById("vaModalTitle").textContent = item.title;
+            document.getElementById("vaModalBriefing").textContent = item.briefing;
+            document.getElementById("vaModalDirection").textContent = item.direction;
+            document.getElementById("vaModalProcess").textContent = item.process;
+            document.getElementById("vaModalSpecs").textContent = item.specs;
+
+            document.getElementById("vaModalSwatches").innerHTML = item.palette.map(function (hex) {
+                return (
+                    '<span class="va-swatch-pill">' +
+                        '<span class="va-swatch-dot" style="background:' + hex + ';"></span>' +
+                        '<span>' + hex + '</span>' +
+                    '</span>'
+                );
+            }).join("");
+
+            const linkWrap = document.getElementById("vaModalLinkWrap");
+            if (item.caseUrl) {
+                linkWrap.innerHTML = '<a href="' + item.caseUrl + '" class="btn btn--primary va-modal-link">' + item.caseLabel + ' &rarr;</a>';
+            } else {
+                linkWrap.innerHTML = "";
+            }
+
+            renderModalStage();
+            modal.classList.add("is-open");
+            modal.setAttribute("aria-hidden", "false");
+            document.body.style.overflow = "hidden";
+            modalClose.focus();
+        }
+
+        function closeModal() {
+            modal.classList.remove("is-open");
+            modal.setAttribute("aria-hidden", "true");
+            document.body.style.overflow = "";
+            if (lastFocused && typeof lastFocused.focus === "function") {
+                lastFocused.focus();
+            }
+        }
+
+        filterBtns.forEach(function (btn) {
+            btn.addEventListener("click", function () {
+                activeFilter = btn.getAttribute("data-filter");
+                filterBtns.forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+                renderGrid();
+            });
+        });
+
+        grid.addEventListener("click", function (e) {
+            const trigger = e.target.closest("[data-open-id]");
+            if (trigger) {
+                openModal(trigger.getAttribute("data-open-id"));
+            }
+        });
+
+        stageTabsEl.addEventListener("click", function (e) {
+            const tab = e.target.closest("[data-media-idx]");
+            if (tab) {
+                currentMediaIdx = Number(tab.getAttribute("data-media-idx"));
+                renderModalStage();
+            }
+        });
+
+        modalClose.addEventListener("click", closeModal);
+        modal.addEventListener("click", function (e) {
+            if (e.target === modal) closeModal();
+        });
+        document.addEventListener("keydown", function (e) {
+            if (e.key === "Escape" && modal.classList.contains("is-open")) {
+                closeModal();
+            }
+        });
+
+        renderGrid();
+    })();
+    </script>
+</body>
+</html>
