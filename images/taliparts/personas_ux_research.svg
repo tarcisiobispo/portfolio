@@ -1,0 +1,137 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" width="100%" height="100%" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #0b1120; border-radius: 12px; border: 1px solid #1e293b;">
+  <defs>
+    <linearGradient id="gradCard" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#0f172a" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="gradTeal" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#238f9c"/>
+      <stop offset="100%" stop-color="#14b8a6"/>
+    </linearGradient>
+    <linearGradient id="gradAmber" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#d97706"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="gradIndigo" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4f46e5"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1200" height="64" fill="#0f172a" border-top-left-radius="12" border-top-right-radius="12"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#1e293b" stroke-width="1"/>
+  
+  <rect x="36" y="22" width="8" height="20" rx="2" fill="url(#gradTeal)"/>
+  <text x="54" y="37" fill="#f8fafc" font-size="16" font-weight="700" letter-spacing="0.5">MAPEAMENTO DE PERSONAS &amp; JOBS-TO-BE-DONE (UX RESEARCH)</text>
+  <text x="1164" y="37" text-anchor="end" fill="#94a3b8" font-size="12" font-weight="600">TALIPARTS RESEARCH MATRIX</text>
+
+  <!-- CARD 1: O PROPRIETÁRIO PRÁTICO -->
+  <g transform="translate(36, 88)">
+    <rect width="360" height="356" rx="8" fill="url(#gradCard)" stroke="#334155" stroke-width="1"/>
+    <!-- Top badge bar -->
+    <path d="M 0 8 Q 0 0 8 0 L 352 0 Q 360 0 360 8 L 360 40 L 0 40 Z" fill="#1e293b"/>
+    <circle cx="28" cy="20" r="10" fill="#238f9c" fill-opacity="0.2"/>
+    <!-- User Icon -->
+    <path d="M 28 15 A 3 3 0 1 0 28 21 A 3 3 0 1 0 28 15 M 23 25 C 23 23 25 22 28 22 C 31 22 33 23 33 25" fill="none" stroke="#2dd4bf" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="48" y="25" fill="#f8fafc" font-size="13" font-weight="700">O PROPRIETÁRIO PRÁTICO</text>
+    <rect x="254" y="11" width="94" height="18" rx="9" fill="#042f2e" stroke="#14b8a6" stroke-width="1"/>
+    <text x="301" y="24" text-anchor="middle" fill="#2dd4bf" font-size="10" font-weight="700">DIY / UPGRADE</text>
+
+    <!-- Context -->
+    <text x="20" y="66" fill="#94a3b8" font-size="11" font-weight="600">PERFIL &amp; VEÍCULO</text>
+    <text x="20" y="84" fill="#e2e8f0" font-size="13" font-weight="500">Donos de populares (Gol, Onix, Celta, HB20)</text>
+    <text x="20" y="102" fill="#e2e8f0" font-size="13" font-weight="500">ou motociclistas urbanos (CG Titan 160).</text>
+
+    <!-- Pain Point Box -->
+    <rect x="16" y="122" width="328" height="68" rx="6" fill="#450a0a" fill-opacity="0.4" stroke="#991b1b" stroke-width="1"/>
+    <text x="28" y="142" fill="#f87171" font-size="11" font-weight="700">PRINCIPAL DOR &amp; ANSIEDADE DE COMPRA</text>
+    <text x="28" y="160" fill="#fca5a5" font-size="12">Medo de o rádio não caber no painel (1-DIN vs 2-DIN)</text>
+    <text x="28" y="176" fill="#fca5a5" font-size="12">ou retrovisor paralelo trepidar e quebrar a haste.</text>
+
+    <!-- UX Solution Trigger -->
+    <rect x="16" y="202" width="328" height="84" rx="6" fill="#042f2e" fill-opacity="0.4" stroke="#0f766e" stroke-width="1"/>
+    <text x="28" y="222" fill="#2dd4bf" font-size="11" font-weight="700">GATILHOS DE CONVERSÃO &amp; UX ADOTADOS</text>
+    <text x="28" y="240" fill="#ccfbf1" font-size="12">• Medidas exatas em mm (100x180x125 mm)</text>
+    <text x="28" y="258" fill="#ccfbf1" font-size="12">• Foto técnica do conector ISO e saídas RCA</text>
+    <text x="28" y="274" fill="#ccfbf1" font-size="12">• Especificação de Resina PP Copo 100% virgem</text>
+
+    <!-- JTBD Outcome -->
+    <line x1="16" y1="300" x2="344" y2="300" stroke="#334155" stroke-width="1"/>
+    <text x="20" y="322" fill="#94a3b8" font-size="10" font-weight="600">JOB TO BE DONE:</text>
+    <text x="20" y="338" fill="#38bdf8" font-size="12" font-weight="600">"Modernizar o som do carro sem surpresa técnica."</text>
+  </g>
+
+  <!-- CARD 2: O MOTORISTA DE APLICATIVO -->
+  <g transform="translate(420, 88)">
+    <rect width="360" height="356" rx="8" fill="url(#gradCard)" stroke="#334155" stroke-width="1"/>
+    <!-- Top badge bar -->
+    <path d="M 0 8 Q 0 0 8 0 L 352 0 Q 360 0 360 8 L 360 40 L 0 40 Z" fill="#1e293b"/>
+    <circle cx="28" cy="20" r="10" fill="#f59e0b" fill-opacity="0.2"/>
+    <!-- Car/Clock Icon -->
+    <circle cx="28" cy="20" r="6" fill="none" stroke="#fbbf24" stroke-width="1.8"/>
+    <polyline points="28 17 28 20 31 22" fill="none" stroke="#fbbf24" stroke-width="1.8" stroke-linecap="round"/>
+    <text x="48" y="25" fill="#f8fafc" font-size="13" font-weight="700">MOTORISTA DE APLICATIVO</text>
+    <rect x="254" y="11" width="94" height="18" rx="9" fill="#451a03" stroke="#d97706" stroke-width="1"/>
+    <text x="301" y="24" text-anchor="middle" fill="#fbbf24" font-size="10" font-weight="700">FROTISTA / UBER</text>
+
+    <!-- Context -->
+    <text x="20" y="66" fill="#94a3b8" font-size="11" font-weight="600">PERFIL &amp; ROTINA</text>
+    <text x="20" y="84" fill="#e2e8f0" font-size="13" font-weight="500">Roda 10h a 14h por dia no trânsito pesado.</text>
+    <text x="20" y="102" fill="#e2e8f0" font-size="13" font-weight="500">Depende de GPS espelhado e recarga contínua.</text>
+
+    <!-- Pain Point Box -->
+    <rect x="16" y="122" width="328" height="68" rx="6" fill="#450a0a" fill-opacity="0.4" stroke="#991b1b" stroke-width="1"/>
+    <text x="28" y="142" fill="#f87171" font-size="11" font-weight="700">PRINCIPAL DOR &amp; ANSIEDADE DE COMPRA</text>
+    <text x="28" y="160" fill="#fca5a5" font-size="12">Ficar com o veículo parado por atraso de frete ou</text>
+    <text x="28" y="176" fill="#fca5a5" font-size="12">adquirir multimídia que trava o espelhamento Waze.</text>
+
+    <!-- UX Solution Trigger -->
+    <rect x="16" y="202" width="328" height="84" rx="6" fill="#451a03" fill-opacity="0.4" stroke="#b45309" stroke-width="1"/>
+    <text x="28" y="222" fill="#fbbf24" font-size="11" font-weight="700">GATILHOS DE CONVERSÃO &amp; UX ADOTADOS</text>
+    <text x="28" y="240" fill="#fef3c7" font-size="12">• Despacho no mesmo dia (compras até 14h)</text>
+    <text x="28" y="258" fill="#fef3c7" font-size="12">• Operação Mercado Envios Full 24/7</text>
+    <text x="28" y="274" fill="#fef3c7" font-size="12">• Alerta: espelhamento estável na USB traseira</text>
+
+    <!-- JTBD Outcome -->
+    <line x1="16" y1="300" x2="344" y2="300" stroke="#334155" stroke-width="1"/>
+    <text x="20" y="322" fill="#94a3b8" font-size="10" font-weight="600">JOB TO BE DONE:</text>
+    <text x="20" y="338" fill="#f59e0b" font-size="12" font-weight="600">"Trabalhar com segurança e zero tempo de ociosidade."</text>
+  </g>
+
+  <!-- CARD 3: O MECÂNICO & REPARADOR B2B -->
+  <g transform="translate(804, 88)">
+    <rect width="360" height="356" rx="8" fill="url(#gradCard)" stroke="#334155" stroke-width="1"/>
+    <!-- Top badge bar -->
+    <path d="M 0 8 Q 0 0 8 0 L 352 0 Q 360 0 360 8 L 360 40 L 0 40 Z" fill="#1e293b"/>
+    <circle cx="28" cy="20" r="10" fill="#6366f1" fill-opacity="0.2"/>
+    <!-- Wrench Icon -->
+    <path d="M 25 15 L 29 19 M 29 15 L 25 19 M 31 17 L 33 19 L 29 23 L 23 23 L 23 20 Z" fill="none" stroke="#818cf8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="25" fill="#f8fafc" font-size="13" font-weight="700">MECÂNICO &amp; OFICINA B2B</text>
+    <rect x="254" y="11" width="94" height="18" rx="9" fill="#1e1b4b" stroke="#4f46e5" stroke-width="1"/>
+    <text x="301" y="24" text-anchor="middle" fill="#a5b4fc" font-size="10" font-weight="700">REPARADOR TÉCNICO</text>
+
+    <!-- Context -->
+    <text x="20" y="66" fill="#94a3b8" font-size="11" font-weight="600">PERFIL &amp; RESPONSABILIDADE</text>
+    <text x="20" y="84" fill="#e2e8f0" font-size="13" font-weight="500">Mecânicos e autoelétricas independentes.</text>
+    <text x="20" y="102" fill="#e2e8f0" font-size="13" font-weight="500">Repassam a peça diretamente ao cliente final.</text>
+
+    <!-- Pain Point Box -->
+    <rect x="16" y="122" width="328" height="68" rx="6" fill="#450a0a" fill-opacity="0.4" stroke="#991b1b" stroke-width="1"/>
+    <text x="28" y="142" fill="#f87171" font-size="11" font-weight="700">PRINCIPAL DOR &amp; ANSIEDADE DE COMPRA</text>
+    <text x="28" y="160" fill="#fca5a5" font-size="12">Receber peça falsificada sem lacre ou ter garantia</text>
+    <text x="28" y="176" fill="#fca5a5" font-size="12">recusada por distribuidor duvidoso sem NF-e.</text>
+
+    <!-- UX Solution Trigger -->
+    <rect x="16" y="202" width="328" height="84" rx="6" fill="#1e1b4b" fill-opacity="0.4" stroke="#4338ca" stroke-width="1"/>
+    <text x="28" y="222" fill="#818cf8" font-size="11" font-weight="700">GATILHOS DE CONVERSÃO &amp; UX ADOTADOS</text>
+    <text x="28" y="240" fill="#e0e7ff" font-size="12">• Lacre de fábrica e homologação Anatel</text>
+    <text x="28" y="258" fill="#e0e7ff" font-size="12">• Emissão obrigatória de NF-e ao consumidor</text>
+    <text x="28" y="274" fill="#e0e7ff" font-size="12">• Título com motorização e ano exato (SEO)</text>
+
+    <!-- JTBD Outcome -->
+    <line x1="16" y1="300" x2="344" y2="300" stroke="#334155" stroke-width="1"/>
+    <text x="20" y="322" fill="#94a3b8" font-size="10" font-weight="600">JOB TO BE DONE:</text>
+    <text x="20" y="338" fill="#a5b4fc" font-size="12" font-weight="600">"Garantir reputação técnica na entrega ao cliente."</text>
+  </g>
+</svg>

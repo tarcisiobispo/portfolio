@@ -3,22 +3,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sobre - Tarcisio Bispo de Araujo</title>
 
-    <meta name="description" content="Tarcisio Bispo de Araujo - designer de experiências humanas com atuação sólida em UX Design, pesquisa de usuários e desenvolvimento front-end.">
+    <meta name="description" content="Tarcisio Bispo de Araujo — Product &amp; UX Designer | UX Research &amp; Arquitetura de Informação. Experiência em Design de Produto, Design Systems, UX Research de campo e modelagem de negócio.">
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website">
     <meta property="og:title" content="Sobre - Tarcisio Bispo de Araujo">
-    <meta property="og:description" content="Designer de experiências humanas com foco em UX Design, pesquisa de usuários e desenvolvimento front-end.">
+    <meta property="og:description" content="Product &amp; UX Designer | UX Research &amp; Arquitetura de Informação. Experiência em Design de Produto, Design Systems, UX Research de campo e modelagem de negócio.">
     <meta property="og:url" content="https://tarcisiobispo.github.io/portfolio/sobre/">
-    <meta property="og:site_name" content="Portfólio UX - Tarcisio Bispo">
+    <meta property="og:site_name" content="Portfólio | Tarcisio Bispo de Araujo">
     <meta property="og:locale" content="pt_BR">
     
     <!-- Canonical URL -->
     <link rel="canonical" href="https://tarcisiobispo.github.io/portfolio/sobre/">
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ProfilePage",
+      "url": "https://tarcisiobispo.github.io/portfolio/sobre/",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://tarcisiobispo.github.io/portfolio/#person",
+        "name": "Tarcisio Bispo de Araujo",
+        "jobTitle": "Product & UX Designer | Design Sênior",
+        "url": "https://tarcisiobispo.github.io/portfolio/"
+      }
+    }
+    </script>
+
     <!--Styling-->
-    <link rel="stylesheet" href="../css/case-study-style.css">
-    <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="../css/case-study-style.css?v=1.5">
+    <link rel="stylesheet" href="../css/nav.css?v=1.5">
+    <link rel="stylesheet" href="../css/shared-motion.css?v=1.1">
 
     <!-- Favicon -->
     <link rel="icon" type="image/webp" href="/portfolio/favicon_uxproduct.webp">
@@ -72,6 +88,14 @@
             object-fit: cover;
             border-radius: var(--radius-sm);
             filter: grayscale(10%);
+            mix-blend-mode: multiply;
+        }
+
+        html[data-theme="dark"] .about__photo {
+            mix-blend-mode: normal;
+            border-radius: 12px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            filter: brightness(0.92) contrast(1.04);
         }
 
         @media (max-width: 768px) {
@@ -100,22 +124,22 @@
 
         .about__name {
             font-family: var(--font-family-serif);
-            font-size: clamp(1.5rem, 4vw, 2.25rem);
-            font-weight: 500;
-            line-height: 1.25;
+            font-size: clamp(1.85rem, 3.5vw, 2.5rem);
+            font-weight: 700;
+            line-height: 1.2;
             letter-spacing: -0.02em;
             color: var(--text-primary);
             margin: 0;
         }
 
         .about__title {
-            font-family: var(--font-family-serif);
-            font-size: clamp(1.5rem, 4vw, 2.25rem);
-            font-weight: 400;
-            line-height: 1.25;
-            letter-spacing: -0.02em;
-            color: var(--text-muted);
-            margin: 0;
+            font-family: var(--font-family-sans);
+            font-size: clamp(1.15rem, 2.5vw, 1.35rem);
+            font-weight: 600;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+            color: var(--brand-accent-dark, var(--text-muted));
+            margin: 0.35rem 0 0 0;
         }
 
         @media (min-width: 768px) {
@@ -137,9 +161,9 @@
 
         .about__text {
             font-family: var(--font-family-sans);
-            font-size: var(--font-size-base);
+            font-size: 1.06rem;
             font-weight: 400;
-            line-height: var(--line-height-base);
+            line-height: 1.68;
             color: var(--text-secondary);
             margin: 0;
         }
@@ -165,15 +189,15 @@
             align-items: center;
             gap: 10px;
             font-family: var(--font-family-sans);
-            font-size: var(--font-size-sm);
+            font-size: 0.95rem;
             font-weight: 600;
-            letter-spacing: 0.04em;
-            text-transform: uppercase;
+            letter-spacing: 0.01em;
+            text-transform: none;
             color: var(--text-primary);
             text-decoration: none;
-            padding: 14px 28px;
+            padding: 12px 24px;
             border: 1px solid var(--text-primary);
-            border-radius: var(--radius-sm);
+            border-radius: var(--radius-sm, 6px);
             transition: all 0.2s ease;
         }
 
@@ -220,7 +244,7 @@
             </button>
             
             <ul class="site-nav__menu">
-                <li><a href="./" class="site-nav__link">Sobre</a></li>
+                <li><a href="./" class="site-nav__link" aria-current="page">Sobre</a></li>
                 <li><a href="../contato/" class="site-nav__link">Entre em Contato</a></li>
                             <li>
                     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema de cor" title="Alternar tema claro/escuro">
@@ -246,27 +270,27 @@
 
     <main class="container" id="conteudo">
         
-        <div class="about__content">
+        <div class="about__content portfolio-reveal">
             
-            <picture><source data-generated="true" type="image/webp" srcset="../images/foto_sobre-320.webp 320w, ../images/foto_sobre-640.webp 640w, ../images/foto_sobre-960.webp 960w"><source data-generated="true" type="image/avif" srcset="../images/foto_sobre-320.avif 320w, ../images/foto_sobre-640.avif 640w, ../images/foto_sobre-960.avif 960w">
+            <picture class="portfolio-reveal" data-reveal-delay="1"><source data-generated="true" type="image/avif" srcset="../images/foto_sobre-320.avif 320w, ../images/foto_sobre-640.avif 640w, ../images/foto_sobre-960.avif 960w"><source data-generated="true" type="image/webp" srcset="../images/foto_sobre-320.webp 320w, ../images/foto_sobre-640.webp 640w, ../images/foto_sobre-960.webp 960w">
                 
                 
                 <source srcset="../images/foto_sobre.webp" type="image/webp">
-                <img src="../images/foto_sobre.webp" alt="Tarcisio Bispo de Araujo" class="about__photo">
+                <img src="../images/foto_sobre.webp" alt="Tarcisio Bispo de Araujo" class="about__photo" width="1024" height="1040">
             </picture>
 
-            <div class="about__text-column">
+            <div class="about__text-column portfolio-reveal" data-reveal-delay="2">
                 <header class="about__header">
                     <h1 class="about__name">Sobre</h1>
                 </header>
 
                 <div class="about__body">
                     <p class="about__text">
-                        Atuo há mais de 6 anos na estruturação de experiências digitais e físicas onde clareza, escala e rigor técnico são requisitos inegociáveis. Minha abordagem une arquitetura de informação profunda, design de sistemas e visão pragmática de negócio: desenhar soluções que não apenas encantam na superfície, mas sustentam a governança operacional e técnica no longo prazo.
+                        Com trajetória consolidada entre experiências corporativas e projetos independentes em Design, Produto e UX, estruturo experiências digitais e físicas em que clareza, escala e rigor técnico são requisitos inegociáveis. Minha abordagem une arquitetura de informação profunda, design de sistemas e visão pragmática de negócio: desenhar soluções que não apenas encantam na superfície, mas sustentam a governança operacional e técnica no longo prazo.
                     </p>
 
                     <p class="about__text">
-                        Minha trajetória transita por desafios de alta densidade, desde a reestruturação de ecossistemas legados no meio acadêmico e jurídico (FGV Direito SP) até campanhas omnichannel com integração phygital em escala nacional (Grupo Triunfante) e plataformas de comunicação institucional audiovisual (EA Filmes).
+                        Minha trajetória transita por desafios de alta densidade, desde a modelagem de Unit Economics, UX Research de campo e conformidade regulatória em e-commerce automotivo (TALIPARTS) e campanhas omnichannel em escala (Grupo Triunfante), até a reestruturação de ecossistemas legados no meio acadêmico (FGV Direito SP), vitrine consultiva (Delore) e plataformas audiovisuais (EA Filmes).
                     </p>
 
                     <p class="about__text">
@@ -290,6 +314,7 @@
     </main>
 
     <script src="../scripts/nav.js"></script>
+    <script src="../scripts/shared-motion.js"></script>
 
         <!-- cookie banner removed: site does not perform visitor tracking -->
 

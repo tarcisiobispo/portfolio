@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" role="img" aria-labelledby="diag-title diag-desc">
+  <title id="diag-title">Diagnóstico de Descoberta — Dores Recorrentes (DIREITO GV, 2012–2013)</title>
+  <desc id="diag-desc">Ranking qualitativo das principais dores mapeadas nos briefings, conversas com stakeholders e observação: 1. Integração entre espaços físicos e site, 2. Dificuldade em localizar eventos, 3. Acesso rápido à produção docente, 4. Acesso a notícias e debates acadêmicos.</desc>
+  <defs>
+    <style>
+      .bg { fill: #FFFFFF; }
+      .title { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 24px; font-weight: 700; fill: #0F172A; }
+      .subtitle { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 400; fill: #475569; }
+      .label { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 16px; font-weight: 700; fill: #0F172A; }
+      .sublabel { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 400; fill: #475569; }
+      .level { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #002D5A; letter-spacing: 0.04em; }
+      .footer { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 400; fill: #64748B; }
+    </style>
+  </defs>
+
+  <rect width="960" height="520" rx="12" class="bg"/>
+  <rect x="0.5" y="0.5" width="959" height="519" rx="12" fill="none" stroke="#E2E8F0"/>
+
+  <!-- Header -->
+  <text x="48" y="56" class="title">Diagnóstico de Descoberta: Dores Mais Recorrentes</text>
+  <text x="48" y="80" class="subtitle">Ranking qualitativo de fricções relatadas por estudantes, docentes e áreas internas durante o levantamento (2012–2013)</text>
+  <line x1="48" y1="100" x2="912" y2="100" stroke="#E2E8F0" stroke-width="1"/>
+
+  <!-- Row 1 -->
+  <g transform="translate(48, 128)">
+    <text x="0" y="22" class="label">1. Busca por integração entre espaços físicos e site</text>
+    <text x="0" y="42" class="sublabel">Desconexão entre a comunicação da TV corporativa no campus e o que estava em destaque no portal.</text>
+    <rect x="0" y="54" width="864" height="14" rx="7" fill="#E2E8F0"/>
+    <rect x="0" y="54" width="760" height="14" rx="7" fill="#002D5A"/>
+    <text x="864" y="22" text-anchor="end" class="level">IMPACTO CRÍTICO</text>
+  </g>
+
+  <!-- Row 2 -->
+  <g transform="translate(48, 218)">
+    <text x="0" y="22" class="label">2. Dificuldade em localizar eventos</text>
+    <text x="0" y="42" class="sublabel">Página legada fragmentada dificultava encontrar datas, inscrições e programação acadêmica.</text>
+    <rect x="0" y="54" width="864" height="14" rx="7" fill="#E2E8F0"/>
+    <rect x="0" y="54" width="660" height="14" rx="7" fill="#0F4C81"/>
+    <text x="864" y="22" text-anchor="end" class="level">ALTA FRICÇÃO</text>
+  </g>
+
+  <!-- Row 3 -->
+  <g transform="translate(48, 308)">
+    <text x="0" y="22" class="label">3. Necessidade de acesso rápido à produção docente</text>
+    <text x="0" y="42" class="sublabel">Falta de categorização clara e filtro direto para localizar professores, pesquisadores e publicações.</text>
+    <rect x="0" y="54" width="864" height="14" rx="7" fill="#E2E8F0"/>
+    <rect x="0" y="54" width="560" height="14" rx="7" fill="#2563EB"/>
+    <text x="864" y="22" text-anchor="end" class="level">ALTA FRICÇÃO</text>
+  </g>
+
+  <!-- Row 4 -->
+  <g transform="translate(48, 398)">
+    <text x="0" y="22" class="label">4. Interesse em notícias e debates acadêmicos</text>
+    <text x="0" y="42" class="sublabel">Conteúdos editoriais e produção científica dispersos, sem vitrine unificada no 1º nível.</text>
+    <rect x="0" y="54" width="864" height="14" rx="7" fill="#E2E8F0"/>
+    <rect x="0" y="54" width="460" height="14" rx="7" fill="#60A5FA"/>
+    <text x="864" y="22" text-anchor="end" class="level">FRICÇÃO RECORRENTE</text>
+  </g>
+
+  <!-- Footer -->
+  <text x="48" y="496" class="footer">Nota metodológica: escala visual estritamente ordinal/qualitativa (sem percentuais), reconstruída a partir dos levantamentos de 2012–2013.</text>
+</svg>

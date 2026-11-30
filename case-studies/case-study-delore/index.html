@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Delore: Vitrine Consultiva e Conversational Commerce na Operação Solo | Tarcisio Bispo de Araujo</title>
+
+    <meta name="description" content="Estudo de caso UX/UI e Estratégia de Produto: o pivô de um e-commerce tradicional para uma vitrine consultiva aplicada entre 2012 e 2014, com protótipo funcional de portfólio e Design System documentado.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Delore: Vitrine Consultiva e Conversational Commerce na Operação Solo | Tarcisio Bispo de Araujo">
+    <meta property="og:description" content="Estratégia de Produto e Prontidão Operacional: o pivô de um e-commerce tradicional para uma vitrine consultiva aplicada entre 2012 e 2014.">
+    <meta property="og:image" content="https://tarcisiobispo.github.io/portfolio/images/delore/delore_cover.webp">
+    <meta property="og:url" content="https://tarcisiobispo.github.io/portfolio/case-studies/case-study-delore/">
+    <meta property="og:site_name" content="Portfólio UX | Tarcisio Bispo">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Delore: Vitrine Consultiva e Conversational Commerce na Operação Solo">
+    <meta name="twitter:description" content="Estratégia de Produto e Prontidão Operacional na Delore: alinhando design digital à operação solo real.">
+    <meta name="twitter:image" content="https://tarcisiobispo.github.io/portfolio/images/delore/delore_cover.webp">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://tarcisiobispo.github.io/portfolio/case-studies/case-study-delore/">
+
+    <!-- Styling -->
+    <link rel="stylesheet" href="../../css/case-study-style.css">
+    <link rel="stylesheet" href="../../css/case-editorial.css">
+    <link rel="stylesheet" href="../../css/shared-motion.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="../../favicon_uxproduct.webp">
+    <link rel="icon" type="image/png" href="../../favicon_uxproduct.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../favicon_uxproduct.png">
+
+    <!-- Google Fonts: Source Sans 3 & Source Serif 4 (Padrão Oficial do Portfólio) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "Delore: Vitrine Consultiva e Conversational Commerce na Operação Solo",
+      "description": "Estudo de caso UX/UI e Estratégia de Produto na Delore: vitrine digital de moda e acessórios com vendas consultivas no WhatsApp.",
+      "author": {
+        "@type": "Person",
+        "@id": "https://tarcisiobispo.github.io/portfolio/#person",
+        "name": "Tarcisio Bispo de Araujo",
+        "jobTitle": "Product & UX Designer"
+      },
+      "datePublished": "2025-01-01",
+      "dateModified": "2026-11-19",
+      "image": "https://tarcisiobispo.github.io/portfolio/images/delore/delore_cover.webp",
+      "url": "https://tarcisiobispo.github.io/portfolio/case-studies/case-study-delore/",
+      "about": {
+        "@type": "Thing",
+        "name": "Product Design & CRO",
+        "description": "Curadoria de moda feminina, vitrine consultiva, design system e conversão assistida"
+      }
+    }
+    </script>
+    <script src="../../scripts/theme-init.js"></script>
+</head>
+<body data-case="delore">
+    <a class="skip-link" href="#conteudo">Pular para conteúdo</a>
+
+    <!-- Navigation -->
+    <nav class="site-nav site-nav--light" role="navigation" aria-label="Navegação principal">
+        <div class="site-nav__inner">
+            <a href="../../" class="site-nav__brand">Tarcisio Bispo de Araujo</a>
+            <button class="site-nav__toggle" aria-label="Menu" aria-expanded="false">
+                <span class="site-nav__toggle-icon"></span>
+            </button>
+            <ul class="site-nav__menu">
+                <li><a href="../../sobre/" class="site-nav__link">Sobre</a></li>
+                <li><a href="../../contato/" class="site-nav__link">Entre em Contato</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema de cor" title="Alternar tema claro/escuro">
+                        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Lightbox Container -->
+    <div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada da imagem">
+        <div class="lightbox-content">
+            <button class="lightbox-close" aria-label="Fechar">×</button>
+            <img alt="Visualização da imagem" id="lightbox-img">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <main class="container" id="conteudo">
+
+        <!-- ABERTURA: HERO + SNAPSHOT SIMÉTRICO + PROVA VISUAL -->
+        <header class="case-header">
+            <p class="case-header__kicker">Delore Moda &amp; Acessórios</p>
+            <h1 class="case-header__title">Vitrine Consultiva e Conversational Commerce na Operação Solo</h1>
+            <p class="case-subtitle">Como recusar o checkout automatizado protegeu a margem de uma operação solo de moda feminina e reduziu a jornada de compra de 7 para 3 etapas assistidas.</p>
+
+            <div class="case-meta">
+                <div class="case-meta-basic">
+                    <div class="case-meta-item">
+                        <span class="case-meta-label">Meu papel</span>
+                        <span class="case-meta-value">Product Design, UX Research (CRO), Arquitetura de Informação &amp; Design System</span>
+                    </div>
+                    <div class="case-meta-item">
+                        <span class="case-meta-label">Colaboração</span>
+                        <span class="case-meta-value">Atuação direta com a fundadora (decisão de negócio, catálogo e rotina de atendimento)</span>
+                    </div>
+                    <div class="case-meta-item">
+                        <span class="case-meta-label">Período</span>
+                        <span class="case-meta-value">2012–2014 (original) • 2025–2026 (protótipo)</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Snapshot 4 Colunas (Nota metodológica consolidada em um único ponto) -->
+        <section class="ce-snapshot" aria-label="Resumo executivo do projeto">
+            <p class="ce-snapshot__eyebrow">Snapshot do Projeto</p>
+            <div class="ce-snapshot__grid">
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Problema &amp; Restrição</span>
+                    <p class="ce-snapshot__value">Digitalizar um catálogo boutique de peças unitárias (P/M/G e 36–42) em operação solo sem ERP, evitando rupturas e logística reversa.</p>
+                </div>
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Decisão-chave</span>
+                    <p class="ce-snapshot__value">Pivô do checkout tradicional (7 etapas) para vitrine consultiva (3 etapas) com guia de medidas e mensagem pré-preenchida no WhatsApp.</p>
+                </div>
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Entregas</span>
+                    <p class="ce-snapshot__value">Vitrine responsiva, estados de exceção, iterações de CRO via heatmaps, Brandbook, Design System (WCAG AA) e protótipo ao vivo.</p>
+                </div>
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Escopo &amp; Transparência</span>
+                    <p class="ce-snapshot__value">Projeto real de 2012–2014 (Google Analytics e Crazy Egg). Sem acesso aos registros brutos após o encerramento, a síntese foca decisões de campo e protótipo reconstruído.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Palco Visual na Primeira Dobra -->
+        <figure class="ce-stage">
+            <img alt="Prévia da Vitrine Interativa Delore com peças de estúdio" class="zoomable-image" decoding="async" fetchpriority="high" height="640" src="../../images/delore/delore_vitrine_roupas.webp" width="1024"/>
+            <figcaption class="ce-stage__caption">
+                Vitrine Digital Delore: catálogo editorial com conferência humana de estoque e fechamento consultivo no WhatsApp.
+                <a href="./app/index.html" target="_blank" rel="noopener noreferrer">Explorar protótipo ao vivo →</a>
+            </figcaption>
+        </figure>
+
+        <!-- Barra Horizontal Sticky de Capítulos -->
+        <nav class="ce-chapters" aria-label="Navegação por capítulos do estudo de caso">
+            <ul class="ce-chapters__list">
+                <li><a class="ce-chapters__link" href="#risco-negocio">01. Risco de negócio</a></li>
+                <li><a class="ce-chapters__link" href="#decisao-estrategica">02. Pivô 7 → 3 etapas</a></li>
+                <li><a class="ce-chapters__link" href="#evidencias-interface">03. Evidências de CRO</a></li>
+                <li><a class="ce-chapters__link" href="#solucao-produto">04. Solução e protótipo</a></li>
+                <li><a class="ce-chapters__link" href="#design-system">05. Design System</a></li>
+                <li><a class="ce-chapters__link" href="#impacto-escala">06. Impacto e escala</a></li>
+            </ul>
+        </nav>
+
+        <div class="content-body">
+            <article class="case-content">
+
+                <!-- MÓDULO 01: O RISCO DE NEGÓCIO -->
+                <section class="ce-section ce-section--first" id="risco-negocio">
+                    <h2><span class="underline-text">01. Por que um checkout tradicional quebraria a margem da operação solo</span></h2>
+                    <p class="case-study-text ce-prose">
+                        Sem controle de estoque integrado, o direito de arrependimento e o custo de logística reversa tornavam o checkout automático financeiramente inviável para uma empreendedora solo.
+                    </p>
+
+                    <div class="ce-strip-3" aria-label="Três camadas do diagnóstico de risco">
+                        <div>
+                            <h3 class="ce-strip__title">Marco legal da época (2013)</h3>
+                            <p class="ce-strip__desc">O Decreto nº 7.962/2013, o art. 49 do CDC e o STJ (REsp 1.340.604/RJ) consolidaram que o ônus da devolução no arrependimento recai sobre a loja.</p>
+                        </div>
+                        <div>
+                            <h3 class="ce-strip__title">Realidade operacional</h3>
+                            <p class="ce-strip__desc">Estoque unitário sem ERP e preços 30% a 40% abaixo do shopping: qualquer venda duplicada ou troca mal gerida corroía a rentabilidade.</p>
+                        </div>
+                        <div>
+                            <h3 class="ce-strip__title">Referência setorial atual</h3>
+                            <p class="ce-strip__desc">Como referência contemporânea (não métrica da loja), a devolução na moda online brasileira gira em <strong>~25%</strong> (Fashion Trends 2026 / Quality Digital), com custo extra de até <strong>+30%</strong> sobre reembolsos (ACI Worldwide).</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 02: A DECISÃO ESTRATÉGICA (PIVÔ 7 -> 3 ETAPAS) -->
+                <section class="ce-section" id="decisao-estrategica">
+                    <h2><span class="underline-text">02. O pivô que reduziu a jornada de 7 para 3 etapas assistidas</span></h2>
+                    <p class="case-study-text ce-prose">
+                        Na primeira proposta, desenhei um e-commerce convencional com carrinho e gateway. Em alinhamento com a fundadora, descartamos a automação para espelhar a capacidade real de conferência física de estoque.
+                    </p>
+
+                    <div class="ce-compare" aria-label="Comparativo entre o checkout descartado e a vitrine consultiva adotada">
+                        <div class="ce-compare__col ce-compare__col--reject">
+                            <span class="ce-compare__eyebrow">Fluxo Descartado • 7 Etapas</span>
+                            <h3 class="ce-compare__title">Checkout Automatizado Tradicional</h3>
+                            <p class="ce-compare__metric">Alto risco</p>
+                            <p class="ce-compare__desc">Vitrine → Produto → Carrinho → Frete → Cadastro → Gateway → Confirmação cega de estoque, gerando rupturas, estornos e atrito jurídico.</p>
+                        </div>
+                        <div class="ce-compare__col ce-compare__col--approve">
+                            <span class="ce-compare__eyebrow">Fluxo Adotado • 3 Etapas</span>
+                            <h3 class="ce-compare__title">Vitrine Consultiva Assistida</h3>
+                            <p class="ce-compare__metric">Validação real</p>
+                            <p class="ce-compare__desc">Vitrine (status de estoque) → Modal PDP (Fotos + Guia de Medidas + Tamanho) → WhatsApp pré-preenchido (SKU + Preço) para fechamento seguro.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 03: EVIDÊNCIAS DE CRO E TRADE-OFFS -->
+                <section class="ce-section" id="evidencias-interface">
+                    <h2><span class="underline-text">03. Onde a conversão exigiu ceder o minimalismo estético</span></h2>
+                    <p class="case-study-text ce-prose">
+                        Iterações com <strong>Google Analytics, Testes de Conteúdo e Crazy Egg</strong> (heatmaps e clickmaps), somadas à escuta das clientes, revelaram três fricções diretas de descoberta.
+                    </p>
+
+                    <div class="ce-matrix" aria-label="Achados comportamentais e ajustes de interface">
+                        <div class="ce-matrix__row">
+                            <div><strong>Heatmaps &amp; Leitura em F</strong></div>
+                            <div>
+                                <span class="ce-matrix__label">Fricção</span>
+                                <p class="ce-matrix__text">Botão neutro do WhatsApp (verde só no hover) passava despercebido no topo.</p>
+                            </div>
+                            <div>
+                                <span class="ce-matrix__label">Ajuste aplicado</span>
+                                <p class="ce-matrix__text">Adotado verde fixo (<code>#15803D</code>) no CTA principal, priorizando conversão sobre minimalismo puro.</p>
+                            </div>
+                        </div>
+                        <div class="ce-matrix__row">
+                            <div><strong>Clickmaps nas Peças</strong></div>
+                            <div>
+                                <span class="ce-matrix__label">Fricção</span>
+                                <p class="ce-matrix__text">Compradoras abriam a peça e buscavam um botão de ação logo abaixo da foto.</p>
+                            </div>
+                            <div>
+                                <span class="ce-matrix__label">Ajuste aplicado</span>
+                                <p class="ce-matrix__text">Replicado o CTA verde contextual em cada card e modal, preservando o destaque da fotografia.</p>
+                            </div>
+                        </div>
+                        <div class="ce-matrix__row">
+                            <div><strong>Escuta &amp; Estoque (4–5 un.)</strong></div>
+                            <div>
+                                <span class="ce-matrix__label">Fricção</span>
+                                <p class="ce-matrix__text">Clientes hesitavam em chamar no WhatsApp sem confirmar tamanho e caimento.</p>
+                            </div>
+                            <div>
+                                <span class="ce-matrix__label">Ajuste aplicado</span>
+                                <p class="ce-matrix__text">Guia de medidas e grade integrados ao modal antes do clique para contato.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 04: A SOLUÇÃO NO PRODUTO E PROTÓTIPO AO VIVO -->
+                <section class="ce-section" id="solucao-produto">
+                    <h2><span class="underline-text">04. A vitrine desenhada para evitar atritos antes do WhatsApp</span></h2>
+                    <p class="case-study-text ce-prose">
+                        A interface trata os três estados de exceção da venda assistida diretamente no fluxo — sem cliques mortos, sem dúvidas repetitivas de caimento e com horário de SLA explícito.
+                    </p>
+
+                    <!-- Bloco Unificado: Estados de Exceção + Prova Visual (sem duplicação) -->
+                    <div class="prototype-proof-section reveal">
+                        <div class="prototype-proof-grid" aria-label="Estados de exceção resolvidos na interface">
+                            <figure class="prototype-proof-card">
+                                <div class="prototype-proof-card__chat">
+                                    <div class="prototype-proof-card__chat-head">Vitrine DELORE</div>
+                                    <div class="prototype-proof-card__stock">ESGOTADO</div>
+                                    <div class="prototype-proof-card__action">Avisar Reposição ou Ver Similares</div>
+                                </div>
+                                <figcaption>
+                                    <span class="prototype-proof-card__step">01 • Estoque sem cliques mortos</span>
+                                    <strong>Estado de estoque antes do clique</strong>
+                                    <span>Selo <code>ESGOTADO</code> redireciona para curadoria de similares em vez de encerrar a jornada.</span>
+                                </figcaption>
+                            </figure>
+                            <figure class="prototype-proof-card">
+                                <picture>
+<source sizes="(max-width: 768px) 100vw, 380px" srcset="../../images/delore/delore_guia_medidas-320.webp 320w, ../../images/delore/delore_guia_medidas-640.webp 640w, ../../images/delore/delore_guia_medidas-960.webp 960w" type="image/webp"/>
+<img alt="Guia de medidas da vitrine Delore" class="zoomable-image" decoding="async" height="267" loading="lazy" src="../../images/delore/delore_guia_medidas-960.webp" width="960"/>
+</picture>
+                                <figcaption>
+                                    <span class="prototype-proof-card__step">02 • Decisão de caimento</span>
+                                    <strong>Medidas integradas ao modal</strong>
+                                    <span>Grades (P/M/G e 36–42) e medidas corporais disponíveis antes da conversa.</span>
+                                </figcaption>
+                            </figure>
+                            <figure class="prototype-proof-card">
+                                <div class="prototype-proof-card__chat">
+                                    <div class="prototype-proof-card__chat-head">DELORE · WhatsApp</div>
+                                    <div class="prototype-proof-card__bubble">
+                                        <strong>Vestido Acetinado Terracota (VT-001)</strong>
+                                        <span>Tamanho: M · R$ 240,00</span>
+                                        <em>Ainda está disponível?</em>
+                                    </div>
+                                </div>
+                                <figcaption>
+                                    <span class="prototype-proof-card__step">03 • Contexto &amp; SLA explícito</span>
+                                    <strong>Contexto pronto + horário visível</strong>
+                                    <span>SKU, tamanho e preço chegam prontos; microcopy abaixo do CTA informa o SLA (Seg–Sex 9h–18h, Sáb 9h–13h).</span>
+                                </figcaption>
+                            </figure>
+                        </div>
+                    </div>
+
+                    <!-- Galeria Aberta: Modal PDP + Experiência Mobile-First -->
+                    <div class="ce-gallery-2" aria-label="Modal de produto e experiência mobile da Delore">
+                        <figure>
+                            <picture>
+<source sizes="(max-width: 768px) 100vw, 390px" srcset="../../images/delore/delore_produto_pulseira_ouro-320.webp 320w, ../../images/delore/delore_produto_pulseira_ouro.webp 355w" type="image/webp"/>
+<img alt="Modal de produto aberto mostrando bracelete ouro martelado com seleção de tamanho e CTA WhatsApp" class="zoomable-image" decoding="async" height="699" loading="lazy" src="../../images/delore/delore_produto_pulseira_ouro.webp" width="355"/>
+</picture>
+                            <figcaption><strong>Modal PDP:</strong> foto integral sem cortes, seletor de grade, preço e CTA contextual direto para o WhatsApp.</figcaption>
+                        </figure>
+                        <figure>
+                            <picture>
+<source sizes="(max-width: 768px) 100vw, 390px" srcset="../../images/delore/delore_mobile_flow-320.webp 320w, ../../images/delore/delore_mobile_flow-390.webp 390w, ../../images/delore/delore_mobile_flow-480.webp 480w, ../../images/delore/delore_mobile_flow.webp 486w" type="image/webp"/>
+<img alt="Fluxo Mobile-First da Delore" class="zoomable-image" decoding="async" height="880" loading="lazy" src="../../images/delore/delore_mobile_flow.webp" width="486"/>
+</picture>
+                            <figcaption><strong>Experiência Mobile-First (390px):</strong> catálogo compacto, busca rápida e transição direta para atendimento.</figcaption>
+                        </figure>
+                    </div>
+
+                    <!-- Clímax: Protótipo Interativo ao Vivo -->
+                    <div class="app-showcase-box app-showcase-box--editorial">
+                        <div class="app-showcase-content">
+                            <div class="app-editorial-eyebrow">
+                                <span class="app-editorial-dot" aria-hidden="true"></span>
+                                <span>Reconstrução funcional com dados simulados</span>
+                            </div>
+                            <h3 class="app-showcase-title">Vitrine Interativa DELORE ao Vivo</h3>
+                            <p class="app-showcase-desc">Teste filtros por categoria, busca instantânea, modais de roupas e semijoias, guia de medidas e o disparo de mensagem estruturada com os estados de exceção ativos.</p>
+                            <p class="app-editorial-specs">10 peças de estúdio • Guia de medidas • Manual de Identidade</p>
+                            <div class="app-showcase-actions">
+                                <a href="./app/index.html" class="app-launch-btn" target="_blank" rel="noopener noreferrer">
+                                    <span>Explorar protótipo ao vivo</span>
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                                </a>
+                                <a href="./app/manual-identidade.html" class="app-launch-btn app-launch-btn--secondary" target="_blank" rel="noopener noreferrer">
+                                    <span>Ver brandbook</span>
+                                </a>
+                            </div>
+                        </div>
+                        <div class="app-showcase-stage">
+                            <a href="./app/index.html" class="app-showcase-frame" target="_blank" rel="noopener noreferrer" aria-label="Explorar a vitrine interativa da Delore ao vivo">
+                                <img src="../../images/delore/delore_vitrine_roupas.webp" alt="Prévia da Vitrine Interativa Delore com peças de estúdio" width="1024" height="640" loading="lazy">
+                                <span class="app-frame-hover-pill" aria-hidden="true">
+                                    Testar vitrine
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 05: DESIGN SYSTEM E MARCA -->
+                <section class="ce-section" id="design-system">
+                    <h2><span class="underline-text">05. Bastidores do sistema: tokens WCAG AA, tipografia e marca</span></h2>
+                    <div class="ce-prose">
+                        <p class="case-study-text">
+                            O Design System separa a identidade boutique original (2012–2014) dos tokens funcionais adicionados à web para legibilidade e contraste verificado em <strong>WCAG AA</strong>:
+                        </p>
+                        <ul class="process-list">
+                            <li><span class="token-swatch swatch--delore-carvao" aria-hidden="true"></span><strong>Carvão Delore (<code>#313131</code>) &amp; Areia Editorial (<code>#F7F6F2</code>):</strong> base institucional e fundo suave para fotografia de estúdio.</li>
+                            <li><span class="token-swatch swatch--delore-vinho" aria-hidden="true"></span><strong>Vinho Promo (<code>#750E40</code>) &amp; Âmbar Verão (<code>#D95B00</code>):</strong> acentos sazonais e badges de 20% Off.</li>
+                            <li><span class="token-swatch swatch--delore-meta" aria-hidden="true"></span><strong>Cinza Metadados (<code>#666666</code>):</strong> legendas e SKUs com contraste AA <strong>5,31:1</strong> sobre Areia e <strong>5,74:1</strong> sobre branco.</li>
+                            <li><span class="token-swatch swatch--delore-whatsapp" aria-hidden="true"></span><strong>WhatsApp Direct (<code>#15803D</code>):</strong> CTA consultivo com contraste AA <strong>5,0:1</strong> com texto branco.</li>
+                        </ul>
+                    </div>
+
+                    <figure class="ce-stage">
+                        <picture>
+<source sizes="(max-width: 768px) 100vw, 1200px" srcset="../../images/delore/delore_hero_alto_verao-320.webp 320w, ../../images/delore/delore_hero_alto_verao-640.webp 640w, ../../images/delore/delore_hero_alto_verao-960.webp 960w, ../../images/delore/delore_hero_alto_verao.webp 1200w" type="image/webp"/>
+<img alt="Carrossel de campanha Alto Verão da vitrine Delore" class="zoomable-image" decoding="async" height="520" loading="lazy" src="../../images/delore/delore_hero_alto_verao.webp" width="1200"/>
+</picture>
+                        <figcaption class="ce-stage__caption">Aplicação dos tokens em campanha Alto Verão com navegação fixa e hierarquia boutique.</figcaption>
+                    </figure>
+
+                    <details class="ce-drawer">
+                        <summary>
+                            <span>Ver painel consolidado de identidade visual, tipografia e Brandbook</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </summary>
+                        <div class="ce-drawer__body">
+                            <div class="ce-gallery-2">
+                                <figure>
+                                    <picture>
+<source sizes="(max-width: 768px) 100vw, 1200px" srcset="../../images/delore/delore_case_study_board-320.webp 320w, ../../images/delore/delore_case_study_board-640.webp 640w, ../../images/delore/delore_case_study_board-960.webp 960w, ../../images/delore/delore_case_study_board.webp 1200w" type="image/webp"/>
+<img alt="Painel visual contemporâneo da identidade e do fluxo da Delore" class="zoomable-image" decoding="async" height="900" loading="lazy" src="../../images/delore/delore_case_study_board.webp" width="1200"/>
+</picture>
+                                    <figcaption>Painel consolidado da identidade visual, aplicações da marca e arquitetura da vitrine.</figcaption>
+                                </figure>
+                                <figure>
+                                    <picture>
+<source sizes="(max-width: 768px) 100vw, 1200px" srcset="../../images/delore/delore_brandbook-320.webp 320w, ../../images/delore/delore_brandbook-640.webp 640w, ../../images/delore/delore_brandbook.webp 960w" type="image/webp"/>
+<img alt="Modal do Brandbook Delore aberto com paleta de cores e especificações do logotipo" class="zoomable-image" decoding="async" height="700" loading="lazy" src="../../images/delore/delore_brandbook.webp" width="960"/>
+</picture>
+                                    <figcaption>Brandbook interativo integrado ao protótipo com paleta oficial e normas de redução mínima.</figcaption>
+                                </figure>
+                            </div>
+                        </div>
+                    </details>
+                </section>
+
+                <!-- MÓDULO 06: IMPACTO, MÉTRICAS E GATILHOS DE ESCALA -->
+                <section class="ce-section" id="impacto-escala">
+                    <h2><span class="underline-text">06. Impacto observado, métricas de controle e gatilhos de escala</span></h2>
+
+                    <div class="ce-strip-3" aria-label="Impacto qualitativo, KPIs e trade-off do canal manual">
+                        <div>
+                            <h3 class="ce-strip__title">Impacto qualitativo</h3>
+                            <p class="ce-strip__desc">CTAs verdes contextuais e guia de medidas elevaram o volume de pedidos, visitas domiciliares e peças vendidas, mantendo conferência real de estoque.</p>
+                        </div>
+                        <div>
+                            <h3 class="ce-strip__title">Plano de medição (KPIs)</h3>
+                            <p class="ce-strip__desc">Cliques no CTA → pedidos pagos, abertura do guia de medidas, <strong>aderência ao SLA publicado</strong> e separação entre <strong>troca (receita retida) vs. estorno (receita perdida)</strong>.</p>
+                        </div>
+                        <div>
+                            <h3 class="ce-strip__title">Trade-off da velocidade humana</h3>
+                            <p class="ce-strip__desc">O canal manual zera a venda sem estoque, mas transfere o gargalo para o tempo de resposta humano em acessos noturnos ou picos de campanha.</p>
+                        </div>
+                    </div>
+
+                    <div class="ce-prose">
+                        <h3 class="case-study-subheading">Gatilhos de escala (WhatsApp Manual → Checkout + ERP)</h3>
+                        <ul class="process-list">
+                            <li><strong>1. Capacidade útil (SLA):</strong> quando o volume diário impedir cumprir o horário publicado, gerando abandono mensurável de leads quentes.</li>
+                            <li><strong>2. Retaguarda &amp; ERP:</strong> controle confiável de estoque multicanal, emissão fiscal recorrente e conciliação em escala.</li>
+                            <li><strong>3. Margem &amp; Modelo Híbrido:</strong> automatizar acessórios primeiro e manter consultoria humana em alfaiataria.</li>
+                        </ul>
+
+                        <h3 class="case-study-subheading">Aprendizados</h3>
+                        <ul class="process-list">
+                            <li><strong>Prontidão operacional antes do padrão de mercado:</strong> adaptar a arquitetura à logística real evita soluções tecnicamente bonitas que quebram a margem.</li>
+                            <li><strong>Conversão acima da estética isolada:</strong> adotar o verde fixo no CTA provou que clareza de ação supera o minimalismo cromático quando há risco de abandono.</li>
+                            <li><strong>Trade-offs explícitos orientam a evolução:</strong> documentar o limite do canal manual cria critérios objetivos para decidir o momento exato de investir em ERP.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- Navegação de Estudos de Caso do Portfólio -->
+                <nav class="case-study-nav" aria-label="Navegação entre estudos de caso">
+                    <div class="case-study-nav__center">
+                        <a href="../../contato/" class="btn btn--primary">Quero conversar sobre este projeto</a>
+                    </div>
+                    <div class="case-study-nav__row">
+                        <a href="../case-study-fgv/" class="btn btn--ghost case-study-nav__prev">← Estudo Anterior: FGV Direito SP</a>
+                        <a href="../case-study-ea-filmes/" class="btn btn--ghost case-study-nav__next">Próximo Estudo: EA Filmes →</a>
+                    </div>
+                    <div class="case-study-nav__center">
+                        <a href="../../" class="btn btn--ghost">Voltar à Galeria de Projetos</a>
+                    </div>
+                </nav>
+
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Tarcisio Bispo de Araujo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../../scripts/nav.js"></script>
+    <script src="../../scripts/shared-motion.js"></script>
+    <script src="../../scripts/case-study.js"></script>
+</body>
+</html>

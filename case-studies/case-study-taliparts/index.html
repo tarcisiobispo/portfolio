@@ -1,0 +1,1220 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="author" content="Tarcisio Bispo de Araujo">
+
+    <title>TALIPARTS: Unit Economics, UX Research e Protocolo Visual 360° | Tarcisio Bispo de Araujo</title>
+
+
+
+    <meta name="description" content="Estudo de caso no padrão executivo: modelagem financeira de viabilidade (R$ 10 a R$ 600), pesquisa de campo com oficinas, personas comportamentais com UI Spec, matriz JTBD e protocolo visual 360° no e-commerce automotivo.">
+
+
+
+    <!-- Open Graph / Facebook -->
+
+    <meta property="og:type" content="article">
+
+    <meta property="og:title" content="TALIPARTS: Unit Economics, UX Research e Protocolo Visual 360°">
+
+    <meta property="og:description" content="Como modelagem quantitativa de ROI, pesquisa exploratória com mais de 10 fornecedores e oficinas, personas com UI Spec e protocolo visual 360° estruturaram a arquitetura de prevenção a devoluções da TALIPARTS.">
+
+    <meta property="og:image" content="https://tarcisiobispo.github.io/portfolio/images/taliparts/og-taliparts-case.png">
+
+    <meta property="og:url" content="https://tarcisiobispo.github.io/portfolio/case-studies/case-study-taliparts/">
+
+    <meta property="og:site_name" content="Portfólio UX | Tarcisio Bispo de Araujo">
+
+    <meta property="og:locale" content="pt_BR">
+
+
+
+    <!-- Twitter -->
+
+    <meta name="twitter:card" content="summary_large_image">
+
+    <meta name="twitter:title" content="TALIPARTS: Unit Economics, UX Research e Protocolo Visual 360°">
+
+    <meta name="twitter:description" content="Modelagem de margem líquida, pesquisa de campo com oficinas, personas comportamentais com UI Spec e protocolo visual 360° para autopeças e som automotivo.">
+
+    <meta name="twitter:image" content="https://tarcisiobispo.github.io/portfolio/images/taliparts/og-taliparts-case.png">
+
+
+
+    <!-- Canonical URL -->
+
+    <link rel="canonical" href="https://tarcisiobispo.github.io/portfolio/case-studies/case-study-taliparts/">
+
+
+
+    <!-- Favicon -->
+
+    <link rel="icon" type="image/webp" href="../../favicon_uxproduct.webp">
+
+    <link rel="icon" type="image/png" href="../../favicon_uxproduct.png">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="../../favicon_uxproduct.png">
+
+    <!-- Google Fonts: Source Sans 3 & Source Serif 4 (Padrão Oficial do Portfólio) -->
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+
+    <!-- Master Case Study Stylesheet -->
+    <link rel="stylesheet" href="../../css/case-study-style.css">
+    <link rel="stylesheet" href="../../css/case-editorial.css">
+    <link rel="stylesheet" href="../../css/shared-motion.css">
+
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+
+
+
+    <!-- Schema.org structured data -->
+
+    <script type="application/ld+json">
+
+    {
+
+      "@context": "https://schema.org",
+
+      "@type": "CreativeWork",
+
+      "name": "TALIPARTS: Unit Economics, UX Research e Protocolo Visual 360°",
+
+      "description": "Estudo de caso integrando Business Strategy (Unit Economics de R$ 10 a R$ 600), pesquisa mista de campo com oficinas, 3 personas com UI Spec, matriz JTBD e protocolo visual 360°.",
+
+      "author": {
+
+        "@type": "Person",
+        "@id": "https://tarcisiobispo.github.io/portfolio/#person",
+
+        "name": "Tarcisio Bispo de Araujo",
+
+        "jobTitle": "Product Strategist, UX Researcher & UX/UI Designer"
+
+      },
+
+      "datePublished": "2023-01-01",
+      "dateModified": "2026-11-19",
+
+      "image": "https://tarcisiobispo.github.io/portfolio/images/taliparts/og-taliparts-case.png",
+
+      "url": "https://tarcisiobispo.github.io/portfolio/case-studies/case-study-taliparts/",
+
+      "about": {
+
+        "@type": "Thing",
+
+        "name": "Estratégia de Negócios, Unit Economics (ROI), UX Research & Protocolo Visual 360°",
+
+        "description": "Modelagem de ROI e margem de contribuição em marketplaces (R$ 10 a R$ 600), pesquisa de campo com mecânicos, personas com UI Spec e protocolo de fotos 360° para prevenção de devoluções."
+
+      }
+
+    }
+
+    </script>
+
+
+
+    <link rel="stylesheet" href="../../css/taliparts-case.css">
+    <script src="../../scripts/theme-init.js"></script>
+</head>
+<body data-case="taliparts">
+    <a class="skip-link" href="#conteudo">Pular para conteúdo</a>
+<!-- Navigation -->
+
+    <nav class="site-nav site-nav--light" role="navigation" aria-label="Navegação principal">
+
+        <div class="site-nav__inner">
+
+            <a href="../../" class="site-nav__brand">Tarcisio Bispo de Araujo</a>
+
+            <button class="site-nav__toggle" aria-label="Menu" aria-expanded="false">
+
+                <span class="site-nav__toggle-icon"></span>
+
+            </button>
+
+            <ul class="site-nav__menu">
+
+                <li><a href="../../sobre/" class="site-nav__link">Sobre</a></li>
+
+                <li><a href="../../contato/" class="site-nav__link">Entre em Contato</a></li>
+
+                            <li>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema de cor" title="Alternar tema claro/escuro">
+                        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+
+    <!-- Lightbox Container (Supports both Images and Vector SVG Inspection) -->
+
+    <div class="lightbox-overlay" id="lightbox" role="dialog" aria-modal="true" aria-label="Visualização ampliada">
+
+        <div class="lightbox-content">
+
+            <button class="lightbox-close" aria-label="Fechar">×</button>
+
+            <div class="tp-u-1" id="lightbox-stage"></div>
+
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+
+        </div>
+
+    </div>
+
+    <!-- Modal Nativo Web-First: Amostra Reconciliada de 10 SKUs-Âncora (Fonte Única de Verdade) -->
+    <div class="data-modal-overlay" id="modalAmostraSkus" role="dialog" aria-modal="true" aria-labelledby="modalAmostraSkusTitle" aria-hidden="true" onclick="if(event.target===this) closeAmostraSkusModal();">
+        <div class="data-modal-container">
+            <div class="data-modal-header">
+                <div class="data-modal-title-group">
+                    <span class="data-modal-kicker">Single Source of Truth &bull; Mercado Livre Brasil (2º Sem/2023)</span>
+                    <h3 class="data-modal-title" id="modalAmostraSkusTitle">Amostra Reconciliada de 10 SKUs-Âncora (4 Clusters)</h3>
+                    <p class="data-modal-desc">DRE unitária fechada sob premissa única: <strong>Clássico 11,5% / Premium 16,5%</strong> + <strong>Simples Nacional 4,0%</strong> (Anexo I, 1ª faixa) + Frete Mercado Envios Reputação Verde (50% desc. &ge; R$ 79). Trava de governança: margem &ge; 12% e lucro nominal &ge; R$ 15,00.</p>
+                </div>
+                <button type="button" class="data-modal-close" id="btnCloseAmostraSkusModal" onclick="closeAmostraSkusModal()" aria-label="Fechar janela de amostra reconciliada">&times;</button>
+            </div>
+            <div class="data-modal-body">
+                <div class="benchmark-table-wrapper">
+                    <table class="benchmark-table">
+                        <thead>
+                            <tr>
+                                <th>SKU / Kit (Cluster)</th>
+                                <th>Venda</th>
+                                <th>CMV</th>
+                                <th>Emb. / Fixo</th>
+                                <th>Frete ML</th>
+                                <th>Lucro Clássico (11,5%)</th>
+                                <th>Lucro Premium (16,5%)</th>
+                                <th>Decisão</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td><strong>Kit Central LE-6312 + Câm. + Moldura</strong> (C3)</td>
+                                <td>R$ 600,00</td>
+                                <td>R$ 315,00</td>
+                                <td>R$ 6,00</td>
+                                <td>R$ 29,00</td>
+                                <td><strong style="color:#047857;">+R$ 157,00 (26,2%)</strong></td>
+                                <td>+R$ 127,00 (21,2%)</td>
+                                <td><span class="badge-green">Aprovado (Kit Escala)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Central Multimídia LE-6312 Solo</strong> (C3)</td>
+                                <td>R$ 409,00</td>
+                                <td>R$ 249,00</td>
+                                <td>R$ 6,00</td>
+                                <td>R$ 27,65</td>
+                                <td><strong style="color:#047857;">+R$ 62,95 (15,4%)</strong></td>
+                                <td>+R$ 42,51 (10,4%)*</td>
+                                <td><span class="badge-green">Aprovado (Só Clássico)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Lote Clássico Automotivo</strong> (C3)</td>
+                                <td>R$ 249,00</td>
+                                <td>R$ 130,00</td>
+                                <td>R$ 6,00</td>
+                                <td>R$ 21,90</td>
+                                <td><strong style="color:#047857;">+R$ 52,50 (21,1%)</strong></td>
+                                <td>+R$ 40,05 (16,1%)</td>
+                                <td><span class="badge-green">Aprovado (Kit)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Som 1-DIN Lelong LE-6303 Topo</strong> (C3)</td>
+                                <td>R$ 179,90</td>
+                                <td>R$ 80,00</td>
+                                <td>R$ 6,00</td>
+                                <td>R$ 19,40</td>
+                                <td><strong style="color:#047857;">+R$ 46,61 (25,9%)</strong></td>
+                                <td>+R$ 37,62 (20,9%)</td>
+                                <td><span class="badge-green">Aprovado (Giro)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Power Bank 10.000mAh Homologado</strong> (C1)</td>
+                                <td>R$ 118,00</td>
+                                <td>R$ 48,00</td>
+                                <td>R$ 6,00</td>
+                                <td>R$ 19,00</td>
+                                <td><strong style="color:#047857;">+R$ 26,71 (22,6%)</strong></td>
+                                <td>+R$ 20,81 (17,6%)</td>
+                                <td><span class="badge-blue">Aprovado (Reputação)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Som 1-DIN Lelong LE-6303 Base</strong> (C3)</td>
+                                <td>R$ 140,00</td>
+                                <td>R$ 68,00</td>
+                                <td>R$ 6,00</td>
+                                <td>R$ 19,40</td>
+                                <td><strong style="color:#047857;">+R$ 24,90 (17,8%)</strong></td>
+                                <td>+R$ 17,90 (12,8%)</td>
+                                <td><span class="badge-green">Aprovado (Entrada)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Par Retrovisor Moto F800 M10</strong> (C2)</td>
+                                <td>R$ 89,90</td>
+                                <td>R$ 28,00</td>
+                                <td>R$ 6,00</td>
+                                <td>R$ 19,00</td>
+                                <td><strong style="color:#047857;">+R$ 22,96 (25,5%)</strong></td>
+                                <td>+R$ 18,47 (20,5%)</td>
+                                <td><span class="badge-green">Aprovado (Curva A)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Suporte Magnético Neodímio &lt; R$ 79</strong> (C1)</td>
+                                <td>R$ 39,90</td>
+                                <td>R$ 16,00</td>
+                                <td>R$ 8,00</td>
+                                <td>R$ 0,00</td>
+                                <td><strong style="color:#92400E;">+R$ 9,71 (24,3%)</strong></td>
+                                <td>+R$ 7,72 (19,3%)</td>
+                                <td><span class="badge-amber">Restrito a Kit (&lt; R$ 15)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Chaveiro Universal &lt; R$ 79</strong> (C4)</td>
+                                <td>R$ 19,90</td>
+                                <td>R$ 5,00</td>
+                                <td>R$ 8,00</td>
+                                <td>R$ 0,00</td>
+                                <td><strong style="color:#991B1B;">+R$ 3,81 (19,1%)</strong></td>
+                                <td>+R$ 2,82 (14,2%)</td>
+                                <td><span class="badge-red">Reprovado (&lt; R$ 15)</span></td>
+                            </tr>
+                            <tr>
+                                <td><strong>Lâmpadas Pingo T10 LED &lt; R$ 79</strong> (C4)</td>
+                                <td>R$ 12,00</td>
+                                <td>R$ 2,50</td>
+                                <td>R$ 8,00</td>
+                                <td>R$ 0,00</td>
+                                <td><strong style="color:#991B1B;">-R$ 0,36 (-3,0%)</strong></td>
+                                <td>-R$ 0,96 (-8,0%)</td>
+                                <td><span class="badge-red">Reprovado (Prejuízo)</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="audit-footnote" style="margin-top:1rem;">
+                    <strong>Notas Técnicas de Auditoria:</strong> *No anúncio Premium (16,5%), a LE-6312 avulsa cai para 10,4% (abaixo do piso de 12%), validando a priorização do Kit 2-DIN. <strong>Logística Reversa Multicanal:</strong> no Mercado Livre (defeito/divergência), 1 devolução (~R$ 22,00) anula ~6 vendas do Chaveiro; na loja própria Nuvemshop (Art. 49 CDC, frete ida + volta ~R$ 38,00), anula ~10 vendas.
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Especializado: Benchmark Competitivo em Som & Multimídia (Acesso sem corte horizontal) -->
+    <div class="data-modal-overlay" id="modalBenchmarkCompetitivo" role="dialog" aria-modal="true" aria-labelledby="modalBenchmarkTitle" aria-hidden="true">
+        <div class="data-modal-container">
+            <div class="data-modal-header">
+                <div class="data-modal-title-group">
+                    <span class="data-modal-kicker">Auditoria de Fornecedores &bull; Som &amp; Multimídia Automotiva</span>
+                    <h3 class="data-modal-title" id="modalBenchmarkTitle">Matriz de Homologação Técnica &amp; Benchmark Competitivo</h3>
+                    <p class="data-modal-desc">Comparativo de 6 fabricantes no Mercado Livre confrontando Custo de Aquisição (BOM), Preço Praticado, Nível de Risco Técnico (relatos de oficinas e reviews), Homologação Anatel e Viabilidade de Negócio.</p>
+                </div>
+                <button type="button" class="data-modal-close" id="btnCloseBenchmarkModal" aria-label="Fechar janela de benchmark">&times;</button>
+            </div>
+
+            <div class="data-modal-body">
+                <table class="modal-data-table">
+                    <thead>
+                        <tr>
+                            <th class="tp-u-2">Marca / Fabricante</th>
+                            <th class="tp-u-3">Modelos Auditados</th>
+                            <th class="num-col tp-u-4">Custo Atacado</th>
+                            <th class="num-col tp-u-4">Preço ML</th>
+                            <th class="num-col tp-u-5">Risco Técnico</th>
+                            <th class="tp-u-6">Homologação &amp; Instalação</th>
+                            <th class="tp-u-7">Diagnóstico de Negócio &amp; Decisão</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="row-highlight--approved">
+                            <td><strong>Lelong</strong></td>
+                            <td>LE-6303 (1-DIN)<br>LE-6312 (MP5 7")</td>
+                            <td class="num-col">R$ 68 a R$ 249</td>
+                            <td class="num-col">R$ 147 a R$ 600</td>
+                            <td class="num-col"><span class="badge-green">Baixo</span></td>
+                            <td><span class="badge-blue">Anatel Oficial</span> &bull; Chicote ISO 16 vias (ISO 10487) + 4 RCA + USB Traseira</td>
+                            <td><strong>HOMOLOGADA (Carro-Chefe):</strong> Melhor equilíbrio entre margem líquida (R$ 22,96 a R$ 157,00/unid), estabilidade de espelhamento e blindagem jurídica.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>IT-Blue</strong></td>
+                            <td>Linha Som Bluetooth / Cabos / Power Banks</td>
+                            <td class="num-col">R$ 75 a R$ 280</td>
+                            <td class="num-col">R$ 159 a R$ 580</td>
+                            <td class="num-col"><span class="badge-green">Baixo</span></td>
+                            <td><span class="badge-blue">Anatel Oficial</span> &bull; Excelente acabamento</td>
+                            <td><strong>APROVADA EM ELETRÔNICOS:</strong> Excelente para Power Banks e Cabos Tipo-C; em som automotivo, a Lelong ofereceu melhores condições de lote mínimo.</td>
+                        </tr>
+                        <tr class="row-highlight--warning">
+                            <td><strong>Knup</strong></td>
+                            <td>KP-RA901 / KP-C19 (1-DIN e 2-DIN)</td>
+                            <td class="num-col">R$ 62 a R$ 225</td>
+                            <td class="num-col">R$ 129 a R$ 490</td>
+                            <td class="num-col"><span class="badge-amber">Moderado</span></td>
+                            <td>Certificação variável &bull; Ruído estático em saídas amplificadas</td>
+                            <td><strong>REPROVADA:</strong> Recorrência de relatos de trocas em garantia e devoluções por aquecimento excessivo na carcaça.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Roadstar / H-Tech</strong></td>
+                            <td>RS-404BR / HT-1122 CarPlay</td>
+                            <td class="num-col">R$ 110 a R$ 390</td>
+                            <td class="num-col">R$ 189 a R$ 699</td>
+                            <td class="num-col"><span class="badge-green">Baixo</span></td>
+                            <td>Anatel Regular &bull; Boa confiabilidade técnica</td>
+                            <td><strong>MONITORADA:</strong> Produtos de excelente qualidade, porém o custo de entrada exigia capital inicial superior ao orçamento delimitado pela proprietária.</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Positron / Pioneer</strong></td>
+                            <td>MVH-98UB / SP2230BT (Marcas Líderes 1-DIN)</td>
+                            <td class="num-col">R$ 280 a R$ 850</td>
+                            <td class="num-col">R$ 349 a R$ 999</td>
+                            <td class="num-col"><span class="badge-green">Muito Baixo</span></td>
+                            <td>Anatel / Linha de Montagem Oficial</td>
+                            <td><strong>REPROVADA PARA ENTRADA:</strong> Margem líquida reduzida (8% a 11%) pela guerra direta com grandes revendedores e distribuidores oficiais.</td>
+                        </tr>
+                        <tr class="row-highlight--danger">
+                            <td><strong>Genéricos White-Label</strong></td>
+                            <td>Modelos 7010B / 7018B (Importação sem marca)</td>
+                            <td class="num-col">R$ 45 a R$ 170</td>
+                            <td class="num-col">R$ 99 a R$ 380</td>
+                            <td class="num-col"><span class="badge-red">Crítico</span></td>
+                            <td>Sem Anatel &bull; Fiação fora de padrão &bull; Sem manual em português</td>
+                            <td><strong>DESCARTADA:</strong> Risco severo de suspensão da conta no Mercado Livre por falta de homologação e alto volume de reclamações.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+
+            <div class="data-modal-footer">
+                <span class="data-modal-footer-note">Benchmark qualitativo cruzado com modelagem de DRE, entrevistas exploratórias com mais de 10 fornecedores e oficinas parceiras, análise de reviews públicos e registros da Anatel.</span>
+                <button type="button" class="btn-data-modal-secondary" id="btnBottomCloseBenchmarkModal">Fechar Janela</button>
+            </div>
+        </div>
+    </div>
+
+
+
+
+    <main class="container" id="conteudo">
+
+        <!-- ABERTURA: HERO + SNAPSHOT SIMÉTRICO (.ce-snapshot) -->
+        <header class="case-header">
+            <p class="case-header__kicker">TALIPARTS E-commerce</p>
+            <h1 class="case-header__title">Unit Economics, UX Research e Protocolo Visual 360°</h1>
+            <p class="case-subtitle">Como a modelagem de margem líquida (+100 SKUs) e a pesquisa em oficinas mecânicas redefiniram o catálogo e eliminaram devoluções técnicas antes do checkout.</p>
+
+            <div class="case-meta">
+                <div class="case-meta-basic">
+                    <div class="case-meta-item">
+                        <span class="case-meta-label">Meu papel</span>
+                        <span class="case-meta-value">Product Strategist, UX Researcher &amp; UX/UI Designer</span>
+                    </div>
+                    <div class="case-meta-item">
+                        <span class="case-meta-label">Colaboração</span>
+                        <span class="case-meta-value">Fundadora (estratégia/DRE), 6 fabricantes auditados e +10 oficinas instaladoras</span>
+                    </div>
+                    <div class="case-meta-item">
+                        <span class="case-meta-label">Período</span>
+                        <span class="case-meta-value">2022 – 2023</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Snapshot 4 colunas limpo (zero caixas aninhadas, zero card órfão) -->
+        <section class="ce-snapshot" aria-label="Resumo executivo do projeto">
+            <p class="ce-snapshot__eyebrow">Snapshot do Projeto</p>
+            <div class="ce-snapshot__grid">
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Problema</span>
+                    <p class="ce-snapshot__value">Itens abaixo de R$ 60 perdiam até 40,2% da receita em taxas fixas e embalagem; anúncios sem dados técnicos geravam devoluções por erro de instalação.</p>
+                </div>
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Decisão-chave</span>
+                    <p class="ce-snapshot__value">Trava de lucro mínimo (R$ 15,00 e 12%), descarte de itens irregulares (CONTRAN 970/2022) e pivô para áudio automotivo com Protocolo Visual 360°.</p>
+                </div>
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Entregas</span>
+                    <p class="ce-snapshot__value">DRE unitária (+100 SKUs), pesquisa com +300 reviews e oficinas, especificação de interface (UI Spec), fotos técnicas 360° e handoff multicanal.</p>
+                </div>
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Status &amp; Transparência</span>
+                    <p class="ce-snapshot__value">Catálogo homologado (+15,4% a +26,2%) e arquitetura (Nuvemshop, Bling, Kangu) aprovados em handoff; operação pausada pela fundadora por motivos pessoais.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Barra Horizontal Sticky de Capítulos -->
+        <nav class="ce-chapters" aria-label="Navegação por capítulos do estudo de caso">
+            <ul class="ce-chapters__list">
+                <li><a class="ce-chapters__link" href="#unit-economics">01. Margem e Unit Economics</a></li>
+                <li><a class="ce-chapters__link" href="#pesquisa-campo">02. Pesquisa → UI Spec</a></li>
+                <li><a class="ce-chapters__link" href="#corte-estrategico">03. Corte estratégico</a></li>
+                <li><a class="ce-chapters__link" href="#protocolo-360">04. Protocolo Visual 360°</a></li>
+                <li><a class="ce-chapters__link" href="#impacto-metas">05. Entregas e metas</a></li>
+                <li><a class="ce-chapters__link" href="#aprendizados">06. Aprendizados e ecossistema</a></li>
+            </ul>
+        </nav>
+
+        <div class="content-body">
+            <article class="case-content">
+
+                <!-- MÓDULO 01: UNIT ECONOMICS -->
+                <section class="ce-section ce-section--first" id="unit-economics">
+                    <h2><span class="underline-text">01. Por que produtos abaixo de R$ 60 corroíam a margem da operação</span></h2>
+                    <p class="case-study-text ce-prose">
+                        Auditei catálogos de 15 distribuidores (Mercado Livre, Shopee e Magalu) modelando comissão, Simples Nacional (4%), taxa fixa (R$ 6,00), embalagem (R$ 2,00) e frete reverso. O diagnóstico provou que vender utilidades baratas para ganhar volume gerava caixa negativo a cada devolução.
+                    </p>
+
+                    <div class="ce-compare" aria-label="Comparativo direto de margem antes e depois do pivô">
+                        <div class="ce-compare__col ce-compare__col--reject">
+                            <span class="ce-compare__eyebrow">Descartado • Ticket R$ 19,90</span>
+                            <h3 class="ce-compare__title">Chaveiro Universal (Alto Giro)</h3>
+                            <p class="ce-compare__metric">+R$ 3,81</p>
+                            <p class="ce-compare__desc">Taxa fixa + embalagem consomem <strong>40,2% da receita</strong>. Uma única devolução anula o lucro líquido de <strong>6 a 10 vendas</strong>.</p>
+                        </div>
+                        <div class="ce-compare__col ce-compare__col--approve">
+                            <span class="ce-compare__eyebrow">Aprovado • Ticket R$ 249,00</span>
+                            <h3 class="ce-compare__title">Lote Automotivo (Áudio &amp; Kits)</h3>
+                            <p class="ce-compare__metric">+R$ 52,50</p>
+                            <p class="ce-compare__desc">Custo fixo dilui para <strong>2,4% da receita</strong> (margem de 21,1%). Uma devolução é absorvida por <strong>menos de 1 venda</strong>.</p>
+                        </div>
+                    </div>
+
+                    <!-- Simulador Interativo sob demanda (100% do JS preservado sem poluir a primeira leitura) -->
+                    <details class="ce-drawer">
+                        <summary>
+                            <span>Explorar simulador interativo de DRE e auditoria de +100 SKUs (opcional)</span>
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                        </summary>
+                        <div class="ce-drawer__body">
+                <div class="exec-dashboard" id="execDashboard" aria-label="Painel Executivo de Unit Economics">
+
+                    <!-- CABEÇALHO EXECUTIVO PADRÃO -->
+                    <div class="exec-dashboard-header">
+                                                <div class="exec-headline-block">
+                            <h3 class="exec-main-headline">
+                                Por que produtos abaixo de R$ 60 geram <span class="text-danger-underline">erosão operacional</span>.
+                            </h3>
+                            <p class="exec-subhead">
+                                A taxa fixa de canal e embalagem (R$ 8,00) devora <strong class="tp-u-14">40,2% da receita</strong> em itens de ticket baixo como o Chaveiro (R$ 19,90), mas dilui-se para apenas <strong class="tp-u-15">2,4% da receita</strong> no Lote Automotivo (R$ 249,00).
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- NÍVEL 1: SÍNTESE EXECUTIVA (RESUMO RÁPIDO DE 20s PARA RH) -->
+                    <div class="exec-summary-card" id="execSummaryCard">
+                        <div class="summary-card-head">
+                            <span class="summary-tag">Impacto no Caixa • Regra Real ML (Barreira R$ 79)</span>
+                            <span class="summary-metric">Contraste de Escala Real: <strong>16,7x de diluição</strong> no peso do custo fixo</span>
+                        </div>
+
+                        <!-- Grid Comparativo das 2 Barras 100% -->
+                        <div class="summary-bars-grid">
+                            <!-- Chaveiro R$ 19,90 (Reprovado) -->
+                            <div class="summary-item-card reprovado">
+                                <div class="summary-item-meta">
+                                    <div class="summary-item-title-col">
+                                        <span class="item-name">A. Chaveiro Universal</span>
+                                        <span class="item-ticket">Ticket: R$ 19,90 • Markup 4x sobre CMV R$ 5,00</span>
+                                    </div>
+                                    <span class="item-badge badge-reprovado">+R$ 3,81 (19,1%) • REPROVADO</span>
+                                </div>
+                                <div class="summary-bar-track" aria-label="Composição da receita do Chaveiro Universal">
+                                    <div class="bar-seg seg-cmv" style="width:25.1%;" title="CMV: R$ 5,00 (25,1%)">25,1%</div>
+                                    <div class="bar-seg seg-var" style="width:15.5%;" title="Comissão Clássico 11,5% (R$ 2,29) + Simples 4% (R$ 0,80): R$ 3,09 (15,5%)">15,5%</div>
+                                    <div class="bar-seg seg-fix" style="width:40.2%;" title="Taxa Fixa ML (R$ 6) + Embalagem (R$ 2): R$ 8,00 (40,2%)">40,2%</div>
+                                    <div class="bar-seg seg-prof-danger" style="width:19.1%;" title="Lucro Líquido: R$ 3,81 (19,1%)">19,1%</div>
+                                </div>
+                                <div class="bar-legend-grid">
+                                    <div class="bar-legend-item"><span class="legend-dot seg-cmv"></span><span class="legend-label">CMV</span><span class="legend-val">R$ 5,00</span></div>
+                                    <div class="bar-legend-item"><span class="legend-dot seg-var"></span><span class="legend-label">Com.+Imp.</span><span class="legend-val">R$ 3,09</span></div>
+                                    <div class="bar-legend-item"><span class="legend-dot seg-fix"></span><span class="legend-label">Fixo+Emb.</span><span class="legend-val">R$ 8,00</span></div>
+                                    <div class="bar-legend-item"><span class="legend-dot seg-prof-danger"></span><span class="legend-label">Lucro</span><span class="legend-val">+R$ 3,81</span></div>
+                                </div>
+                                <div class="summary-item-alert">
+                                    A taxa fixa + embalagem devora <strong>40,2%</strong> da receita e derruba o lucro nominal para R$ 3,81 (abaixo do piso de R$ 15,00). 1 devolução anula <strong>~6 vendas</strong> no ML (R$ 22,00) ou <strong>~10 vendas</strong> na loja própria/CDC (R$ 38,00).
+                                </div>
+                            </div>
+
+                            <!-- Lote Automotivo R$ 249,00 (Aprovado) -->
+                            <div class="summary-item-card aprovado">
+                                <div class="summary-item-meta">
+                                    <div class="summary-item-title-col">
+                                        <span class="item-name">B. Pivot Automotivo: Lote Clássico</span>
+                                        <span class="item-ticket">Ticket: R$ 249,00 • Estratégia de Kitagem &amp; Escala</span>
+                                    </div>
+                                    <span class="item-badge badge-aprovado">+R$ 52,50 (21,1%) • APROVADO</span>
+                                </div>
+                                <div class="summary-bar-track" aria-label="Composição da receita do Lote Clássico">
+                                    <div class="bar-seg seg-cmv" style="width:52.2%;" title="CMV: R$ 130,00 (52,2%)">52,2%</div>
+                                    <div class="bar-seg seg-var" style="width:24.3%;" title="Comissão 11,5% + Simples 4% + Frete R$ 21,90: R$ 60,50 (24,3%)">24,3%</div>
+                                    <div class="bar-seg seg-fix-small" style="width:2.4%;" title="Embalagem + Rateio Fixo (isento de taxa fixa >= R$ 79): R$ 6,00 (2,4%)"></div>
+                                    <div class="bar-seg seg-prof-success" style="width:21.1%;" title="Lucro Líquido: R$ 52,50 (21,1%)">21,1%</div>
+                                </div>
+                                <div class="bar-legend-grid">
+                                    <div class="bar-legend-item"><span class="legend-dot seg-cmv"></span><span class="legend-label">CMV</span><span class="legend-val">R$ 130,00</span></div>
+                                    <div class="bar-legend-item"><span class="legend-dot seg-var"></span><span class="legend-label">Var.+Frete</span><span class="legend-val">R$ 60,50</span></div>
+                                    <div class="bar-legend-item"><span class="legend-dot seg-fix-small"></span><span class="legend-label">Emb./Fixo</span><span class="legend-val">R$ 6,00</span></div>
+                                    <div class="bar-legend-item"><span class="legend-dot seg-prof-success"></span><span class="legend-label">Lucro</span><span class="legend-val">+R$ 52,50</span></div>
+                                </div>
+                                <div class="summary-item-alert success">
+                                    Acima de R$ 79 não há taxa fixa de canal; embalagem + rateio fixo (R$ 6,00) representam apenas <strong>2,4%</strong>. Margem blindada: 1 devolução é absorvida por menos de 1 venda.
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- CTA DO RECRUTADOR / RH: EXPANDIR O SIMULADOR COMPLETO -->
+                        <div class="summary-cta-wrap">
+                            <button type="button" class="btn-toggle-sim" id="btnToggleSim" onclick="toggleExecutiveSimulator()">
+                                <span class="btn-label" id="btnToggleLabel">Explorar Simulador Financeiro</span>
+                                <span class="btn-chevron" id="btnToggleChevron">
+                                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="6 9 12 15 18 9"></polyline></svg>
+                                </span>
+                            </button>
+                            <span class="cta-microcopy">Simulação interativa com modalidade Clássico/Premium, regra real dos R$ 79, kitagem, cascata DRE e estresse reverso.</span>
+                        </div>
+                    </div>
+
+                    <!-- NÍVEL 2: O SIMULADOR EXECUTIVO COMPLETO (PROGRESSIVE DISCLOSURE) -->
+                    <div class="exec-expanded-container tp-u-24" id="execExpandedContainer">
+
+                        <!-- ATO 1: SELETOR DE SKUs, MODALIDADE ML & SLIDER CONTÍNUO -->
+                        <div class="sim-act-card">
+                            <div class="sim-act-header">
+                                <div class="sim-act-title-wrap">
+                                    <span class="act-tag">Ato 1 • Selecione um SKU Auditado ou Arraste o Ticket</span>
+                                    <h4>Inspecione o ponto exato de inflexão da margem líquida</h4>
+                                </div>
+                                <div class="listing-mode-switch" role="group" aria-label="Modalidade de anúncio no Mercado Livre">
+                                    <button type="button" id="btnModeClassico" class="listing-mode-btn active" onclick="setListingMode('classico')">
+                                        Clássico <span>11,5%</span>
+                                    </button>
+                                    <button type="button" id="btnModePremium" class="listing-mode-btn" onclick="setListingMode('premium')">
+                                        Premium <span>16,5%</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Pílulas dos 8 SKUs Reais -->
+                            <div id="skuPillsContainer" class="sku-pills-row"></div>
+
+                            <!-- Barra de Simulação de Kitagem (Pivot Estratégico para Itens < R$ 60) -->
+                            <div id="kitPivotBar" class="kit-pivot-bar">
+                                <div class="kit-pivot-info">
+                                    <span class="kit-pivot-tag">Estratégia de Pivot • Kitagem</span>
+                                    <span class="kit-pivot-desc" id="kitPivotDesc">Teste agrupar este SKU em lote para diluir a taxa fixa de R$ 6,00 em um único pedido:</span>
+                                </div>
+                                <div class="kit-pivot-actions" role="group" aria-label="Simular venda em kit">
+                                    <button type="button" class="kit-btn active" data-kit="1" onclick="setKitMultiplier(1)">Avulso (1x)</button>
+                                    <button type="button" class="kit-btn" data-kit="3" onclick="setKitMultiplier(3)">Kit 3x</button>
+                                    <button type="button" class="kit-btn" data-kit="5" onclick="setKitMultiplier(5)">Kit 5x</button>
+                                </div>
+                            </div>
+
+                            <!-- Slider Contínuo com Snap Magnético -->
+                            <div class="sim-slider-box">
+                                <div class="slider-head">
+                                    <label for="priceRangeSlider" class="slider-label">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="4" y1="21" x2="4" y2="14"></line><line x1="4" y1="10" x2="4" y2="3"></line><line x1="12" y1="21" x2="12" y2="12"></line><line x1="12" y1="8" x2="12" y2="3"></line><line x1="20" y1="21" x2="20" y2="16"></line><line x1="20" y1="12" x2="20" y2="3"></line><line x1="1" y1="14" x2="7" y2="14"></line><line x1="9" y1="8" x2="15" y2="8"></line><line x1="17" y1="16" x2="23" y2="16"></line></svg>
+                                        Simulador Contínuo de Preço (Arraste para testar qualquer ticket)
+                                    </label>
+                                    <div class="slider-meta-val">
+                                        <span id="sliderModeBadge" class="slider-mode-badge">SKU Real Auditado</span>
+                                        <span id="sliderPriceDisplay" class="slider-price-display">R$ 19,90</span>
+                                    </div>
+                                </div>
+                                <input id="priceRangeSlider" type="range" min="12" max="600" step="0.1" value="19.90" class="custom-range" oninput="handleCustomSlider(this.value)">
+                                <div class="slider-ticks">
+                                    <span>R$ 12 (Mín)</span>
+                                    <span class="tp-u-28">~R$ 60 (Inflexão)</span>
+                                    <span class="tp-u-29">R$ 79 (Barreira ML)</span>
+                                    <span>R$ 249 (Lote)</span>
+                                    <span>R$ 600 (Máx)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ATO 2: ANATOMIA 100% LADO A LADO COM CASCATA DRE -->
+                        <div class="sim-grid-2col">
+                            <!-- Coluna Esquerda: Anatomia 100% + Equação Viva -->
+                            <div class="sim-act-card tp-u-30">
+                                <div>
+                                    <div class="tp-u-31">
+                                        <div>
+                                            <span class="act-tag tp-u-32">Ato 2 • Anatomia da Receita (100%)</span>
+                                            <h4 class="tp-u-33" id="selectedItemTitle">Chaveiro Universal</h4>
+                                        </div>
+                                        <div id="simVerdictBadge" class="item-badge badge-reprovado tp-u-34">
+                                            REPROVADO
+                                        </div>
+                                    </div>
+
+                                    <!-- Big Numbers -->
+                                    <div class="sim-kpis-grid">
+                                        <div class="sim-kpi-card">
+                                            <span class="sim-kpi-label">Preço Venda</span>
+                                            <span id="kpiPrice" class="sim-kpi-val">R$ 19,90</span>
+                                            <span id="kpiPriceSub" class="sim-kpi-sub">100% Receita</span>
+                                        </div>
+                                        <div class="sim-kpi-card">
+                                            <span class="sim-kpi-label">CMV + Variáveis</span>
+                                            <span id="kpiVarCost" class="sim-kpi-val">R$ 8,09</span>
+                                            <span id="kpiVarPct" class="sim-kpi-sub">40,6% da Receita</span>
+                                        </div>
+                                        <div class="sim-kpi-card tp-u-35">
+                                            <span id="kpiFixedLabel" class="sim-kpi-label tp-u-14">Taxa Fixa + Emb.</span>
+                                            <span id="kpiFixedCost" class="sim-kpi-val tp-u-14">R$ 8,00</span>
+                                            <span id="kpiFixedPct" class="sim-kpi-sub tp-u-36">40,2% da Receita</span>
+                                        </div>
+                                        <div id="kpiProfitBox" class="sim-kpi-card profit-box warning">
+                                            <span id="kpiProfitLabel" class="sim-kpi-label">Lucro Líquido</span>
+                                            <span id="kpiProfitVal" class="sim-kpi-val">+R$ 3,81</span>
+                                            <span id="kpiProfitPct" class="sim-kpi-sub">19,1% de Margem</span>
+                                        </div>
+                                    </div>
+
+                                    <!-- Barra Empilhada 100% + Legenda Estruturada -->
+                                    <div class="tp-u-37">
+                                        <div class="tp-u-38">
+                                            <span>Composição de Cada R$ 1,00 Vendido</span>
+                                            <span class="tp-u-39" id="simErosionAlert">Alerta: Custo fixo consome 40,2%</span>
+                                        </div>
+                                        <div class="summary-bar-track tp-u-40">
+                                            <div id="simBarCmv" class="bar-seg seg-cmv tp-u-41">25,1%</div>
+                                            <div id="simBarVar" class="bar-seg seg-var tp-u-42">15,5%</div>
+                                            <div id="simBarFix" class="bar-seg seg-fix tp-u-43">40,2%</div>
+                                            <div id="simBarProf" class="bar-seg seg-prof-danger tp-u-44">19,1%</div>
+                                        </div>
+                                        <div class="bar-legend-grid" id="simBarLegend"></div>
+                                    </div>
+                                </div>
+
+                                <!-- Equação Viva em Tempo Real -->
+                                <div>
+                                    <div class="tp-u-45">
+                                        Equação da DRE Unitária em Tempo Real
+                                    </div>
+                                    <div class="live-eq-box">
+                                        <div class="tp-u-46">
+                                            <span class="eq-pill" id="eqPrice">Venda R$ 19,90</span>
+                                            <span>−</span>
+                                            <span class="eq-pill" id="eqCmv">CMV R$ 5,00</span>
+                                            <span>−</span>
+                                            <span class="eq-pill" id="eqVar">Comis+Imp R$ 3,09</span>
+                                            <span>−</span>
+                                            <span class="eq-pill fixed" id="eqFix">Fixo R$ 8,00</span>
+                                        </div>
+                                        <div class="tp-u-47">
+                                            <span>=</span>
+                                            <span id="eqResult" class="eq-result-pill warning">+R$ 3,81</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Coluna Direita: DRE em Cascata Monetária + Parecer Executivo -->
+                            <div class="sim-act-card tp-u-30">
+                                <div>
+                                    <div class="tp-u-48">
+                                        <div>
+                                            <span class="act-tag tp-u-32">DRE em Cascata (R$)</span>
+                                            <h4 class="tp-u-49">Decomposição Monetária</h4>
+                                        </div>
+                                        <span class="item-badge tp-u-50">Visão Simultânea</span>
+                                    </div>
+
+                                    <!-- Lista Waterfall -->
+                                    <div id="simWaterfallWrap"></div>
+                                </div>
+
+                                <!-- Parecer Executivo Dinâmico -->
+                                <div id="simDiagnosticBox" class="diagnostic-callout-box">
+                                    <div class="diag-head">
+                                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line></svg>
+                                        <span id="simDiagTitle">Zona de Erosão Operacional</span>
+                                    </div>
+                                    <p class="tp-u-51" id="simDiagText">
+                                        Embora apresente lucro líquido de R$ 3,81 (+19,1%), este SKU está R$ 11,19 abaixo da trava de segurança (R$ 15,00). 1 única devolução anula ~6 vendas no ML (R$ 22) ou ~10 vendas na loja própria/CDC (R$ 38).
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- ATO 3: MATRIZ DE SOBREVIVÊNCIA & ESTRESSE DE LOGÍSTICA REVERSA -->
+                        <div class="sim-act-card">
+                            <div class="survival-header-row">
+                                <div class="tp-u-52">
+                                    <span class="act-tag tp-u-32">Ato 3 • Regra de Corte &amp; Risco Operacional</span>
+                                    <h4 class="tp-u-53">
+                                        Matriz de Sobrevivência de SKUs (Trava R$ 15,00)
+                                    </h4>
+                                    <p class="tp-u-54">
+                                        Escala visual bizonal calibrada para evidenciar a zona de perigo. Teste o impacto do frete reverso nos itens com lucro unitário abaixo de R$ 15,00.
+                                    </p>
+                                </div>
+
+                                <!-- Painel de Teste de Estresse -->
+                                <div class="stress-control-card">
+                                    <div class="tp-u-55">
+                                        <button type="button" id="stressToggleBtn" class="stress-toggle-btn" role="switch" aria-checked="false" onclick="toggleReverseStress()" aria-label="Ativar teste de frete reverso">
+                                            <span class="stress-toggle-dot" id="stressToggleDot"></span>
+                                        </button>
+                                        <div>
+                                            <span class="tp-u-56">Teste de Estresse</span>
+                                            <span class="tp-u-57">Frete Reverso</span>
+                                        </div>
+                                    </div>
+                                    <div class="tp-u-58">
+                                        <div class="tp-u-59">
+                                            <span class="tp-u-60">Taxa Devolução:</span>
+                                            <span class="tp-u-61" id="stressRateLabel">0% (Sem Estresse)</span>
+                                        </div>
+                                        <input id="stressRangeSlider" type="range" min="0" max="15" step="1" value="0" class="custom-range tp-u-62" oninput="updateReturnRate(this.value)">
+                                        <div class="tp-u-63">
+                                            <span>0%</span>
+                                            <span>5% (Méd)</span>
+                                            <span>15%</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Legenda de Zonas -->
+                            <div class="tp-u-64">
+                                <div class="tp-u-65">
+                                    <span class="tp-u-66">
+                                        <span class="tp-u-67"></span> Prejuízo (&lt; R$ 0)
+                                    </span>
+                                    <span class="tp-u-68">
+                                        <span class="tp-u-69"></span> Zona de Erosão (R$ 0 a R$ 14,99)
+                                    </span>
+                                    <span class="tp-u-70">
+                                        <span class="tp-u-71"></span> Zona de Escala (≥ R$ 15,00)
+                                    </span>
+                                </div>
+                                <span class="tp-u-72">Clique em qualquer linha para carregar no simulador</span>
+                            </div>
+
+                            <!-- Tabela de Sobrevivência -->
+                            <div class="survival-table">
+                                <div class="survival-col-headers">
+                                    <span>SKU &amp; Preço</span>
+                                    <div class="tp-u-73">
+                                        <span class="tp-u-14">R$ 0 (Zero)</span>
+                                        <span class="tp-u-74"><svg class="icon-chevron" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9"></polyline></svg> CORTE: R$ 15,00</span>
+                                        <span class="tp-u-15">Escala (+R$ 160)</span>
+                                    </div>
+                                    <span class="tp-u-75">Lucro Líquido &amp; Status</span>
+                                </div>
+                                <div class="tp-u-76" id="survivalMatrixRows"></div>
+                            </div>
+
+                            <!-- 3 Lições Estratégicas de Fechamento -->
+                            <div class="takeaways-3col">
+                                <div class="takeaway-card">
+                                    <div class="takeaway-icon danger">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z"></path></svg>
+                                    </div>
+                                    <div class="takeaway-body">
+                                        <h5>1. Ilusionismo do Markup</h5>
+                                        <p>O Chaveiro (R$ 19,90) tem CMV de apenas R$ 5,00 (markup de 4x), mas a taxa fixa + embalagem (R$ 8,00) derruba o lucro nominal para apenas +R$ 3,81 (abaixo do piso de R$ 15,00).</p>
+                                    </div>
+                                </div>
+                                <div class="takeaway-card">
+                                    <div class="takeaway-icon blue">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="6" r="3"></circle><circle cx="6" cy="18" r="3"></circle><line x1="20" y1="4" x2="8.12" y2="15.88"></line><line x1="14.47" y1="14.48" x2="20" y2="20"></line><line x1="8.12" y1="8.12" x2="12" y2="12"></line></svg>
+                                    </div>
+                                    <div class="takeaway-body">
+                                        <h5>2. Por que a Trava é R$ 15,00?</h5>
+                                        <p>Produtos com lucro abaixo de R$ 15 não possuem colchão para absorver 1 única devolução (frete reverso + avaria de embalagem).</p>
+                                    </div>
+                                </div>
+                                <div class="takeaway-card">
+                                    <div class="takeaway-icon green">
+                                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="19" x2="12" y2="5"></line><polyline points="5 12 12 5 19 12"></polyline></svg>
+                                    </div>
+                                    <div class="takeaway-body">
+                                        <h5>3. Solução: Kitagem ou Corte</h5>
+                                        <p>Itens abaixo de R$ 60 devem ser vendidos exclusivamente em Kits/Lotes (diluindo os R$ 8 fixos uma única vez) ou descontinuados.</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Botão Inferior de Recolhimento -->
+                        <div class="tp-u-77">
+                            <button type="button" class="btn-collapse-compact tp-u-78" onclick="toggleExecutiveSimulator()">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="18 15 12 9 6 15"></polyline></svg>
+                                <span>Recolher Simulador para Resumo Executivo</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!-- ACCORDION 2: DISCOVERY DE +100 SKUs & BENCHMARK DE CONCORRENTES (PESQUISA 2022–2023) -->
+
+
+
+                <!-- APÊNDICE WEB DEDICADO: DISCOVERY (+100 SKUs & BENCHMARK) -->
+                <div id="discovery-100-skus" style="margin: 1.5rem 0 2rem 0;">
+                    <a href="discovery/" class="crosslink-card" style="display:block;">
+                        <div class="crosslink-card__head">
+                            <span class="crosslink-card__kicker">Apêndice Técnico Web &bull; Aprofundamento Opcional</span>
+                            <span class="crosslink-card__arrow">&rarr;</span>
+                        </div>
+                        <strong class="crosslink-card__title">Discovery de Portfólio e Benchmark Competitivo</strong>
+                        <p class="crosslink-card__desc">Explore em página dedicada a auditoria dos 6 fabricantes (Lelong vs. concorrentes), os 4 clusters de catálogo e a tabela reconciliada de 10 SKUs-âncora (Clássico 11,5% vs. Premium 16,5%).</p>
+                    </a>
+                </div>
+
+
+
+                <!-- ======================================================================
+
+                     3. ABORDAGEM & UX RESEARCH (MIXED-METHODS)
+
+                     ====================================================================== -->
+
+
+                        </div>
+                    </details>
+                </section>
+
+                <!-- MÓDULO 02: PESQUISA DE CAMPO -> UI SPEC -->
+                <section class="ce-section" id="pesquisa-campo">
+                    <h2><span class="underline-text">02. O que oficinas e mais de 300 avaliações mudaram na interface</span></h2>
+                    <p class="case-study-text ce-prose">
+                        Cruzei entrevistas em campo com mais de 10 oficinas/fornecedores e a auditoria de 300+ reviews em 50 anúncios para converter cada risco real de compra em uma regra obrigatória de interface (UI Spec).
+                    </p>
+
+                    <div class="ce-matrix" aria-label="Mapeamento de perfis, dores de campo e decisões de interface">
+                        <div class="ce-matrix__row">
+                            <div class="ce-matrix__profile">
+                                <img src="../../images/taliparts/persona-diy.jpg" alt="Rafael, perfil proprietário prático DIY" class="ce-matrix__avatar" width="48" height="48" loading="lazy">
+                                <div>
+                                    <strong>Rafael • DIY</strong><br>
+                                    <span class="ce-snapshot__label">Instalação própria</span>
+                                </div>
+                            </div>
+                            <div>
+                                <span class="ce-matrix__label">Dor observada em campo</span>
+                                <p class="ce-matrix__text">Medo de comprar rádio incompatível com o chicote ou painel e precisar cortar fios ou devolver a peça.</p>
+                            </div>
+                            <div>
+                                <span class="ce-matrix__label">Regra de Interface (UI Spec)</span>
+                                <p class="ce-matrix__text"><strong>3ª foto obrigatória</strong> com macro do conector traseiro ISO 16 vias (ISO 10487) e cotas em mm (178 × 50 / 100 mm).</p>
+                            </div>
+                        </div>
+
+                        <div class="ce-matrix__row">
+                            <div class="ce-matrix__profile">
+                                <img src="../../images/taliparts/persona-motorista.jpg" alt="Marcelo, perfil motorista profissional" class="ce-matrix__avatar" width="48" height="48" loading="lazy">
+                                <div>
+                                    <strong>Marcelo • Motorista</strong><br>
+                                    <span class="ce-snapshot__label">App / Uso diário</span>
+                                </div>
+                            </div>
+                            <div>
+                                <span class="ce-matrix__label">Dor observada em campo</span>
+                                <p class="ce-matrix__text">Carro parado é prejuízo; exige entrega rápida, resistência à vibração e conexão estável sem travar o GPS.</p>
+                            </div>
+                            <div>
+                                <span class="ce-matrix__label">Regra de Interface (UI Spec)</span>
+                                <p class="ce-matrix__text">Contador de <strong>corte logístico Full até 14h</strong> acima da dobra + destaque para dissipação térmica e USB traseira blindada.</p>
+                            </div>
+                        </div>
+
+                        <div class="ce-matrix__row">
+                            <div class="ce-matrix__profile">
+                                <img src="../../images/taliparts/persona-mecanico.jpg" alt="Carlos, perfil mecânico e instalador B2B" class="ce-matrix__avatar" width="48" height="48" loading="lazy">
+                                <div>
+                                    <strong>Carlos • Oficina B2B</strong><br>
+                                    <span class="ce-snapshot__label">Instalador profissional</span>
+                                </div>
+                            </div>
+                            <div>
+                                <span class="ce-matrix__label">Dor observada em campo</span>
+                                <p class="ce-matrix__text">Peça sem homologação ou sem nota fiscal compromete a reputação da oficina e gera prejuízo com garantia.</p>
+                            </div>
+                            <div>
+                                <span class="ce-matrix__label">Regra de Interface (UI Spec)</span>
+                                <p class="ce-matrix__text"><strong>Código Anatel público</strong> na ficha (LE-6312: 03071-22-12523), NF-e imediata com NCM e aviso binário de tensão 12V DC.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 03: CORTE ESTRATÉGICO -->
+                <section class="ce-section" id="corte-estrategico">
+                    <h2><span class="underline-text">03. O corte financeiro e regulatório que definiu o mix viável</span></h2>
+                    <div class="ce-strip-3" aria-label="Três decisões estruturantes do mix de produtos">
+                        <div>
+                            <h3 class="ce-strip__title">Giro vs. Margem Líquida</h3>
+                            <p class="ce-strip__desc">Trocamos commodities de alto giro (R$ 10–R$ 30) por eletrônicos automotivos de R$ 150–R$ 600 com piso de R$ 15,00 e 12% de margem líquida.</p>
+                        </div>
+                        <div>
+                            <h3 class="ce-strip__title">Capital de Giro como Filtro</h3>
+                            <p class="ce-strip__desc">Descartamos mecânica pesada para concentrar estoque em eletrônicos compactos com alta margem por metro cúbico e frete previsível.</p>
+                        </div>
+                        <div>
+                            <h3 class="ce-strip__title">Conformidade Regulatória</h3>
+                            <p class="ce-strip__desc">Auditamos 6 fabricantes, homologamos a linha Lelong (Anatel + ISO 10487) e descartamos itens irregulares pela Resolução CONTRAN nº 970/2022.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 04: PROTOCOLO VISUAL 360° -->
+                <section class="ce-section" id="protocolo-360">
+                    <h2><span class="underline-text">04. Protocolo Visual 360° para eliminar devoluções antes do checkout</span></h2>
+                    <p class="case-study-text ce-prose">
+                        No e-commerce técnico, a fotografia traseira é usabilidade pura: exibir conector ISO 16 vias, dissipador térmico, fusível de 10A, saídas RCA e cotas em milímetros elimina o principal motivo de devolução antes da compra. As pranchas abaixo foram fotografadas em bancada (unidades IT-Blue) como padrão replicado para a linha Lelong.
+                    </p>
+
+                    <div class="product-grid-360">
+
+                    <!-- Card 1: Frente Central Multimídia (Foto Real de Estúdio 1080p) -->
+
+                    <figure class="product-card-360 zoomable-trigger" data-img="../../images/taliparts/central_multimidia_itblue.png" data-caption="1. Frente Comercial (1080p): Interface ativa touch IPS de 7 polegadas com Apple CarPlay e Android Auto em fundo branco puro de estúdio fotográfico.">
+
+                        <div class="product-visual-stage">
+
+                            <span class="stage-badge">ESTÚDIO REAL • 1080P</span>
+
+                            <img src="../../images/taliparts/central_multimidia_itblue.png" alt="Central Multimídia 7 polegadas IT-Blue - Frente comercial em estúdio" class="zoomable-image" width="800" height="600" loading="lazy">
+
+                            <div class="zoom-hint">
+
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+
+                                <span>Ampliar</span>
+
+                            </div>
+
+                        </div>
+
+                        <figcaption class="case-figure-caption"><strong>1. Frente Comercial (1080p • Modelo IT-Blue demonstrativo do padrão 360°):</strong> Interface ativa com CarPlay/Android Auto e medidas 2-DIN (chassi 178 × 100 mm / nicho ISO 7736 180 × 100 mm) em fundo branco puro de estúdio.</figcaption>
+
+                    </figure>
+
+
+
+                    <!-- Card 2: Raio-X Traseiro Central Multimídia (Foto Técnica Real com Transparência) -->
+
+                    <figure class="product-card-360 zoomable-trigger" data-img="../../images/taliparts/central_multimidia_itblue_costas1.png" data-caption="2. Raio-X Traseiro: Fotografia técnica com fundo transparente evidenciando conector ISO 16 vias, fusível de proteção 10A, bloco de dissipador térmico e saídas RCA estéreo/vídeo.">
+
+                        <div class="product-visual-stage">
+
+                            <span class="stage-badge">RAIO-X TRASEIRO</span>
+
+                            <img src="../../images/taliparts/central_multimidia_itblue_costas1.png" alt="Central Multimídia 7 polegadas - Traseira técnica com dissipador e chicotes" class="zoomable-image" width="800" height="600" loading="lazy">
+
+                            <div class="zoom-hint">
+
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+
+                                <span>Ampliar</span>
+
+                            </div>
+
+                        </div>
+
+                        <figcaption class="case-figure-caption"><strong>2. Raio-X Traseiro (Modelo IT-Blue demonstrativo do padrão 360°):</strong> Dissipador térmico, soquete de chicotes ISO, fusível 10A, USB traseira e saídas RCA para áudio/câmera de ré.</figcaption>
+
+                    </figure>
+
+
+
+                    <!-- Card 3: Frente Som Automotivo 1-DIN (Foto Real de Catálogo) -->
+
+                    <figure class="product-card-360 zoomable-trigger" data-img="../../images/taliparts/frente_som_automotivo_hi_fi_radio_lelong_catalogo.png" data-caption="3. Frente Som 1-DIN LE-6303: Fotografia comercial de catálogo detalhando painel frontal, display digital LCD, slot SD, porta USB e entrada P2 auxiliar.">
+
+                        <div class="product-visual-stage">
+
+                            <span class="stage-badge">CATÁLOGO 1-DIN</span>
+
+                            <img src="../../images/taliparts/frente_som_automotivo_hi_fi_radio_lelong_catalogo.png" alt="Som Automotivo 1-DIN LE-6303 - Frente comercial de catálogo" class="zoomable-image" width="800" height="600" loading="lazy">
+
+                            <div class="zoom-hint">
+
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+
+                                <span>Ampliar</span>
+
+                            </div>
+
+                        </div>
+
+                        <figcaption class="case-figure-caption"><strong>3. Frente Som 1-DIN LE-6303:</strong> Padrão 1-DIN (chassi 178 x 50 mm / nicho ISO 7736 180 x 50 mm), Bluetooth, USB/SD frontal e comandos físicos ergonômicos.</figcaption>
+
+                    </figure>
+
+
+
+                    <!-- Card 4: Traseira Som 1-DIN (Foto Real Homologação Chicote) -->
+
+                    <figure class="product-card-360 zoomable-trigger" data-img="../../images/taliparts/som_automotivo_itblue_traseira.png" data-caption="4. Traseira Som 1-DIN (Modelo IT-Blue demonstrativo • Padrão ISO 10487): Fotografia técnica comprovando conector traseiro, antena padrão e fusível de 10A para mecânicos e instaladores automotivos.">
+
+                        <div class="product-visual-stage">
+
+                            <span class="stage-badge">PADRÃO ISO 10487</span>
+
+                            <img src="../../images/taliparts/som_automotivo_itblue_traseira.png" alt="Som Automotivo 1-DIN IT-Blue (demonstrativo) - Traseira técnica com conector ISO 10487" class="zoomable-image" width="800" height="600" loading="lazy">
+
+                            <div class="zoom-hint">
+
+                                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line><line x1="11" y1="8" x2="11" y2="14"></line><line x1="8" y1="11" x2="14" y2="11"></line></svg>
+
+                                <span>Ampliar</span>
+
+                            </div>
+
+                        </div>
+
+                        <figcaption class="case-figure-caption"><strong>4. Traseira Som 1-DIN (Modelo IT-Blue demonstrativo do padrão 360°):</strong> Padrão elétrico ISO 10487 (com chicote conversor para ISO 16 vias do veículo), antena automotiva standard e fusível de proteção de 10A no chassi traseiro.</figcaption>
+
+                    </figure>
+
+                </div>
+
+
+
+                
+                </section>
+
+                <!-- MÓDULO 05: ENTREGAS E METAS -->
+                <section class="ce-section" id="impacto-metas">
+                    <h2><span class="underline-text">05. Entregas aprovadas em handoff e metas projetadas</span></h2>
+
+                    <div class="ce-kpis" aria-label="Indicadores modelados e metas de handoff">
+                        <div>
+                            <span class="ce-kpi__val">15,4%–26,2%</span>
+                            <span class="ce-kpi__label">Margem líquida auditada (R$ 22,96 a R$ 157,00/envio)</span>
+                        </div>
+                        <div>
+                            <span class="ce-kpi__val">&lt; 2,5%</span>
+                            <span class="ce-kpi__label">Meta de devolução técnica com foto traseira ISO</span>
+                        </div>
+                        <div>
+                            <span class="ce-kpi__val">&lt; 1,0%</span>
+                            <span class="ce-kpi__label">Teto projetado de mediações nos marketplaces</span>
+                        </div>
+                        <div>
+                            <span class="ce-kpi__val">&lt; 15 min</span>
+                            <span class="ce-kpi__label">SLA de pré-venda integrado ao corte das 14h</span>
+                        </div>
+                    </div>
+
+                    <div class="ce-prose">
+                        <h3 class="case-study-subheading">Entregas validadas e aprovadas em handoff</h3>
+                        <ul class="process-list">
+                            <li><strong>Catálogo e fornecedores homologados:</strong> triagem de +100 SKUs e 6 fabricantes, aprovando a linha Lelong (Anatel + ISO 10487) e barrando itens deficitários.</li>
+                            <li><strong>Governança de margem:</strong> trava operacional de R$ 15,00 de lucro líquido e 12% de margem para vendas avulsas em todos os canais.</li>
+                            <li><strong>Padronização de UX e conteúdo:</strong> Protocolo Visual 360°, checklist heurístico de 11 critérios e peças de campanha regionalizadas para Nuvemshop.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 06: APRENDIZADOS & ECOSSISTEMA -->
+                <section class="ce-section" id="aprendizados">
+                    <h2><span class="underline-text">06. Aprendizados e ecossistema TALIPARTS</span></h2>
+                    <div class="ce-prose">
+                        <ul class="process-list">
+                            <li><strong>UX começa na DRE:</strong> nenhuma interface salva um produto cuja margem fecha negativa após taxas de marketplace, embalagem e frete reverso.</li>
+                            <li><strong>Evidência de campo vence texto longo:</strong> ouvir mecânicos provou que uma foto traseira nítida (pinagem ISO + fusível 10A) previne mais erros do que parágrafos de aviso.</li>
+                            <li><strong>Conformidade regulatória protege o caixa:</strong> auditar Anatel e CONTRAN nº 970/2022 antes da compra de lote evita bloqueio de anúncios e passivos jurídicos.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="deep-dives" class="ecosystem-section">
+                    <div class="ecosystem-section__head">
+                        <span class="case-meta-tag">Ecossistema de Design TALIPARTS</span>
+                    </div>
+                    <h3 class="ecosystem-section__title">Outros Cases TALIPARTS</h3>
+                    <p class="ecosystem-section__desc">Para se aprofundar na engenharia de conteúdo preventivo e na identidade visual sem estender o tempo de leitura do case principal, explore os estudos dedicados:</p>
+                    
+                    <div class="ecosystem-grid">
+                        <!-- Card Case 2: Content & UX Writing -->
+                        <a href="../case-study-taliparts-content/" class="crosslink-card">
+                            <div class="crosslink-card__head">
+                                <span class="crosslink-card__kicker">Content &amp; UX Writing • 5 min</span>
+                                <span class="crosslink-card__arrow">&rarr;</span>
+                            </div>
+                            <strong class="crosslink-card__title">Content Design, SEO Estruturado e UX Writing Preventivo</strong>
+                            <p class="crosslink-card__desc">Engenharia de título SEO (4 tokens em 60 caracteres), matriz transacional de 8 blocos pós-venda e Heurística #5 de Nielsen para blindagem de reputação.</p>
+                        </a>
+
+                        <!-- Card Case 3: Brand & Packaging -->
+                        <a href="../case-study-taliparts-brand/" class="crosslink-card">
+                            <div class="crosslink-card__head">
+                                <span class="crosslink-card__kicker">Brand &amp; Packaging • 5 min</span>
+                                <span class="crosslink-card__arrow">&rarr;</span>
+                            </div>
+                            <strong class="crosslink-card__title">Brand Identity, Malha Modular e Packaging System</strong>
+                            <p class="crosslink-card__desc">Manual de Identidade Visual oficial com 12 pranchas, malha modular (proporção 4,44:1), sistema cromático, embalagem reforçada e rotulagem técnica para expedição segura.</p>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Navegação de Estudos de Caso do Portfólio -->
+                <nav class="case-study-nav" aria-label="Navegação entre estudos de caso">
+                    <div class="case-study-nav__center">
+                        <a href="../../contato/" class="btn btn--primary">Quero conversar sobre este projeto</a>
+                    </div>
+                    <div class="case-study-nav__row">
+                        <a href="../case-study-triunfante/" class="btn btn--ghost case-study-nav__prev">← Estudo Anterior: Grupo Triunfante</a>
+                        <a href="../case-study-fgv/" class="btn btn--ghost case-study-nav__next">Próximo Estudo: FGV Direito SP →</a>
+                    </div>
+                    <div class="case-study-nav__center">
+                        <a href="../../" class="btn btn--ghost">Voltar à Galeria de Projetos</a>
+                    </div>
+                </nav>
+
+            </article>
+
+        </div>
+
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Tarcisio Bispo de Araujo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../../scripts/nav.js"></script>
+    <script src="../../scripts/shared-motion.js"></script>
+    <script src="../../scripts/case-study.js"></script>
+    <script src="../../scripts/taliparts-case.js"></script>
+</body>
+</html>

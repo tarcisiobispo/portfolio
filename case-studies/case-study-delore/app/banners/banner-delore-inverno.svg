@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440" role="img" aria-label="DELORE - O Inverno Está Chegando">
+  <defs>
+    <linearGradient id="mistOverlay" x1="0%" y1="0%" x2="72%" y2="0%">
+      <stop offset="0%" stop-color="#F7F5F0" stop-opacity="0.92" />
+      <stop offset="55%" stop-color="#F7F5F0" stop-opacity="0.76" />
+      <stop offset="100%" stop-color="#F7F5F0" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fotografia Editorial: Moça com casaco de alfaiataria espresso e cachecol na alameda de outono/inverno -->
+  <image
+    href="./photo-inverno.webp"
+    x="0"
+    y="-60"
+    width="1100"
+    height="614"
+    preserveAspectRatio="xMidYMid slice"
+  />
+
+  <!-- Gradiente Suave de Névoa Matinal à Esquerda para Leitura Editorial -->
+  <rect width="1100" height="440" fill="url(#mistOverlay)" />
+
+  <!-- Moldura Editorial Fina -->
+  <rect x="24" y="24" width="1052" height="392" fill="none" stroke="#313131" stroke-opacity="0.22" stroke-width="1" />
+
+  <!-- Tag Superior: Marca DELORE -->
+  <text x="58" y="84" fill="#313131" font-family="Georgia, 'Times New Roman', serif" font-size="28" letter-spacing="4">DELORE</text>
+  <text x="58" y="106" fill="#6E6A63" font-family="Georgia, 'Times New Roman', serif" font-size="14" letter-spacing="2">Fashion till you</text>
+
+  <!-- Headline Principal: O INVERNO ESTÁ CHEGANDO -->
+  <text x="56" y="196" fill="#1E1B18" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="400" letter-spacing="4.5">O INVERNO ESTÁ CHEGANDO</text>
+  <line x1="58" y1="218" x2="640" y2="218" stroke="#313131" stroke-opacity="0.3" stroke-width="1" />
+  <text x="58" y="250" fill="#313131" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="2">www.delore.com.br</text>
+  <text x="58" y="282" fill="#5A534A" font-family="'Inter', Arial, sans-serif" font-size="14" letter-spacing="0.8">Alfaiataria estruturada, tricot nobre e peças atemporais para os dias frios.</text>
+
+  <!-- Faixa Inferior de Contato (Fiel ao texto original) -->
+  <rect x="24" y="362" width="1052" height="54" fill="#1E1B18" fill-opacity="0.9" />
+  <text x="550" y="395" text-anchor="middle" fill="#F7F5F0" font-family="'Inter', Arial, sans-serif" font-size="17" font-weight="400" letter-spacing="0.8">
+    Compre por telefone <tspan font-weight="700" fill="#FFFFFF">(11) 9 0000-0000</tspan> ou envie um e-mail para <tspan font-weight="700" fill="#FFFFFF">contato@delore.com.br</tspan>
+  </text>
+</svg>

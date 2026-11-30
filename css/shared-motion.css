@@ -1,0 +1,58 @@
+/* Shared editorial motion utilities for the portfolio */
+.motion-ready .reveal,
+.motion-ready .portfolio-reveal {
+    opacity: 0;
+    transform: translateY(18px);
+    transition:
+        opacity var(--transition-slow, 0.55s) cubic-bezier(0.22, 1, 0.36, 1),
+        transform var(--transition-slow, 0.55s) cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.motion-ready .reveal.is-visible,
+.motion-ready .portfolio-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.motion-ready [data-reveal-delay="1"] {
+    transition-delay: 70ms;
+}
+
+.motion-ready [data-reveal-delay="2"] {
+    transition-delay: 140ms;
+}
+
+.motion-ready [data-reveal-delay="3"] {
+    transition-delay: 210ms;
+}
+
+.motion-ready [data-reveal-delay="4"] {
+    transition-delay: 280ms;
+}
+
+.portfolio-card-motion {
+    transition:
+        transform var(--transition-medium, 0.25s) ease,
+        border-color var(--transition-medium, 0.25s) ease,
+        box-shadow var(--transition-medium, 0.25s) ease;
+}
+
+.portfolio-card-motion:hover {
+    transform: translateY(-4px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .motion-ready .reveal,
+    .motion-ready .portfolio-reveal,
+    .motion-ready [data-reveal-delay],
+    .portfolio-card-motion {
+        opacity: 1;
+        transform: none;
+        transition: none;
+        animation: none;
+    }
+
+    .portfolio-card-motion:hover {
+        transform: none;
+    }
+}

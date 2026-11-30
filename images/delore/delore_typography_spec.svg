@@ -1,0 +1,162 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 960" width="100%" height="100%">
+  <defs>
+    <style>
+      @import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap');
+      
+      .bg { fill: #0B0F19; }
+      .card-bg { fill: #131B2E; stroke: rgba(255, 255, 255, 0.08); stroke-width: 1; }
+      .card-inner { fill: #0F172A; stroke: rgba(217, 119, 6, 0.2); stroke-width: 1; }
+      
+      .brand-title { font-family: 'Cinzel', serif; font-weight: 700; fill: #FFFFFF; font-size: 26px; letter-spacing: 0.15em; }
+      .brand-sub { font-family: 'Inter', sans-serif; font-weight: 500; fill: #D97706; font-size: 13px; letter-spacing: 0.2em; text-transform: uppercase; }
+      .meta-label { font-family: 'JetBrains Mono', monospace; font-size: 11px; fill: #64748B; letter-spacing: 0.05em; }
+      .badge-text { font-family: 'Inter', sans-serif; font-size: 11px; font-weight: 600; fill: #D97706; }
+      
+      .display-hero { font-family: 'Cinzel', serif; font-weight: 700; fill: #FFFFFF; font-size: 48px; letter-spacing: -0.01em; }
+      .heading-1 { font-family: 'Cinzel', serif; font-weight: 600; fill: #F1F5F9; font-size: 32px; letter-spacing: 0.01em; }
+      .heading-2 { font-family: 'Cinzel', serif; font-weight: 600; fill: #E2E8F0; font-size: 24px; letter-spacing: 0.02em; }
+      .heading-3 { font-family: 'Inter', sans-serif; font-weight: 600; fill: #FFFFFF; font-size: 18px; letter-spacing: -0.01em; }
+      .body-lg { font-family: 'Inter', sans-serif; font-weight: 400; fill: #CBD5E1; font-size: 16px; line-height: 1.6; }
+      .body-reg { font-family: 'Inter', sans-serif; font-weight: 400; fill: #94A3B8; font-size: 14px; line-height: 1.5; }
+      .caption-text { font-family: 'Inter', sans-serif; font-weight: 500; fill: #64748B; font-size: 12px; letter-spacing: 0.05em; text-transform: uppercase; }
+      
+      .token-badge { font-family: 'JetBrains Mono', monospace; font-size: 12px; fill: #38BDF8; }
+      .spec-note { font-family: 'JetBrains Mono', monospace; font-size: 11px; fill: #94A3B8; }
+      .accent-wine { fill: #4A1521; }
+      .accent-gold { fill: #D97706; }
+    </style>
+    
+    <linearGradient id="wineGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4A1521" />
+      <stop offset="100%" stop-color="#1E1B4B" />
+    </linearGradient>
+    <linearGradient id="goldGlow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.25" />
+      <stop offset="100%" stop-color="#D97706" stop-opacity="0.05" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background Canvas -->
+  <rect width="1440" height="960" class="bg" />
+
+  <!-- Top Header Bar -->
+  <rect x="0" y="0" width="1440" height="88" fill="#0F172A" stroke="rgba(255,255,255,0.06)" stroke-width="1" />
+  <circle cx="56" cy="44" r="16" fill="#4A1521" stroke="#D97706" stroke-width="1.5" />
+  <text x="56" y="49" font-family="'Cinzel', serif" font-size="14" font-weight="700" fill="#D97706" text-anchor="middle">D</text>
+  <text x="88" y="40" class="brand-title">DELORE</text>
+  <text x="88" y="58" class="brand-sub">Design System Specification • Foundations</text>
+
+  <rect x="1150" y="28" width="234" height="32" rx="6" fill="rgba(217, 119, 6, 0.12)" stroke="rgba(217, 119, 6, 0.3)" />
+  <text x="1267" y="49" class="badge-text" text-anchor="middle">MODULE 02 : TYPOGRAPHY</text>
+
+  <!-- SECTION 1: DUAL PAIRING PHILOSOPHY (Top Columns) -->
+  <!-- Box Left: Cinzel Editorial -->
+  <g transform="translate(56, 120)">
+    <rect width="644" height="230" rx="10" class="card-bg" />
+    <rect x="0" y="0" width="6" height="230" rx="3" fill="#D97706" />
+    
+    <text x="32" y="38" class="meta-label">PRIMARY DISPLAY &amp; EDITORIAL FONT</text>
+    <text x="32" y="74" font-family="'Cinzel', serif" font-weight="700" font-size="34" fill="#FFFFFF">Cinzel Serif</text>
+    <text x="240" y="72" class="token-badge">var(--font-editorial)</text>
+    
+    <text x="32" y="104" class="body-reg">Inspirada na tradição lapidar romana clássica do século I a.C. Utilizada exclusivamente em títulos de coleções, peças de alta alfaiataria e assinaturas da marca para imprimir autoridade, nobreza e herança atemporal.</text>
+    
+    <!-- Specimen Strip -->
+    <rect x="32" y="146" width="580" height="56" rx="6" fill="#0B0F19" stroke="rgba(255,255,255,0.05)" />
+    <text x="48" y="182" font-family="'Cinzel', serif" font-size="22" font-weight="600" fill="#F8FAFC" letter-spacing="0.08em">ABCDEFGHIJKLM • 0123456789</text>
+  </g>
+
+  <!-- Box Right: Inter Functional -->
+  <g transform="translate(740, 120)">
+    <rect width="644" height="230" rx="10" class="card-bg" />
+    <rect x="0" y="0" width="6" height="230" rx="3" fill="#38BDF8" />
+    
+    <text x="32" y="38" class="meta-label">FUNCTIONAL UI &amp; BODY INTERFACE FONT</text>
+    <text x="32" y="74" font-family="'Inter', sans-serif" font-weight="700" font-size="34" fill="#FFFFFF">Inter Sans</text>
+    <text x="220" y="72" class="token-badge">var(--font-interface)</text>
+    
+    <text x="32" y="104" class="body-reg">Desenhada para máxima legibilidade em displays digitais de alta densidade. Empregada em tabelas milimétricas ABNT, fichas técnicas de seda/linho, microcopy de conversão, campos de formulário e botões de concierge.</text>
+    
+    <!-- Specimen Strip -->
+    <rect x="32" y="146" width="580" height="56" rx="6" fill="#0B0F19" stroke="rgba(255,255,255,0.05)" />
+    <text x="48" y="181" font-family="'Inter', sans-serif" font-size="18" font-weight="500" fill="#94A3B8" letter-spacing="0.02em">abcdefghijklmnopqrstuvwxyz • Busto 92cm Cintura 74cm</text>
+  </g>
+
+  <!-- SECTION 2: LIVING TYPE HIERARCHY SCALE (Bottom Table) -->
+  <g transform="translate(56, 380)">
+    <rect width="1328" height="530" rx="10" class="card-bg" />
+    
+    <!-- Table Header -->
+    <rect x="0" y="0" width="1328" height="48" rx="10" fill="#1E293B" />
+    <text x="32" y="30" class="meta-label">NÍVEL HIERÁRQUICO</text>
+    <text x="230" y="30" class="meta-label">TOKEN CSS</text>
+    <text x="440" y="30" class="meta-label">ESPECIFICAÇÃO TÉCNICA</text>
+    <text x="730" y="30" class="meta-label">EXEMPLO VIVO DE APLICAÇÃO</text>
+    <line x1="0" y1="48" x2="1328" y2="48" stroke="rgba(255,255,255,0.08)" />
+
+    <!-- Row 1: Display Hero -->
+    <g transform="translate(0, 48)">
+      <line x1="0" y1="84" x2="1328" y2="84" stroke="rgba(255,255,255,0.04)" />
+      <text x="32" y="48" font-family="'Cinzel', serif" font-weight="700" font-size="16" fill="#FFFFFF">Display Hero</text>
+      <text x="32" y="66" class="spec-note">Hero Banner / Coleção</text>
+      <text x="230" y="52" class="token-badge">--type-display-hero</text>
+      <text x="440" y="44" class="spec-note">Cinzel Bold • 48px (3.0rem)</text>
+      <text x="440" y="62" class="spec-note">Line-height: 1.15 | Tracking: -0.01em</text>
+      <text x="730" y="56" class="display-hero">ALFAIATARIA NOBRE</text>
+    </g>
+
+    <!-- Row 2: Heading 1 -->
+    <g transform="translate(0, 132)">
+      <line x1="0" y1="84" x2="1328" y2="84" stroke="rgba(255,255,255,0.04)" />
+      <text x="32" y="48" font-family="'Cinzel', serif" font-weight="600" font-size="16" fill="#FFFFFF">Heading 1 (H1)</text>
+      <text x="32" y="66" class="spec-note">Títulos de Seção</text>
+      <text x="230" y="52" class="token-badge">--type-heading-1</text>
+      <text x="440" y="44" class="spec-note">Cinzel SemiBold • 32px (2.0rem)</text>
+      <text x="440" y="62" class="spec-note">Line-height: 1.25 | Tracking: 0.01em</text>
+      <text x="730" y="52" class="heading-1">Consultoria VIP com Fita Métrica</text>
+    </g>
+
+    <!-- Row 3: Heading 2 -->
+    <g transform="translate(0, 216)">
+      <line x1="0" y1="80" x2="1328" y2="80" stroke="rgba(255,255,255,0.04)" />
+      <text x="32" y="46" font-family="'Cinzel', serif" font-weight="600" font-size="15" fill="#FFFFFF">Heading 2 (H2)</text>
+      <text x="32" y="64" class="spec-note">Subseções &amp; Vitrine</text>
+      <text x="230" y="50" class="token-badge">--type-heading-2</text>
+      <text x="440" y="42" class="spec-note">Cinzel Medium • 24px (1.5rem)</text>
+      <text x="440" y="60" class="spec-note">Line-height: 1.30 | Tracking: 0.02em</text>
+      <text x="730" y="50" class="heading-2">Vestido Amalfi em Puro Linho Europeu</text>
+    </g>
+
+    <!-- Row 4: Body Large -->
+    <g transform="translate(0, 296)">
+      <line x1="0" y1="76" x2="1328" y2="76" stroke="rgba(255,255,255,0.04)" />
+      <text x="32" y="44" font-family="'Inter', sans-serif" font-weight="600" font-size="15" fill="#FFFFFF">Body Large</text>
+      <text x="32" y="62" class="spec-note">Lead &amp; Descrições</text>
+      <text x="230" y="48" class="token-badge">--type-body-lead</text>
+      <text x="440" y="40" class="spec-note">Inter Regular • 16px (1.0rem)</text>
+      <text x="440" y="58" class="spec-note">Line-height: 1.60 | Tracking: 0</text>
+      <text x="730" y="46" class="body-lg">Seda mulberry 16 momme e linho orgânico com fiação certificada.</text>
+    </g>
+
+    <!-- Row 5: Body UI / Data -->
+    <g transform="translate(0, 372)">
+      <line x1="0" y1="76" x2="1328" y2="76" stroke="rgba(255,255,255,0.04)" />
+      <text x="32" y="44" font-family="'Inter', sans-serif" font-weight="600" font-size="15" fill="#FFFFFF">Body UI / Tabular</text>
+      <text x="32" y="62" class="spec-note">Tabelas ABNT &amp; Fichas</text>
+      <text x="230" y="48" class="token-badge">--type-body-ui</text>
+      <text x="440" y="40" class="spec-note">Inter Medium • 14px (0.875rem)</text>
+      <text x="440" y="58" class="spec-note">Line-height: 1.50 | Tabular nums</text>
+      <text x="730" y="46" class="body-reg" fill="#F1F5F9">Tamanho M (40) | Busto: 92-96 cm | Cintura: 74-78 cm | R$ 1.280,00</text>
+    </g>
+
+    <!-- Row 6: Caption & Microcopy -->
+    <g transform="translate(0, 448)">
+      <text x="32" y="44" font-family="'Inter', sans-serif" font-weight="600" font-size="15" fill="#FFFFFF">Caption / Overline</text>
+      <text x="32" y="62" class="spec-note">Badges &amp; Callouts</text>
+      <text x="230" y="48" class="token-badge">--type-caption-caps</text>
+      <text x="440" y="40" class="spec-note">Inter SemiBold • 12px (0.75rem)</text>
+      <text x="440" y="58" class="spec-note">Line-height: 1.40 | Tracking: 0.12em</text>
+      <text x="730" y="48" class="caption-text" fill="#D97706">PRIMEIRA TROCA GRÁTIS • ATENDIMENTO VIP CONCIERGE VIA WHATSAPP</text>
+    </g>
+  </g>
+</svg>

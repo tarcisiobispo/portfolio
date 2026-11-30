@@ -1,0 +1,1143 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Tarcisio Bispo de Araujo">
+    <title>CPJA: Centro de Pesquisa Jurídica Aplicada | FGV DIREITO GV (Protótipo Funcional Interativo)</title>
+    <meta name="description" content="Aplicação interativa fiel às 12 telas originais e Especificações Técnicas do Centro de Pesquisa Jurídica Aplicada (CPJA) da FGV Direito SP. Demonstração funcional do Flip Logo, Flip Menu e arquitetura relacional concebida por Tarcisio Bispo de Araujo (2012-2013).">
+    <link rel="icon" type="image/webp" href="/portfolio/favicon_uxproduct.webp">
+    <link rel="icon" type="image/png" href="/portfolio/favicon_uxproduct.png">
+    <link rel="stylesheet" href="cpja-app.css">
+</head>
+<body>
+
+    <!-- Portfolio Utility Bar (Inspector & Return to Case Study) -->
+    <div class="portfolio-inspector-bar">
+        <a href="../index.html" class="inspector-back-link" title="Voltar para a narrativa analítica do Estudo de Caso">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+            <span>Voltar ao Estudo de Caso CPJA</span>
+        </a>
+        <div class="inspector-center-info">
+            <span class="inspector-pill">PROTÓTIPO FIEL ÀS 12 TELAS ORIGINAIS (2012–2013)</span>
+            <span class="inspector-hint">Experimente clicar nas setas do <strong>Flip Logo</strong>, no botão <strong>Trocar para o menu DIREITO GV</strong> e navegar pelas 10 páginas do menu lateral!</span>
+        </div>
+        <div class="inspector-actions">
+            <button type="button" class="btn-inspector" onclick="triggerBothFlips()" title="Demonstrar animação sincronizada do Flip Logo + Flip Menu">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"></path></svg>
+                <span>Testar Flip 3D (Logo + Menu)</span>
+            </button>
+            <button type="button" class="btn-inspector btn-inspector--outline" onclick="openSpecModal()" title="Ver Especificações Técnicas e Arquitetura de Interação">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line></svg>
+                <span>Especificações Técnicas</span>
+            </button>
+        </div>
+    </div>
+
+    <!-- ======================================================================
+         ORIGINAL FGV DIREITO GV / CPJA PORTAL SHELL
+         ====================================================================== -->
+    <div class="fgv-portal-wrapper">
+
+        <!-- 1. TOP INSTITUTIONAL LINKS BAR -->
+        <div class="fgv-top-strip">
+            <div class="fgv-container fgv-top-strip__inner">
+                <nav class="fgv-top-links" aria-label="Links institucionais FGV">
+                    <a href="#sobre" onclick="navigateView('sobre'); return false;">Sobre a DIREITO GV</a>
+                    <span class="sep">|</span>
+                    <a href="#fale-conosco" onclick="navigateView('fale-conosco'); return false;">Fale Conosco</a>
+                    <span class="sep">|</span>
+                    <a href="#equipe" onclick="navigateView('equipe'); return false;">Trabalhe Conosco</a>
+                    <span class="sep">|</span>
+                    <a href="#mapa" onclick="navigateView('mapa'); return false;">Mapa do Site</a>
+                    <span class="sep">|</span>
+                    <a href="javascript:void(0)" onclick="showToast('Acesso restrito à Intranet Acadêmica FGV Direito SP.')">Intranet</a>
+                    <span class="sep">|</span>
+                    <a href="#fale-conosco" onclick="navigateView('fale-conosco'); return false;">Ouvidoria</a>
+                    <span class="sep">|</span>
+                    <a href="#na-midia" onclick="navigateView('na-midia'); return false;">Imprensa</a>
+                </nav>
+            </div>
+        </div>
+
+        <!-- 2. HEADER TEXTURE BAND (SEARCH + SOCIAL + TICKER) -->
+        <header class="fgv-header-band">
+            <div class="fgv-container fgv-header-band__inner">
+                <!-- Spacer for Floating Logo Card on Left -->
+                <div class="fgv-logo-placeholder"></div>
+
+                <!-- Right Header Area: Search + Social + News Ticker -->
+                <div class="fgv-header-controls">
+                    <div class="fgv-search-social-row">
+                        <form class="fgv-global-search" onsubmit="handleGlobalSearch(event)">
+                            <input type="text" id="globalSearchInput" placeholder="digite uma palavra-chave" aria-label="Buscar nos sites DIREITO GV e CPJA">
+                            <button type="submit" class="fgv-search-btn" aria-label="Buscar">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                            </button>
+                        </form>
+
+                        <div class="fgv-social-icons">
+                            <a href="#videos" onclick="navigateView('videos'); return false;" class="social-sq social-sq--yt" title="Canal de Vídeos YouTube CPJA">
+                                <span class="yt-top">You</span><span class="yt-bot">Tube</span>
+                            </a>
+                            <a href="#na-midia" onclick="navigateView('na-midia'); return false;" class="social-sq social-sq--tw" title="Siga o CPJA no Twitter">t</a>
+                            <a href="#na-midia" onclick="navigateView('na-midia'); return false;" class="social-sq social-sq--fb" title="Página do CPJA no Facebook">f</a>
+                        </div>
+                    </div>
+
+                    <!-- News Ticker Bar -->
+                    <div class="fgv-ticker-bar">
+                        <div class="fgv-ticker-viewport">
+                            <span class="fgv-ticker-text" id="headerTickerText" onclick="handleTickerClick()">
+                                <strong>EDUCAÇÃO EXECUTIVA:</strong> INSCRIÇÕES ABERTAS — PESQUISA EMPÍRICA CPJA &amp; RELATÓRIO ICJ BRASIL DISPONÍVEL
+                            </span>
+                        </div>
+                        <div class="fgv-ticker-controls">
+                            <button type="button" onclick="stepTicker(-1)" aria-label="Notícia anterior" title="Anterior">&#9664;</button>
+                            <button type="button" id="tickerPauseBtn" onclick="toggleTickerPause()" aria-label="Pausar letreiro" title="Pausar/Retomar">&#10074;&#10074;</button>
+                            <button type="button" onclick="stepTicker(1)" aria-label="Próxima notícia" title="Próxima">&#9654;</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- 3. MAIN TWO-COLUMN BODY (LEFT SIDEBAR WITH FLIP LOGO + FLIP MENU & RIGHT CONTENT STAGE) -->
+        <div class="fgv-container fgv-main-layout">
+
+            <!-- ==============================================================
+                 LEFT COLUMN: FLIP LOGO + FLIP MENU
+                 ============================================================== -->
+            <aside class="fgv-sidebar">
+
+                <!-- COMPONENT 1: FLIP LOGO (With left/right triangular arrows) -->
+                <div class="flip-logo-widget" id="flipLogoWidget">
+                    <button type="button" class="flip-logo-arrow flip-logo-arrow--left" onclick="toggleFlipLogo()" aria-label="Alternar logomarca entre CPJA e DIREITO GV" title="Clique na seta para girar a Logomarca (Flip Logo)">
+                        <svg width="14" height="28" viewBox="0 0 14 28" aria-hidden="true"><polygon points="14,0 0,14 14,28" fill="currentColor"/></svg>
+                    </button>
+
+                    <div class="flip-logo-scene">
+                        <div class="flip-logo-card" id="flipLogoCard">
+                            <!-- FACE A: CPJA OFFICIAL LOGO -->
+                            <div class="flip-logo-face flip-logo-face--cpja" onclick="onLogoFaceClick('cpja')" title="Clique para ir à Home do CPJA (ou use as setas laterais para mudar a logomarca)">
+                                <img src="assets/logo_cpja.webp" alt="FGV DIREITO GV - Centro de Pesquisa Jurídica Aplicada" class="flip-logo-img" width="157" height="182">
+                            </div>
+
+                            <!-- FACE B: DIREITO GV OFFICIAL INSTITUTIONAL LOGO -->
+                            <div class="flip-logo-face flip-logo-face--direitogv" onclick="onLogoFaceClick('direitogv')" title="Clique para visualizar o Portal DIREITO GV (ou use as setas laterais para voltar ao CPJA)">
+                                <img src="assets/logo_direitogv.webp" alt="Fundação Getulio Vargas - DIREITO GV Escola de Direito de São Paulo" class="flip-logo-img" width="157" height="182">
+                            </div>
+                        </div>
+                    </div>
+
+                    <button type="button" class="flip-logo-arrow flip-logo-arrow--right" onclick="toggleFlipLogo()" aria-label="Alternar logomarca entre CPJA e DIREITO GV" title="Clique na seta para girar a Logomarca (Flip Logo)">
+                        <svg width="14" height="28" viewBox="0 0 14 28" aria-hidden="true"><polygon points="0,0 14,14 0,28" fill="currentColor"/></svg>
+                    </button>
+                </div>
+
+                <!-- COMPONENT 2: FLIP MENU (3D Sidebar Navigation Container) -->
+                <div class="flip-menu-scene" id="flipMenuScene">
+                    <div class="flip-menu-card" id="flipMenuCard">
+
+                        <!-- FACE A: MENU CPJA (O CENTRO / PESQUISAS / MURAL) -->
+                        <nav class="flip-menu-face flip-menu-face--cpja" aria-label="Menu de Navegação CPJA">
+                            <div class="cpja-menu-box">
+                                <div class="cpja-menu-section-header">O CENTRO</div>
+                                <ul class="cpja-menu-list">
+                                    <li><a href="#equipe" data-nav="equipe" onclick="navigateView('equipe'); return false;">Equipe</a></li>
+                                    <li><a href="#sobre" data-nav="sobre" onclick="navigateView('sobre'); return false;">Sobre CPJA</a></li>
+                                    <li><a href="#fale-conosco" data-nav="fale-conosco" onclick="navigateView('fale-conosco'); return false;">Fale Conosco</a></li>
+                                </ul>
+
+                                <div class="cpja-menu-section-header">PESQUISAS</div>
+                                <ul class="cpja-menu-list">
+                                    <li><a href="#pesquisas" data-nav="pesquisas" onclick="navigateView('pesquisas'); return false;">Linhas de Pesquisa</a></li>
+                                    <li><a href="#publicacoes" data-nav="publicacoes" onclick="navigateView('publicacoes'); return false;">Publicações</a></li>
+                                </ul>
+
+                                <div class="cpja-menu-section-header">MURAL</div>
+                                <ul class="cpja-menu-list">
+                                    <li><a href="#debates" data-nav="debates" onclick="navigateView('debates'); return false;">Debates</a></li>
+                                    <li><a href="#videos" data-nav="videos" onclick="navigateView('videos'); return false;">Galeria de Vídeos</a></li>
+                                    <li><a href="#na-midia" data-nav="na-midia" onclick="navigateView('na-midia'); return false;">CPJA na mídia</a></li>
+                                    <li><a href="#mapa" data-nav="mapa" onclick="navigateView('mapa'); return false;">Mapa do Site CPJA</a></li>
+                                </ul>
+                            </div>
+
+                            <button type="button" class="flip-menu-trigger-tab" onclick="toggleFlipMenu()" title="Girar o menu lateral em 3D para navegar no Portal DIREITO GV">
+                                <span>Trocar para o menu DIREITO GV</span>
+                            </button>
+                        </nav>
+
+                        <!-- FACE B: MENU DIREITO GV (Macro Institutional Menu) -->
+                        <nav class="flip-menu-face flip-menu-face--direitogv" aria-label="Menu Institucional DIREITO GV">
+                            <div class="dgv-menu-box">
+                                <ul class="dgv-menu-list">
+                                    <li>
+                                        <a href="javascript:void(0)" onclick="openInstitutionalSection('Sobre a DIREITO GV')">
+                                            <span>Sobre a DIREITO GV</span>
+                                            <span class="dgv-arrow-circle" aria-hidden="true"><svg width="6" height="8" viewBox="0 0 6 8" fill="none"><path d="M1.5 1L4.5 4L1.5 7" stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0)" onclick="openInstitutionalSection('Cursos (Graduação, Mestrado, GVlaw)')">
+                                            <span>Cursos</span>
+                                            <span class="dgv-arrow-circle" aria-hidden="true"><svg width="6" height="8" viewBox="0 0 6 8" fill="none"><path d="M1.5 1L4.5 4L1.5 7" stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#equipe" onclick="navigateView('equipe'); return false;">
+                                            <span>Professores</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#pesquisas" onclick="navigateView('pesquisas'); return false;">
+                                            <span>Pesquisa</span>
+                                            <span class="dgv-arrow-circle" aria-hidden="true"><svg width="6" height="8" viewBox="0 0 6 8" fill="none"><path d="M1.5 1L4.5 4L1.5 7" stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0)" onclick="openInstitutionalSection('Metodologia de Ensino Participativo')">
+                                            <span>Metodologia de Ensino</span>
+                                            <span class="dgv-arrow-circle" aria-hidden="true"><svg width="6" height="8" viewBox="0 0 6 8" fill="none"><path d="M1.5 1L4.5 4L1.5 7" stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#publicacoes" onclick="navigateView('publicacoes'); return false;">
+                                            <span>Publicações</span>
+                                            <span class="dgv-arrow-circle" aria-hidden="true"><svg width="6" height="8" viewBox="0 0 6 8" fill="none"><path d="M1.5 1L4.5 4L1.5 7" stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0)" onclick="openInstitutionalSection('Global Law Program &amp; LSGL')">
+                                            <span>Global</span>
+                                            <span class="dgv-arrow-circle" aria-hidden="true"><svg width="6" height="8" viewBox="0 0 6 8" fill="none"><path d="M1.5 1L4.5 4L1.5 7" stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0)" onclick="openInstitutionalSection('Processos Seletivos &amp; Vestibular')">
+                                            <span>Processos Seletivos</span>
+                                            <span class="dgv-arrow-circle" aria-hidden="true"><svg width="6" height="8" viewBox="0 0 6 8" fill="none"><path d="M1.5 1L4.5 4L1.5 7" stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#home" onclick="toggleFlipMenu(); navigateView('home'); return false;">
+                                            <span>Centro de Pesquisa Jurídica Aplicada</span>
+                                            <span class="dgv-arrow-circle" aria-hidden="true"><svg width="6" height="8" viewBox="0 0 6 8" fill="none"><path d="M1.5 1L4.5 4L1.5 7" stroke="#555555" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#debates" onclick="navigateView('debates'); return false;">
+                                            <span>Eventos</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#na-midia" onclick="navigateView('na-midia'); return false;">
+                                            <span>Notícias</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="#videos" onclick="navigateView('videos'); return false;">
+                                            <span>Galeria de vídeos</span>
+                                        </a>
+                                    </li>
+                                    <li>
+                                        <a href="javascript:void(0)" onclick="openInstitutionalSection('Metodologia de Ensino Participativo')">
+                                            <span>Metodologia de Ensino</span>
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+
+                            <button type="button" class="flip-menu-trigger-tab" onclick="toggleFlipMenu()" title="Girar de volta para o menu do CPJA">
+                                <span>Trocar para o menu CPJA</span>
+                            </button>
+                        </nav>
+
+                    </div>
+                </div>
+
+            </aside>
+
+            <!-- ==============================================================
+                 RIGHT COLUMN: DYNAMIC STAGE (ALL 12 ORIGINAL SCREENS)
+                 ============================================================== -->
+            <main class="fgv-stage" id="fgvStage">
+
+                <!-- ==========================================================
+                     TELA 1: HOME CPJA (cpja_home_screen)
+                     ========================================================== -->
+                <section class="cpja-screen active" id="screen-home" aria-labelledby="heading-home">
+                    <h1 class="cpja-h1" id="heading-home">Centro de Pesquisa Jurídica Aplicada</h1>
+                    <p class="cpja-intro-text">
+                        O Centro de Pesquisa Jurídica da DIREITO GV tem por objetivo promover estudos e pesquisas voltados para a consistência e efetividade de instituições e institutos jurídicos. Prioritários nas pesquisas do Centro serão os temas relativos à utilização, funcionamento e operação de legislação e recursos de autoridade disponíveis no sistema brasileiro.
+                    </p>
+
+                    <!-- Hero Banner Rotator (4 Slides + Counter 4/1 + Pausa) -->
+                    <div class="cpja-hero-slider" id="homeHeroSlider">
+                        <div class="cpja-hero-visual" id="heroSlideBg">
+                            <div class="cpja-hero-title-tag" id="heroSlideTitle">ICJ Brasil: Índice de Confiança na Justiça</div>
+
+                            <!-- Decorative Empirical Chart Graphic inside Banner -->
+                            <div class="cpja-hero-graphic" id="heroSlideGraphic"></div>
+
+                            <div class="cpja-hero-desc-card">
+                                <p id="heroSlideDesc">Levantamento estatístico trimestral que retrata sistematicamente a percepção e a confiança do cidadão brasileiro no Poder Judiciário.</p>
+                                <a href="#pesquisas" id="heroSlideLink" onclick="handleHeroSaibaMais(); return false;" class="cpja-saiba-mais-inline">Saiba mais</a>
+                            </div>
+
+                            <div class="cpja-hero-right-HUD">
+                                <div class="cpja-hero-counter" id="heroSlideCounter">1/4</div>
+                                <button type="button" class="cpja-hero-pause-btn" id="heroPauseBtn" onclick="toggleHeroPause()">Pausa</button>
+                            </div>
+                        </div>
+
+                        <!-- Dots & Arrow Controls below banner -->
+                        <div class="cpja-hero-dots-bar">
+                            <button type="button" class="slider-arrow-sm" onclick="stepHeroSlide(-1)" aria-label="Slide anterior">&#9664;</button>
+                            <div class="slider-dots" id="heroDotsContainer">
+                                <button type="button" class="slider-dot active" onclick="goToHeroSlide(0)" aria-label="Slide 1"></button>
+                                <button type="button" class="slider-dot" onclick="goToHeroSlide(1)" aria-label="Slide 2"></button>
+                                <button type="button" class="slider-dot" onclick="goToHeroSlide(2)" aria-label="Slide 3"></button>
+                                <button type="button" class="slider-dot" onclick="goToHeroSlide(3)" aria-label="Slide 4"></button>
+                            </div>
+                            <button type="button" class="slider-arrow-sm" onclick="stepHeroSlide(1)" aria-label="Próximo slide">&#9654;</button>
+                        </div>
+                    </div>
+
+                    <!-- Parcerias / Apoio / Financiadores (P/B -> RGB on Hover + Carousel Arrows) -->
+                    <div class="cpja-partners-module">
+                        <div class="cpja-partners-tabs" role="tablist">
+                            <button type="button" class="partner-tab active" role="tab" aria-selected="true" onclick="switchPartnerTab('parcerias', this)">Parcerias</button>
+                            <button type="button" class="partner-tab" role="tab" aria-selected="false" onclick="switchPartnerTab('apoio', this)">Apoio</button>
+                            <button type="button" class="partner-tab" role="tab" aria-selected="false" onclick="switchPartnerTab('financiadores', this)">Financiadores</button>
+                        </div>
+
+                        <div class="cpja-partners-carousel">
+                            <button type="button" class="partner-arrow partner-arrow--left" onclick="scrollPartners(-1)" aria-label="Parceiros anteriores" title="Anterior">
+                                <svg width="16" height="36" viewBox="0 0 16 36"><polygon points="16,0 0,18 16,36" fill="currentColor"/></svg>
+                            </button>
+
+                            <div class="cpja-partners-grid" id="partnersGrid">
+                                <!-- Populated dynamically by JS with P/B -> RGB logos -->
+                            </div>
+
+                            <button type="button" class="partner-arrow partner-arrow--right" onclick="scrollPartners(1)" aria-label="Próximos parceiros" title="Próximo">
+                                <svg width="16" height="36" viewBox="0 0 16 36"><polygon points="0,0 16,18 0,36" fill="currentColor"/></svg>
+                            </button>
+                        </div>
+                        <p class="cpja-partners-spec-note">Passe o mouse sobre as logomarcas para ver o efeito especificado (P/B para RGB) ou alterne as abas acima.</p>
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 2: LINHAS DE PESQUISA (cpja_pesquisas_screen)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-pesquisas" aria-labelledby="heading-pesquisas">
+                    <h1 class="cpja-h1" id="heading-pesquisas">Linhas de Pesquisa</h1>
+
+                    <!-- Year Selector (2012 / 2013) -->
+                    <div class="cpja-year-tabs" role="tablist" aria-label="Ano de Publicação">
+                        <button type="button" class="year-tab active" onclick="selectResearchYear('2012', this)">2012</button>
+                        <button type="button" class="year-tab" onclick="selectResearchYear('2013', this)">2013</button>
+                    </div>
+
+                    <!-- Accordion Container for the 6 Official Research Lines -->
+                    <div class="cpja-accordion-list" id="researchAccordionList">
+                        <!-- Rendered dynamically from authentic FGV CPJA data -->
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 3: PUBLICAÇÕES (cpja_publicacoes_screen)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-publicacoes" aria-labelledby="heading-publicacoes">
+                    <h1 class="cpja-h1" id="heading-publicacoes">Publicações</h1>
+
+                    <div class="cpja-year-tabs" role="tablist" aria-label="Ano de Publicações">
+                        <button type="button" class="year-tab active" onclick="selectPubYear('2012', this)">2012</button>
+                        <button type="button" class="year-tab" onclick="selectPubYear('2013', this)">2013</button>
+                    </div>
+
+                    <p class="cpja-field-hint">Clique em uma Linha de Pesquisa para expandir e passe o mouse ou clique sobre cada publicação para exibir a barra de ações (<strong>Abstract</strong>, <strong>Visualizar na Web</strong>, <strong>Baixar PDF</strong> e <strong>Compartilhar Publicação</strong>).</p>
+
+                    <div class="cpja-accordion-list" id="publicationsAccordionList">
+                        <!-- Rendered dynamically -->
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 4: EQUIPE (cpja_equipe_screen)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-equipe" aria-labelledby="heading-equipe">
+                    <h1 class="cpja-h1" id="heading-equipe">Equipe</h1>
+
+                    <!-- Top 2-Column Block: Coordenadores (Left) + Conselho Box (Right) -->
+                    <div class="equipe-top-grid">
+                        <div class="equipe-coordenadores">
+                            <h2 class="equipe-sub-h2">Coordenador Geral<br>e Pesquisador Permanente</h2>
+                            <div class="coord-card" onclick="openResearcherProfile('José Reinaldo de Lima Lopes')">
+                                <div class="coord-photo">
+                                    <span>JR</span>
+                                </div>
+                                <div class="coord-info">
+                                    <div class="coord-name">José Reinaldo de Lima Lopes</div>
+                                    <p class="coord-bio">Professor Doutor e Livre-Docente pela USP. Coordenador Geral do CPJA, atua em Filosofia e Teoria Geral do Direito, História do Direito e Acesso à Propriedade.</p>
+                                </div>
+                            </div>
+
+                            <h2 class="equipe-sub-h2">Coordenadora Executiva<br>e Pesquisadora Permanente</h2>
+                            <div class="coord-card" onclick="openResearcherProfile('Lígia Pinto Sica')">
+                                <div class="coord-photo">
+                                    <span>LS</span>
+                                </div>
+                                <div class="coord-info">
+                                    <div class="coord-name">Lígia Pinto Sica</div>
+                                    <p class="coord-bio">Doutora em Direito Civil pela USP. Coordenadora Executiva do CPJA, pesquisa Acesso à Propriedade Imóvel e Tutela Jurisdicional Coletiva.</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Right Box: Conselho Externo with Pagination 1/2/3/4 and Arrows -->
+                        <div class="equipe-conselho-wrapper">
+                            <div class="conselho-box">
+                                <div class="conselho-header">Conselho</div>
+                                <div class="conselho-pagination" id="conselhoPagination">
+                                    <button type="button" class="active" onclick="setConselhoPage(1)">1</button> /
+                                    <button type="button" onclick="setConselhoPage(2)">2</button> /
+                                    <button type="button" onclick="setConselhoPage(3)">3</button> /
+                                    <button type="button" onclick="setConselhoPage(4)">4</button>
+                                </div>
+                                <div class="conselho-body-wrap">
+                                    <button type="button" class="conselho-side-arrow conselho-side-arrow--left" id="conselhoPrevArrow" onclick="stepConselhoPage(-1)" title="Voltar página do Conselho" aria-label="Página anterior do Conselho">
+                                        <svg width="10" height="24" viewBox="0 0 10 24"><polygon points="10,0 0,12 10,24" fill="#B8B8B8"/></svg>
+                                    </button>
+                                    <ul class="conselho-list" id="conselhoList">
+                                        <!-- Populated by JS -->
+                                    </ul>
+                                    <button type="button" class="conselho-side-arrow conselho-side-arrow--right" id="conselhoNextArrow" onclick="stepConselhoPage(1)" title="Próxima página do Conselho" aria-label="Próxima página do Conselho">
+                                        <svg width="10" height="24" viewBox="0 0 10 24"><polygon points="0,0 10,12 0,24" fill="#B8B8B8"/></svg>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Block 3: Pesquisadores Permanentes (A-Z Filter + Pager) -->
+                    <div class="equipe-section-block">
+                        <h2 class="equipe-sub-h2">Pesquisadores Permanentes</h2>
+                        <div class="equipe-alpha-bar">
+                            <div class="alpha-letters" id="permAlphaBar">
+                                <!-- A-Z buttons -->
+                            </div>
+                            <div class="alpha-pager">
+                                <span id="permCountLabel">1 - 5 de 5</span>
+                                <button type="button" class="pager-sq-btn" onclick="resetPermFilter()" title="Mostrar todos">&#9664;</button>
+                                <button type="button" class="pager-sq-btn" onclick="resetPermFilter()" title="Próximo">&#9654;</button>
+                            </div>
+                        </div>
+                        <div class="perm-researchers-grid" id="permResearchersGrid">
+                            <!-- Populated by JS -->
+                        </div>
+                    </div>
+
+                    <!-- Block 4: Pesquisadores Colaboradores -->
+                    <div class="equipe-section-block">
+                        <h2 class="equipe-sub-h2">Pesquisadores Colaboradores</h2>
+                        <div class="equipe-alpha-bar">
+                            <div class="alpha-letters" id="colabAlphaBar"></div>
+                            <div class="alpha-pager">
+                                <span id="colabCountLabel">1 - 15 de 15</span>
+                                <button type="button" class="pager-sq-btn" onclick="resetColabFilter()">&#9664;</button>
+                                <button type="button" class="pager-sq-btn" onclick="resetColabFilter()">&#9654;</button>
+                            </div>
+                        </div>
+                        <div class="three-col-names-grid" id="colabResearchersGrid"></div>
+                    </div>
+
+                    <!-- Block 5: Estagiários de Pesquisa -->
+                    <div class="equipe-section-block">
+                        <h2 class="equipe-sub-h2">Estagiários de Pesquisa</h2>
+                        <div class="equipe-alpha-bar">
+                            <div class="alpha-letters" id="estagAlphaBar"></div>
+                            <div class="alpha-pager">
+                                <span id="estagCountLabel">1 - 9 de 9</span>
+                                <button type="button" class="pager-sq-btn" onclick="resetEstagFilter()">&#9664;</button>
+                                <button type="button" class="pager-sq-btn" onclick="resetEstagFilter()">&#9654;</button>
+                            </div>
+                        </div>
+                        <div class="three-col-names-grid" id="estagResearchersGrid"></div>
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 5: DEBATES (cpja_debates_screen)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-debates" aria-labelledby="heading-debates">
+                    <h1 class="cpja-h1" id="heading-debates">Debates</h1>
+
+                    <div class="debates-top-controls">
+                        <div class="cpja-year-tabs" role="tablist">
+                            <button type="button" class="year-tab active" onclick="selectDebateYear('2012', this)">2012</button>
+                            <button type="button" class="year-tab" onclick="selectDebateYear('2013', this)">2013</button>
+                        </div>
+
+                        <!-- Segmented Search: Debate | Autor -->
+                        <div class="cpja-segmented-search">
+                            <div class="seg-search-modes">
+                                <strong>Buscar por:</strong>
+                                <button type="button" class="seg-mode-btn active" id="debateSearchModeDebate" onclick="setDebateSearchMode('debate')">Debate</button>
+                                <span>|</span>
+                                <button type="button" class="seg-mode-btn" id="debateSearchModeAutor" onclick="setDebateSearchMode('autor')">Autor</button>
+                            </div>
+                            <form class="seg-search-form" onsubmit="filterDebatesList(event)">
+                                <input type="text" id="debateSearchInput" placeholder="digite uma palavra-chave" oninput="filterDebatesList(event)">
+                                <button type="submit" aria-label="Buscar debate">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- Month Tabs (JAN - DEZ) -->
+                    <div class="cpja-month-tabs" id="debateMonthTabs">
+                        <button type="button" class="month-tab active" onclick="selectDebateMonth('ALL', this)">TODOS</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('JAN', this)">JAN</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('FEV', this)">FEV</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('MAR', this)">MAR</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('ABR', this)">ABR</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('MAI', this)">MAI</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('JUN', this)">JUN</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('JUL', this)">JUL</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('AGO', this)">AGO</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('SET', this)">SET</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('OUT', this)">OUT</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('NOV', this)">NOV</button>
+                        <button type="button" class="month-tab" onclick="selectDebateMonth('DEZ', this)">DEZ</button>
+                    </div>
+
+                    <!-- Accordion List of Debates -->
+                    <div class="cpja-accordion-list" id="debatesAccordionList">
+                        <!-- Populated by JS -->
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 6: PÁGINA DO DEBATE (cpja_debate_single_screen)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-debate-single" aria-labelledby="singleDebateTitle">
+                    <div class="debate-breadcrumb">
+                        <a href="#debates" onclick="navigateView('debates'); return false;">&larr; Voltar para a listagem de Debates</a>
+                    </div>
+
+                    <h1 class="cpja-h1" id="singleDebateTitle">Comissão aprova PEC 215 que tira da União autonomia sobre terras indígenas, quilombolas e unidades de conservação</h1>
+
+                    <div class="single-debate-body" id="singleDebateBody">
+                        <!-- Populated dynamically when opening a debate -->
+                    </div>
+
+                    <div class="single-debate-meta-row">
+                        <span class="single-debate-author">Autor do texto: <a href="#equipe" id="singleDebateAuthor" onclick="navigateView('equipe'); return false;">Nelson Novaes Pedroso Jr. &amp; Equipe CPJA</a></span>
+                        <span class="single-debate-date" id="singleDebateDate">publicado em 07/08/2012</span>
+                    </div>
+
+                    <!-- Social Share Strip (+1, Tweet, Like, Compartilhe Dropdown) -->
+                    <div class="cpja-social-share-strip">
+                        <div class="social-mini-btns">
+                            <button type="button" class="btn-social-pill" onclick="showToast('Recomendado no Google +1!')">g <strong class="g-plus">+1</strong></button>
+                            <button type="button" class="btn-social-pill btn-social-pill--tw" onclick="showToast('Link compartilhado no Twitter!')">&#10095; Tweet</button>
+                            <button type="button" class="btn-social-pill btn-social-pill--fb" onclick="incrementLikeCount(this)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg> Like <span class="like-counter">18 likes</span></button>
+                        </div>
+
+                        <div class="share-dropdown-wrap">
+                            <button type="button" class="btn-compartilhe-dd" onclick="toggleShareMenu('debateShareMenu')">
+                                <span>Compartilhe</span>
+                                <span class="dd-caret">&#9662;</span>
+                            </button>
+                            <div class="share-dropdown-menu" id="debateShareMenu">
+                                <button type="button" onclick="shareItem('Facebook')">Facebook</button>
+                                <button type="button" onclick="shareItem('Twitter')">Twitter</button>
+                                <button type="button" onclick="shareItem('Google+')">Google +</button>
+                                <button type="button" onclick="shareItem('Orkut')">Orkut</button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Para saber mais (References) -->
+                    <div class="para-saber-mais-block">
+                        <h2 class="saber-mais-title">Para saber mais</h2>
+                        <ul class="saber-mais-list" id="singleDebateRefs">
+                            <li>
+                                <div>Parlamentares e pesquisadores alertam para consequências constitucionais da PEC 215</div>
+                                <a href="#publicacoes" onclick="navigateView('publicacoes'); return false;">http://www.direitogv.fgv.br/cpja/publicacoes/pec-215-analise-constitucional</a>
+                            </li>
+                            <li>
+                                <div>Relatório Governança Ambiental, Terras Tradicionais e Licenciamento no Brasil</div>
+                                <a href="#pesquisas" onclick="navigateView('pesquisas'); return false;">http://www.direitogv.fgv.br/cpja/pesquisas/estado-de-direito-e-meio-ambiente</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <!-- Moderated Comment Toggle & Form (Page 12 of Technical Spec) -->
+                    <div class="debate-comment-section">
+                        <button type="button" class="btn-orange-cta" onclick="toggleCommentForm()">Deixe seu comentário</button>
+
+                        <form class="cpja-std-form" id="debateCommentForm" onsubmit="submitDebateComment(event)">
+                            <div class="form-field">
+                                <label for="commentNome">Nome: <span class="req">*</span></label>
+                                <input type="text" id="commentNome" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="commentEmail">E-mail: <span class="req">*</span></label>
+                                <input type="email" id="commentEmail" required>
+                            </div>
+                            <div class="form-field">
+                                <label for="commentInst">Instituição:</label>
+                                <input type="text" id="commentInst">
+                            </div>
+                            <div class="form-field">
+                                <label>Assunto: <span class="req">*</span></label>
+                                <div class="radio-group">
+                                    <label><input type="radio" name="commentAssunto" value="Eventos" checked> Informações sobre Eventos</label>
+                                    <label><input type="radio" name="commentAssunto" value="Publicacoes"> Informações sobre Publicações</label>
+                                    <label><input type="radio" name="commentAssunto" value="Sugestoes"> Sugestões e Reclamações</label>
+                                    <label><input type="radio" name="commentAssunto" value="Outros"> Outros</label>
+                                </div>
+                            </div>
+                            <div class="form-field">
+                                <label for="commentMsg">Mensagem: <span class="req">*</span> <small class="char-limit">(1000 caracteres restantes)</small></label>
+                                <textarea id="commentMsg" rows="5" maxlength="1000" required></textarea>
+                            </div>
+                            <div class="form-field captcha-field">
+                                <div class="captcha-visual">7 i f K s</div>
+                                <label for="commentCaptcha">Qual o código dessa imagem? <span class="req">*</span></label>
+                                <div class="captcha-input-row">
+                                    <input type="text" id="commentCaptcha" placeholder="7ifKs" required>
+                                    <span class="captcha-help">Digite os caracteres exibidos na imagem</span>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-orange-pill">Enviar</button>
+                        </form>
+
+                        <!-- Posted Comments List -->
+                        <div class="posted-comments-list" id="postedCommentsList"></div>
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 7 & 8: GALERIA DE VÍDEOS + VÍDEO EXPANDIDO (cpja_videos_screen)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-videos" aria-labelledby="heading-videos">
+                    <h1 class="cpja-h1" id="heading-videos">Galeria de Vídeos CPJA</h1>
+
+                    <!-- Top Area: Main Video Player (Left) + Vertical Related Parts Carousel (Right) -->
+                    <div class="videos-top-layout">
+                        <div class="video-main-box">
+                            <div class="video-main-header">
+                                <div>
+                                    <h2 class="video-main-title" id="activeVideoTitle">Ciclo de Debates RIO +20</h2>
+                                    <p class="video-main-subtitle" id="activeVideoSubtitle">Governança Ambiental, Biodiversidade e Marcos Regulatórios Sustentáveis</p>
+                                </div>
+                                <div class="share-dropdown-wrap">
+                                    <button type="button" class="btn-compartilhe-dd" onclick="toggleShareMenu('videoShareMenu')">
+                                        <span>Compartilhe</span>
+                                        <span class="dd-caret">&#9662;</span>
+                                    </button>
+                                    <div class="share-dropdown-menu" id="videoShareMenu">
+                                        <button type="button" onclick="shareItem('Facebook')">Facebook</button>
+                                        <button type="button" onclick="shareItem('Twitter')">Twitter</button>
+                                        <button type="button" onclick="toggleVideoEndOverlay('embed')">Copiar Código Embed</button>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Black Interactive Player Stage -->
+                            <div class="cpja-player-stage" id="cpjaPlayerStage">
+                                <!-- Top Tabs inside Player: Outras Partes | Embed -->
+                                <div class="player-top-tabs">
+                                    <button type="button" class="player-tab active" id="playerTabParts" onclick="switchPlayerMode('parts')">
+                                        <span class="player-tab-icon">&#9635;</span> Outras Partes
+                                    </button>
+                                    <button type="button" class="player-tab" id="playerTabEmbed" onclick="switchPlayerMode('embed')">
+                                        Embed
+                                    </button>
+                                    <button type="button" class="player-tab" id="playerTabPlaying" onclick="switchPlayerMode('playing')">
+                                        &#9654; Reproduzir Vídeo
+                                    </button>
+                                </div>
+
+                                <!-- Mode 1: Outras Partes (End-of-video state from original mockup) -->
+                                <div class="player-view active" id="playerViewParts">
+                                    <div class="player-parts-cols">
+                                        <div class="player-col-left">
+                                            <div class="repeat-block" onclick="switchPlayerMode('playing')">
+                                                <div class="repeat-label">Repetir</div>
+                                                <div class="repeat-icon">&#8635;</div>
+                                            </div>
+                                            <div class="next-part-block" onclick="selectVideoPart(1)">
+                                                <div class="next-part-label">Próxima parte</div>
+                                                <div class="next-part-thumb">
+                                                    <span class="play-mini">&#9654;</span>
+                                                </div>
+                                                <div class="next-part-caption">
+                                                    <strong>Ciclo de Debates RIO +20</strong><br>
+                                                    <span class="orange-txt">Instrumentos Econômicos e Florestais</span><br>
+                                                    Parte II
+                                                </div>
+                                            </div>
+                                        </div>
+
+                                        <div class="player-col-right">
+                                            <div class="part-row-item" onclick="selectVideoPart(1)">
+                                                <div class="part-mini-thumb">&#9654;</div>
+                                                <div>
+                                                    <strong>Ciclo de Debates RIO +20</strong><br>
+                                                    <span class="orange-txt">Instrumentos Econômicos e Florestais</span><br>
+                                                    Parte II
+                                                </div>
+                                            </div>
+                                            <div class="part-row-item" onclick="selectVideoPart(2)">
+                                                <div class="part-mini-thumb">&#9654;</div>
+                                                <div>
+                                                    <strong>Ciclo de Debates RIO +20</strong><br>
+                                                    <span class="orange-txt">Licenciamento e Grandes Obras</span><br>
+                                                    Parte III
+                                                </div>
+                                            </div>
+                                            <div class="part-row-item" onclick="selectVideoPart(3)">
+                                                <div class="part-mini-thumb">&#9654;</div>
+                                                <div>
+                                                    <strong>Ciclo de Debates RIO +20</strong><br>
+                                                    <span class="orange-txt">Debate com Pesquisadores CPJA</span><br>
+                                                    Parte IV
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <!-- Mode 2: Embed Code Box -->
+                                <div class="player-view" id="playerViewEmbed">
+                                    <div class="player-embed-box">
+                                        <h4>Código de Incorporação (Embed)</h4>
+                                        <p>Copie o código abaixo para incorporar este vídeo do CPJA em outro portal acadêmico ou jornalístico:</p>
+                                        <input type="text" id="embedCodeInput" readonly value='<iframe width="640" height="360" src="https://direitogv.fgv.br/cpja/embed/rio20-parte1" frameborder="0" allowfullscreen></iframe>'>
+                                        <button type="button" class="btn-orange-cta" onclick="copyEmbedCode()">Copiar Link Embed</button>
+                                    </div>
+                                </div>
+
+                                <!-- Mode 3: Active Video Playback Simulation -->
+                                <div class="player-view" id="playerViewPlaying">
+                                    <div class="player-live-canvas" onclick="togglePlayPauseVideo()">
+                                        <div class="live-seminar-badge">TRANSMISSÃO GRAVADA • AUDITÓRIO FGV DIREITO SP</div>
+                                        <div class="live-seminar-title" id="canvasVideoTitle">Ciclo de Debates RIO +20 — Parte I</div>
+                                        <div class="live-seminar-speaker" id="canvasVideoSpeaker">Palestrante: Dr. Nelson Novaes Pedroso Jr. (CPJA / FGV)</div>
+                                        <div class="live-play-indicator" id="canvasPlayIcon">&#10074;&#10074; Em reprodução</div>
+                                    </div>
+                                </div>
+
+                                <!-- Bottom Player Control Bar -->
+                                <div class="player-control-bar">
+                                    <button type="button" class="ctrl-btn" onclick="switchPlayerMode('playing')" title="Play/Pause">&#9654;</button>
+                                    <button type="button" class="ctrl-btn" onclick="showToast('Áudio: 100% (-14 LUFS normalizado)')" title="Volume"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>
+                                    <span class="ctrl-time" id="playerTimeDisplay">9:00 / 10:00</span>
+                                    <div class="ctrl-spacer"></div>
+                                    <span class="ctrl-yt-badge">You<span>Tube</span></span>
+                                    <button type="button" class="ctrl-btn ctrl-expand-btn" onclick="openExpandedVideoModal()" title="Expandir painel de vídeo (Tela 8 - Vídeo Expandido)">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="15 3 21 3 21 9"></polyline><polyline points="9 21 3 21 3 15"></polyline><line x1="21" y1="3" x2="14" y2="10"></line><line x1="3" y1="21" x2="10" y2="14"></line></svg>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Social Row under player -->
+                            <div class="cpja-social-share-strip mt-sm">
+                                <div class="social-mini-btns">
+                                    <button type="button" class="btn-social-pill" onclick="showToast('Recomendado no Google +1!')">g <strong class="g-plus">+1</strong></button>
+                                    <button type="button" class="btn-social-pill btn-social-pill--tw" onclick="showToast('Vídeo compartilhado no Twitter!')">&#10095; Tweet</button>
+                                    <button type="button" class="btn-social-pill btn-social-pill--fb" onclick="incrementLikeCount(this)"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 9V5a3 3 0 0 0-3-3l-4 9v11h11.28a2 2 0 0 0 2-1.7l1.38-9a2 2 0 0 0-2-2.3zM7 22H4a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2h3"></path></svg> Like <span class="like-counter">18 likes</span></button>
+                                </div>
+                                <button type="button" class="btn-expand-hint" onclick="openExpandedVideoModal()">
+                                    &#9974; Abrir Modo Vídeo Expandido (Tela 8)
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Right Column: Vertical Carousel of Related Video Parts -->
+                        <div class="video-related-sidebar">
+                            <button type="button" class="vert-carousel-arrow vert-carousel-arrow--up" onclick="scrollRelatedParts(-1)" aria-label="Subir lista de partes">
+                                <svg width="48" height="16" viewBox="0 0 48 16"><polygon points="24,0 48,16 0,16" fill="currentColor"/></svg>
+                            </button>
+
+                            <div class="vert-parts-list" id="vertPartsList">
+                                <!-- Populated by JS -->
+                            </div>
+
+                            <button type="button" class="vert-carousel-arrow vert-carousel-arrow--down" onclick="scrollRelatedParts(1)" aria-label="Descer lista de partes">
+                                <svg width="48" height="16" viewBox="0 0 48 16"><polygon points="0,0 48,0 24,16" fill="currentColor"/></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Section: Outros Vídeos (Horizontal Carousel with 2012/2013 & Pagination 1 2 3 4) -->
+                    <div class="outros-videos-block">
+                        <div class="outros-videos-header">Outros Vídeos</div>
+                        <div class="outros-videos-toolbar">
+                            <div class="outros-years">
+                                <button type="button" class="outros-yr-btn active" onclick="selectOutrosVideosYear('2012', this)">2012</button> /
+                                <button type="button" class="outros-yr-btn" onclick="selectOutrosVideosYear('2013', this)">2013</button>
+                            </div>
+                            <div class="outros-pages" id="outrosVideosPages">
+                                <button type="button" class="active" onclick="setOutrosVideosPage(1, this)">1</button>
+                                <button type="button" onclick="setOutrosVideosPage(2, this)">2</button>
+                                <button type="button" onclick="setOutrosVideosPage(3, this)">3</button>
+                                <button type="button" onclick="setOutrosVideosPage(4, this)">4</button>
+                            </div>
+                        </div>
+
+                        <div class="outros-carousel-row">
+                            <button type="button" class="outros-side-arrow" onclick="stepOutrosVideos(-1)" aria-label="Vídeos anteriores">
+                                <svg width="18" height="54" viewBox="0 0 18 54"><polygon points="18,0 0,27 18,54" fill="currentColor"/></svg>
+                            </button>
+                            <div class="outros-thumbs-grid" id="outrosThumbsGrid">
+                                <!-- Populated by JS -->
+                            </div>
+                            <button type="button" class="outros-side-arrow outros-side-arrow--orange" onclick="stepOutrosVideos(1)" aria-label="Próximos vídeos">
+                                <svg width="18" height="54" viewBox="0 0 18 54"><polygon points="0,0 18,27 0,54" fill="currentColor"/></svg>
+                            </button>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 9: CPJA NA MÍDIA (cpja_namidia_screen)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-na-midia" aria-labelledby="heading-namidia">
+                    <div class="namidia-top-bar">
+                        <!-- Speech Bubbles Cluster -->
+                        <div class="namidia-bubbles-cluster">
+                            <div class="bubble-main-cpja" id="heading-namidia">
+                                <strong>CPJA</strong>
+                                <span>Na Mídia</span>
+                            </div>
+
+                            <a href="javascript:void(0)" class="bubble-social bubble-social--fb" onclick="showToast('Abrindo página oficial do CPJA no Facebook')">
+                                <span class="b-icon">f</span>
+                                <span class="b-txt">Curta a página do CPJA no Facebook</span>
+                            </a>
+
+                            <a href="#videos" class="bubble-social bubble-social--yt" onclick="navigateView('videos'); return false;">
+                                <span class="b-icon">Youtube</span>
+                                <span class="b-txt">Assista aos nossos vídeos!</span>
+                            </a>
+
+                            <a href="javascript:void(0)" class="bubble-social bubble-social--tw" onclick="showToast('Abrindo perfil oficial @CPJA_FGV no Twitter')">
+                                <span class="b-icon">t</span>
+                                <span class="b-txt">Siga-nos no Twitter</span>
+                            </a>
+                        </div>
+
+                        <!-- Segmented Search: Notícia | Autor | Veículo -->
+                        <div class="cpja-segmented-search">
+                            <div class="seg-search-modes">
+                                <strong class="busca-big">Busca</strong><br>
+                                <button type="button" class="seg-mode-btn active" data-midia-mode="noticia" onclick="setMidiaSearchMode('noticia', this)">Notícia</button> |
+                                <button type="button" class="seg-mode-btn" data-midia-mode="autor" onclick="setMidiaSearchMode('autor', this)">Autor</button> |
+                                <button type="button" class="seg-mode-btn" data-midia-mode="veiculo" onclick="setMidiaSearchMode('veiculo', this)">Veículo</button>
+                            </div>
+                            <form class="seg-search-form" onsubmit="filterMidiaList(event)">
+                                <input type="text" id="midiaSearchInput" placeholder="digite uma palavra-chave" oninput="filterMidiaList(event)">
+                                <button type="submit" aria-label="Buscar na mídia">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.8"><circle cx="11" cy="11" r="8"></circle><line x1="21" y1="21" x2="16.65" y2="16.65"></line></svg>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+
+                    <!-- 2-Column Press Clippings Grid -->
+                    <div class="namidia-cards-grid" id="namidiaCardsGrid">
+                        <!-- Populated by JS -->
+                    </div>
+
+                    <!-- Numbered Pagination 1 | 2 | 3 ... próxima > -->
+                    <div class="namidia-pagination" id="namidiaPagination">
+                        <button type="button" class="page-num active" onclick="setMidiaPage(1, this)">1</button>
+                        <span class="sep">|</span>
+                        <button type="button" class="page-num" onclick="setMidiaPage(2, this)">2</button>
+                        <span class="sep">|</span>
+                        <button type="button" class="page-num" onclick="setMidiaPage(3, this)">3</button>
+                        <span class="sep">|</span>
+                        <button type="button" class="page-num" onclick="setMidiaPage(4, this)">4</button>
+                        <span class="sep">|</span>
+                        <button type="button" class="page-num" onclick="setMidiaPage(5, this)">5</button>
+                        <button type="button" class="btn-proxima" onclick="setMidiaPage(2)">próxima &rsaquo;</button>
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 10: SOBRE O CPJA (CPJA_sobre.jpg)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-sobre" aria-labelledby="heading-sobre">
+                    <h1 class="cpja-h1" id="heading-sobre">Sobre o CPJA</h1>
+                    <div class="cpja-prose">
+                        <p>
+                            O <strong>Centro de Pesquisa Jurídica Aplicada (CPJA)</strong> da Escola de Direito de São Paulo da Fundação Getulio Vargas (DIREITO GV) tem por objetivo promover estudos e pesquisas voltados para a consistência e efetividade de instituições e institutos jurídicos. Prioritários nas pesquisas do Centro são os temas relativos à utilização, funcionamento e operação da legislação e recursos de autoridade disponíveis no sistema brasileiro.
+                        </p>
+                        <p>
+                            O Centro produz dados consistentes no exame quantitativo do desempenho de órgãos e instituições básicos do Estado de Direito, na análise qualitativa de decisões e opiniões, e em outras formas adequadas de diagnóstico da realidade social, oferecendo crítica criativa e fundamentada para a reformulação institucional no Brasil.
+                        </p>
+                        <p>
+                            São áreas prioritárias e linhas permanentes do Centro: <strong>(1) Estado de Direito, Violência e Segurança Pública</strong>; <strong>(2) Estado de Direito e Administração da Justiça (ICJ Brasil e Índice de Respeito à Lei)</strong>; <strong>(3) Estado de Direito e Meio Ambiente</strong>; <strong>(4) Estado de Direito e Acesso à Propriedade</strong>; <strong>(5) Estado de Direito e Acesso à Justiça (Tutela Coletiva e Judicialização da Saúde)</strong>; e <strong>(6) Estado de Direito e Sociedade Civil</strong>.
+                        </p>
+                        <p>
+                            O produto final das pesquisas do CPJA é o pensamento jurídico empírico, inovador e criativo, significando produção e difusão de conceitos, interpretações e propostas operativas aptos a aprimorar a doutrina, as instituições e a legislação, permitindo à FGV Direito SP ter uma voz científica qualificada no debate público nacional.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 11: FALE CONOSCO (CPJA_faleconosco.jpg)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-fale-conosco" aria-labelledby="heading-fale">
+                    <div class="fale-conosco-grid">
+                        <div class="fale-left">
+                            <h1 class="cpja-h1" id="heading-fale">Fale Conosco</h1>
+                            <p class="cpja-intro-text">
+                                Entre em contato conosco pelo e-mail: <strong>direitogv@fgv.br</strong><br>
+                                ou pelo telefone: 55 (11) 3332 4123.
+                            </p>
+
+                            <h2 class="fale-sub-h2">Formulário</h2>
+                            <p class="fale-sub-desc">Caso prefira outra forma de comunicação, basta preencher o formulário abaixo.</p>
+
+                            <form class="cpja-std-form active-form" onsubmit="submitContactForm(event)">
+                                <div class="form-field">
+                                    <label for="faleNome">Nome: <span class="req">*</span></label>
+                                    <input type="text" id="faleNome" required>
+                                </div>
+                                <div class="form-field">
+                                    <label for="faleEmail">E-mail: <span class="req">*</span></label>
+                                    <input type="email" id="faleEmail" required>
+                                </div>
+                                <div class="form-field">
+                                    <label for="faleInst">Instituição:</label>
+                                    <input type="text" id="faleInst">
+                                </div>
+                                <div class="form-field">
+                                    <label for="faleTel">Telefone:</label>
+                                    <input type="tel" id="faleTel">
+                                </div>
+                                <div class="form-field">
+                                    <label>Assunto: <span class="req">*</span></label>
+                                    <div class="radio-group">
+                                        <label><input type="radio" name="faleAssunto" value="Eventos" checked> Informações sobre Eventos</label>
+                                        <label><input type="radio" name="faleAssunto" value="Publicacoes"> Informações sobre Publicações</label>
+                                        <label><input type="radio" name="faleAssunto" value="Sugestoes"> Sugestões e Reclamações</label>
+                                        <label><input type="radio" name="faleAssunto" value="Outros"> Outros</label>
+                                    </div>
+                                </div>
+                                <div class="form-field">
+                                    <label for="faleMsg">Mensagem: <span class="req">*</span></label>
+                                    <textarea id="faleMsg" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn-orange-pill">Enviar</button>
+                            </form>
+                        </div>
+
+                        <div class="fale-right">
+                            <h2 class="fale-location-h2">Localização</h2>
+                            <div class="fale-map-card">
+                                <!-- Interactive SVG Street Map of Bela Vista / Rua Rocha -->
+                                <svg class="bela-vista-map-svg" viewBox="0 0 360 280" role="img" aria-label="Mapa de localização Rua Rocha, Bela Vista, São Paulo">
+                                    <rect width="360" height="280" fill="#F2EFE9"/>
+                                    <!-- Parks -->
+                                    <rect x="20" y="190" width="90" height="70" fill="#D4E6C3"/>
+                                    <rect x="250" y="20" width="90" height="60" fill="#D4E6C3"/>
+                                    <!-- Minor Streets -->
+                                    <g stroke="#FFFFFF" stroke-width="5" fill="none">
+                                        <line x1="0" y1="50" x2="360" y2="90"/>
+                                        <line x1="0" y1="120" x2="360" y2="155"/>
+                                        <line x1="0" y1="185" x2="360" y2="210"/>
+                                        <line x1="70" y1="0" x2="115" y2="280"/>
+                                        <line x1="165" y1="0" x2="195" y2="280"/>
+                                        <line x1="255" y1="0" x2="230" y2="280"/>
+                                        <line x1="310" y1="0" x2="295" y2="280"/>
+                                    </g>
+                                    <!-- Major Avenues (Av. Paulista & Av. 9 de Julho) -->
+                                    <line x1="0" y1="175" x2="210" y2="280" stroke="#FAD07A" stroke-width="10"/>
+                                    <line x1="95" y1="280" x2="335" y2="0" stroke="#FAD07A" stroke-width="9"/>
+                                    <!-- Street Labels -->
+                                    <text x="25" y="210" font-size="9" fill="#555" font-family="Arial" transform="rotate(26 25,210)">Av. Paulista</text>
+                                    <text x="195" y="145" font-size="9" fill="#555" font-family="Arial" transform="rotate(-48 195,145)">Vd. Dr. Plínio de Queirós</text>
+                                    <text x="236" y="132" font-size="9" font-weight="bold" fill="#222" font-family="Arial">R. Rocha</text>
+                                    <text x="120" y="82" font-size="8" fill="#666" font-family="Arial">R. Itapeva</text>
+                                    <text x="268" y="198" font-size="8" fill="#666" font-family="Arial">R. Silvia</text>
+                                    <!-- Map Controls UI -->
+                                    <rect x="12" y="14" width="22" height="65" rx="3" fill="#FFFFFF" stroke="#CCCCCC"/>
+                                    <text x="19" y="29" font-size="13" font-weight="bold" fill="#444">+</text>
+                                    <line x1="16" y1="36" x2="30" y2="36" stroke="#CCC"/>
+                                    <text x="20" y="50" font-size="13" font-weight="bold" fill="#444">-</text>
+                                    <!-- Pin Marker A on Rua Rocha -->
+                                    <g transform="translate(242, 105)">
+                                        <ellipse cx="0" cy="20" rx="6" ry="2.5" fill="rgba(0,0,0,0.25)"/>
+                                        <path d="M0,0 C-8,0 -12,6 -12,12 C-12,20 0,30 0,30 C0,30 12,20 12,12 C12,6 8,0 0,0 Z" fill="#D94336" stroke="#8C1D13" stroke-width="1.2"/>
+                                        <text x="-3.5" y="15" font-size="10" font-weight="bold" fill="#FFFFFF" font-family="Arial">A</text>
+                                    </g>
+                                </svg>
+                            </div>
+                            <p class="fale-address-caption">
+                                <strong>Rua Rocha, 220 - 1º andar - cj. 11; 3º andar - cj. 33 - São Paulo</strong>
+                            </p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- ==========================================================
+                     TELA 12: MAPA DO SITE (CPJA_MAPA.jpg)
+                     ========================================================== -->
+                <section class="cpja-screen" id="screen-mapa" aria-labelledby="heading-mapa">
+                    <h1 class="cpja-h1" id="heading-mapa">Mapa do Site</h1>
+
+                    <div class="mapa-groups">
+                        <div class="mapa-group">
+                            <h2 class="mapa-h2">O CENTRO</h2>
+                            <ul>
+                                <li><a href="#equipe" onclick="navigateView('equipe'); return false;">Equipe</a></li>
+                                <li><a href="#sobre" onclick="navigateView('sobre'); return false;">Sobre CPJA</a></li>
+                                <li><a href="#fale-conosco" onclick="navigateView('fale-conosco'); return false;">Fale Conosco</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="mapa-group">
+                            <h2 class="mapa-h2">PESQUISAS</h2>
+                            <ul>
+                                <li><a href="#pesquisas" onclick="navigateView('pesquisas'); return false;">Linhas de Pesquisa</a></li>
+                                <li><a href="#publicacoes" onclick="navigateView('publicacoes'); return false;">Publicações</a></li>
+                            </ul>
+                        </div>
+
+                        <div class="mapa-group">
+                            <h2 class="mapa-h2">MURAL</h2>
+                            <ul>
+                                <li><a href="#debates" onclick="navigateView('debates'); return false;">Debates</a></li>
+                                <li><a href="#videos" onclick="navigateView('videos'); return false;">Galeria de Vídeos</a></li>
+                                <li><a href="#na-midia" onclick="navigateView('na-midia'); return false;">CPJA na mídia</a></li>
+                                <li><a href="#mapa" onclick="navigateView('mapa'); return false;">Mapa do Site CPJA</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                </section>
+
+            </main>
+        </div>
+
+        <!-- 4. ORIGINAL DARK INSTITUTIONAL FOOTER -->
+        <footer class="fgv-footer">
+            <div class="fgv-container fgv-footer__inner">
+                <div class="fgv-footer-left">
+                    <div class="fgv-footer-address">DIREITO GV - Escola de Direito de São Paulo da Fundação Getulio Vargas - Rua Rocha, 233 - 01330-000 - São Paulo - SP</div>
+                    <div class="fgv-footer-links">
+                        <a href="#fale-conosco" onclick="navigateView('fale-conosco'); return false;">FALE CONOSCO</a> |
+                        <a href="#equipe" onclick="navigateView('equipe'); return false;">TRABALHE CONOSCO</a> |
+                        <a href="#mapa" onclick="navigateView('mapa'); return false;">MAPA DO SITE</a> |
+                        <a href="#sobre" onclick="navigateView('sobre'); return false;">POLÍTICA DE PRIVACIDADE</a>
+                    </div>
+                </div>
+                <div class="fgv-footer-right">
+                    <label for="fgvSitesSelect" class="sr-only">Sites da FGV</label>
+                    <select id="fgvSitesSelect" class="fgv-sites-select" onchange="handleFgvSitesSelect(this)">
+                        <option value="">--Sites da FGV--</option>
+                        <option value="cpja">Site CPJA - Centro de Pesquisa Jurídica Aplicada</option>
+                        <option value="direitogv">DIREITO GV - Escola de Direito de São Paulo</option>
+                        <option value="gvlaw">GVlaw - Pós-Graduação Lato Sensu</option>
+                        <option value="casoteca">Casoteca Latino-Americana de Direito e Política Pública</option>
+                        <option value="revistagv">Revista Direito GV</option>
+                    </select>
+                </div>
+            </div>
+        </footer>
+
+    </div>
+
+    <!-- ======================================================================
+         TELA 8 MODAL: VÍDEO EXPANDIDO (CPJA_video_expandido.jpg)
+         ====================================================================== -->
+    <div class="cpja-modal-overlay" id="expandedVideoModal" role="dialog" aria-modal="true" aria-labelledby="expandedVideoHeading">
+        <div class="expanded-video-dialog">
+            <div class="expanded-video-top">
+                <h2 class="cpja-h1 m-0" id="expandedVideoHeading">Ciclo de Debates RIO +20</h2>
+                <button type="button" class="expanded-close-btn" onclick="closeExpandedVideoModal()">FECHAR</button>
+            </div>
+            <div class="expanded-video-frame">
+                <div class="expanded-subtitle-bar" id="expandedVideoSub">Parte I — Governança Ambiental, Biodiversidade e Desenvolvimento Sustentável</div>
+                <div class="expanded-stage-canvas" id="expandedStageCanvas">
+                    <div class="expanded-stage-content">
+                        <span class="expanded-live-tag">ACERVO AUDIOVISUAL CPJA • HD</span>
+                        <h3>Seminário Internacional RIO +20 na FGV Direito SP</h3>
+                        <p>Debate conduzido pelos pesquisadores do Centro de Pesquisa Jurídica Aplicada sobre instrumentos regulatórios ambientais, tutela coletiva e desenvolvimento econômico.</p>
+                    </div>
+                </div>
+                <div class="player-control-bar">
+                    <button type="button" class="ctrl-btn" onclick="showToast('Reproduzindo em modo expandido')">&#10074;&#10074;</button>
+                    <button type="button" class="ctrl-btn" aria-label="Volume"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"></polygon><path d="M19.07 4.93a10 10 0 0 1 0 14.14M15.54 8.46a5 5 0 0 1 0 7.07"></path></svg></button>
+                    <span class="ctrl-time">0:00 / 3:11</span>
+                    <div class="ctrl-spacer"></div>
+                    <span class="ctrl-btn">CC</span>
+                    <span class="ctrl-btn">&#9881;</span>
+                    <span class="ctrl-yt-badge">You<span>Tube</span></span>
+                    <button type="button" class="ctrl-btn" onclick="toggleBrowserFullscreen()" title="Tela Cheia">&#9974;</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ======================================================================
+         ABSTRACT / DOCUMENT / RESEARCHER PREVIEW MODAL
+         ====================================================================== -->
+    <div class="cpja-modal-overlay" id="docPreviewModal" role="dialog" aria-modal="true" aria-labelledby="docPreviewTitle">
+        <div class="doc-preview-dialog">
+            <div class="doc-preview-header">
+                <span class="doc-preview-tag" id="docPreviewTag">DOCUMENTO CIENTÍFICO CPJA</span>
+                <button type="button" class="expanded-close-btn" onclick="closeDocModal()">FECHAR</button>
+            </div>
+            <h2 class="cpja-h1" id="docPreviewTitle">Título do Documento</h2>
+            <div class="doc-preview-body" id="docPreviewBody"></div>
+        </div>
+    </div>
+
+    <!-- ======================================================================
+         TECHNICAL SPECIFICATIONS MODAL (ESPECIFICAÇÕES TÉCNICAS DE 16 PÁGINAS)
+         ====================================================================== -->
+    <div class="cpja-modal-overlay" id="specModal" role="dialog" aria-modal="true" aria-labelledby="specModalTitle">
+        <div class="doc-preview-dialog doc-preview-dialog--wide">
+            <div class="doc-preview-header">
+                <span class="doc-preview-tag">CADERNO DE ESPECIFICAÇÕES TÉCNICAS • AUTORIA DE TARCISIO BISPO DE ARAUJO</span>
+                <button type="button" class="expanded-close-btn" onclick="closeSpecModal()">FECHAR</button>
+            </div>
+            <h2 class="cpja-h1" id="specModalTitle">Especificações de Engenharia de Interação &amp; Arquitetura CPJA</h2>
+            <div class="spec-grid-summary">
+                <div class="spec-item-box">
+                    <h3>1. Flip Logo (Setas Laterais)</h3>
+                    <p>Conforme especificado na pág. 1 do documento técnico original: <em>"Existe uma seta em ambos os lados, ao lado da logomarca. Ao clicar nessas setas, a logo muda, seja para DIREITO GV ou para CPJA. Ao clicar na logomarca o internauta é direcionado à página específica daquela logomarca."</em></p>
+                </div>
+                <div class="spec-item-box">
+                    <h3>2. Flip Menu (Troca de Menu Lateral)</h3>
+                    <p>Conforme especificado na pág. 1: <em>"Opção de Trocar de menu, onde um internauta pode alterar o menu que quer navegar, ao clicar na opção Trocar para o menu DIREITO GV / CPJA"</em>, mantendo o Header e o Footer integrados sem perder o contexto de navegação.</p>
+                </div>
+                <div class="spec-item-box">
+                    <h3>3. Parcerias P/B &rarr; RGB e Banner Condicional</h3>
+                    <p>Na Home (págs. 3–4), o banner possui contador (<code>1/4</code>) e botão <code>Pausa</code>. Abaixo, o módulo de Parcerias / Apoio / Financiadores exibe logomarcas em Preto &amp; Branco que se tornam coloridas (RGB) ao passar o mouse.</p>
+                </div>
+                <div class="spec-item-box">
+                    <h3>4. Taxonomia Relacional (12 Telas Homologadas)</h3>
+                    <p>Integração determinística entre <strong>Linhas de Pesquisa</strong> (Assista aos Eventos, Papers, Opiniões), <strong>Publicações</strong> (Abstract, Visualizar na Web, Baixar PDF, Compartilhar), <strong>Equipe</strong> (Filtro A–Z e Conselho paginado), <strong>Debates</strong>, <strong>Galeria de Vídeos</strong> e <strong>CPJA na Mídia</strong>.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Non-intrusive Toast Notification -->
+    <div class="cpja-toast" id="cpjaToast" role="status" aria-live="polite"></div>
+
+    <script src="cpja-app.js"></script>
+</body>
+</html>

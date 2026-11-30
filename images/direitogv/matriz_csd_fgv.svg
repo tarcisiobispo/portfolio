@@ -1,0 +1,151 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" width="1200" height="680" role="img" aria-labelledby="csd-title csd-desc">
+  <title id="csd-title">Matriz CSD — Certezas, Suposições e Dúvidas do Portal FGV Direito SP (2012–2013)</title>
+  <desc id="csd-desc">Matriz CSD organizada em três colunas (Certezas, Suposições e Dúvidas) com quatro cards cada, documentando o diagnóstico inicial do portal DIREITO GV em 2012 e 2013.</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #FAF9F6; }
+      .title { font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; font-weight: 700; fill: #1E242B; }
+      .subtitle { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: #525B66; letter-spacing: 0.4px; }
+      .col-bg-c { fill: #F2F7FA; stroke: #C6D9E6; stroke-width: 1.5; }
+      .col-bg-s { fill: #FBF6EE; stroke: #E6D3B8; stroke-width: 1.5; }
+      .col-bg-d { fill: #FDF4F5; stroke: #E5C4C8; stroke-width: 1.5; }
+      .hdr-c { fill: #1B4965; }
+      .hdr-s { fill: #8C5311; }
+      .hdr-d { fill: #8B1220; }
+      .hdr-text { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #FFFFFF; letter-spacing: 0.8px; }
+      .hdr-sub { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 12px; font-weight: 400; fill: #F0F4F8; }
+      .card { fill: #FFFFFF; stroke: #DDD7CE; stroke-width: 1.2; }
+      .card-title { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+      .card-body { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 13px; font-weight: 400; fill: #3E4752; }
+      .num-c { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #1B4965; }
+      .num-s { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #8C5311; }
+      .num-d { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #8B1220; }
+    </style>
+  </defs>
+
+  <!-- Fundo -->
+  <rect class="bg" x="0" y="0" width="1200" height="680" rx="12"/>
+
+  <!-- Cabeçalho -->
+  <text class="title" x="36" y="50">Matriz CSD — Diagnóstico do Portal FGV Direito SP</text>
+  <text class="subtitle" x="36" y="74">ALINHAMENTO INICIAL DE CERTEZAS, SUPOSIÇÕES E DÚVIDAS (LEVANTAMENTO 2012–2013)</text>
+  <line x1="36" y1="90" x2="1164" y2="90" stroke="#DDD7CE" stroke-width="1.5"/>
+
+  <!-- COLUNA 1: CERTEZAS -->
+  <rect class="col-bg-c" x="36" y="110" width="360" height="534" rx="10"/>
+  <rect class="hdr-c" x="36" y="110" width="360" height="56" rx="10"/>
+  <rect class="hdr-c" x="36" y="144" width="360" height="22"/>
+  <text class="hdr-text" x="56" y="135">CERTEZAS</text>
+  <text class="hdr-sub" x="56" y="154">Fatos observados na auditoria inicial</text>
+
+  <!-- C1 -->
+  <rect class="card" x="52" y="182" width="328" height="102" rx="6"/>
+  <text class="num-c" x="68" y="203">C1</text>
+  <text class="card-title" x="92" y="203">Falta de vitrines no 1º nível</text>
+  <text class="card-body" x="68" y="226">A Revista DIREITO GV (Qualis A1) fica dispersa</text>
+  <text class="card-body" x="68" y="244">sob /publicacoes/ (OJS/SciELO) e não há espaço</text>
+  <text class="card-body" x="68" y="262">integrado para vídeos acadêmicos na home.</text>
+
+  <!-- C2 -->
+  <rect class="card" x="52" y="298" width="328" height="102" rx="6"/>
+  <text class="num-c" x="68" y="319">C2</text>
+  <text class="card-title" x="92" y="319">Casoteca difícil de localizar</text>
+  <text class="card-body" x="68" y="342">Um dos principais diferenciais pedagógicos</text>
+  <text class="card-body" x="68" y="360">da escola fica oculto no 3º item de um menu</text>
+  <text class="card-body" x="68" y="378">interno, bloqueando a descoberta orgânica.</text>
+
+  <!-- C3 -->
+  <rect class="card" x="52" y="414" width="328" height="102" rx="6"/>
+  <text class="num-c" x="68" y="435">C3</text>
+  <text class="card-title" x="92" y="435">CMS Drupal como plataforma</text>
+  <text class="card-body" x="68" y="458">O novo portal será mantido no Drupal e exige</text>
+  <text class="card-body" x="68" y="476">templates padronizados para sustentar a</text>
+  <text class="card-body" x="68" y="494">governança editorial das áreas internas.</text>
+
+  <!-- C4 -->
+  <rect class="card" x="52" y="530" width="328" height="98" rx="6"/>
+  <text class="num-c" x="68" y="551">C4</text>
+  <text class="card-title" x="92" y="551">Múltiplos stakeholders</text>
+  <text class="card-body" x="68" y="574">Marketing, Pedagógico, Diretoria e TI têm</text>
+  <text class="card-body" x="68" y="592">demandas concorrentes que precisam ser</text>
+  <text class="card-body" x="68" y="610">mediadas antes do desenho final das telas.</text>
+
+  <!-- COLUNA 2: SUPOSIÇÕES -->
+  <rect class="col-bg-s" x="420" y="110" width="360" height="534" rx="10"/>
+  <rect class="hdr-s" x="420" y="110" width="360" height="56" rx="10"/>
+  <rect class="hdr-s" x="420" y="144" width="360" height="22"/>
+  <text class="hdr-text" x="440" y="135">SUPOSIÇÕES</text>
+  <text class="hdr-sub" x="440" y="154">Hipóteses a validar nos briefings</text>
+
+  <!-- S1 -->
+  <rect class="card" x="436" y="182" width="328" height="102" rx="6"/>
+  <text class="num-s" x="452" y="203">S1</text>
+  <text class="card-title" x="476" y="203">Achatamento para 2 níveis</text>
+  <text class="card-body" x="452" y="226">Reduzir a árvore de 4 para 2 níveis diminui</text>
+  <text class="card-body" x="452" y="244">a ansiedade de busca e acelera o acesso a</text>
+  <text class="card-body" x="452" y="262">programas, eventos e serviços acadêmicos.</text>
+
+  <!-- S2 -->
+  <rect class="card" x="436" y="298" width="328" height="102" rx="6"/>
+  <text class="num-s" x="452" y="319">S2</text>
+  <text class="card-title" x="476" y="319">Vitrine de diferenciais na home</text>
+  <text class="card-body" x="452" y="342">Trazer Casoteca, Revista e Vídeos para o</text>
+  <text class="card-body" x="452" y="360">primeiro plano eleva a percepção de prestígio</text>
+  <text class="card-body" x="452" y="378">da pesquisa e do método participativo.</text>
+
+  <!-- S3 -->
+  <rect class="card" x="436" y="414" width="328" height="102" rx="6"/>
+  <text class="num-s" x="452" y="435">S3</text>
+  <text class="card-title" x="476" y="435">Autonomia editorial do Marketing</text>
+  <text class="card-body" x="452" y="458">Componentes reutilizáveis no Drupal reduzem</text>
+  <text class="card-body" x="452" y="476">gargalos operacionais e permitem divulgar</text>
+  <text class="card-body" x="452" y="494">eventos sem depender de chamados de TI.</text>
+
+  <!-- S4 -->
+  <rect class="card" x="436" y="530" width="328" height="98" rx="6"/>
+  <text class="num-s" x="452" y="551">S4</text>
+  <text class="card-title" x="476" y="551">Conexão físico e digital</text>
+  <text class="card-body" x="452" y="574">Alinhar a divulgação de eventos do portal</text>
+  <text class="card-body" x="452" y="592">com as telas de TV do campus amplia a</text>
+  <text class="card-body" x="452" y="610">visibilidade junto a alunos e docentes.</text>
+
+  <!-- COLUNA 3: DÚVIDAS -->
+  <rect class="col-bg-d" x="804" y="110" width="360" height="534" rx="10"/>
+  <rect class="hdr-d" x="804" y="110" width="360" height="56" rx="10"/>
+  <rect class="hdr-d" x="804" y="144" width="360" height="22"/>
+  <text class="hdr-text" x="824" y="135">DÚVIDAS</text>
+  <text class="hdr-sub" x="824" y="154">Lacunas investigadas com usuários e TI</text>
+
+  <!-- D1 -->
+  <rect class="card" x="820" y="182" width="328" height="102" rx="6"/>
+  <text class="num-d" x="836" y="203">D1</text>
+  <text class="card-title" x="860" y="203">Jornadas prioritárias por perfil</text>
+  <text class="card-body" x="836" y="226">Quais tarefas são mais frequentes e críticas</text>
+  <text class="card-body" x="836" y="244">para alunos, candidatos, corpo docente e</text>
+  <text class="card-body" x="836" y="262">pesquisadores externos no dia a dia?</text>
+
+  <!-- D2 -->
+  <rect class="card" x="820" y="298" width="328" height="102" rx="6"/>
+  <text class="num-d" x="836" y="319">D2</text>
+  <text class="card-title" x="860" y="319">Restrições técnicas e prazos</text>
+  <text class="card-body" x="836" y="342">Quais limitações dos módulos do Drupal e</text>
+  <text class="card-body" x="836" y="360">janelas de implementação da TI delimitam o</text>
+  <text class="card-body" x="836" y="378">escopo viável para o lançamento de 2013?</text>
+
+  <!-- D3 -->
+  <rect class="card" x="820" y="414" width="328" height="102" rx="6"/>
+  <text class="num-d" x="836" y="435">D3</text>
+  <text class="card-title" x="860" y="435">Governança de publicação</text>
+  <text class="card-body" x="836" y="458">Como estruturar permissões e fluxos de</text>
+  <text class="card-body" x="836" y="476">aprovação para novos casos, edições da</text>
+  <text class="card-body" x="836" y="494">revista e páginas de núcleos de pesquisa?</text>
+
+  <!-- D4 -->
+  <rect class="card" x="820" y="530" width="328" height="98" rx="6"/>
+  <text class="num-d" x="836" y="551">D4</text>
+  <text class="card-title" x="860" y="551">Critérios de migração de acervo</text>
+  <text class="card-body" x="836" y="574">Quais conteúdos legados precisam ser</text>
+  <text class="card-body" x="836" y="592">reescritos, consolidados ou arquivados</text>
+  <text class="card-body" x="836" y="610">para evitar herdar ruído na nova árvore?</text>
+</svg>

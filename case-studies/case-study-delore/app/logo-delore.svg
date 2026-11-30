@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 110" width="360" height="110" role="img" aria-label="DELORE - Fashion till you">
+  <title>DELORE - Fashion till you</title>
+  <text
+    x="50%"
+    y="56"
+    text-anchor="middle"
+    fill="#313131"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="54"
+    font-weight="400"
+    letter-spacing="4"
+  >DELORE</text>
+  <text
+    x="50%"
+    y="90"
+    text-anchor="middle"
+    fill="#8C8C8C"
+    font-family="Georgia, 'Times New Roman', serif"
+    font-size="24"
+    font-weight="400"
+    letter-spacing="2.2"
+  >Fashion till you</text>
+</svg>

@@ -5,22 +5,38 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contato - Tarcisio Bispo de Araujo</title>
 
-    <meta name="description" content="Entre em contato com Tarcisio Bispo de Araujo para projetos de UX Design, branding e soluções digitais." />
+    <meta name="description" content="Entre em contato com Tarcisio Bispo de Araujo — Product &amp; UX Designer | UX Research &amp; Arquitetura de Informação." />
     
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:title" content="Contato - Tarcisio Bispo de Araujo" />
-    <meta property="og:description" content="Entre em contato para projetos de UX Design, branding e soluções digitais." />
+    <meta property="og:description" content="Entre em contato com Tarcisio Bispo de Araujo para oportunidades em Product &amp; UX Design, Design Systems e arquitetura de informação." />
     <meta property="og:url" content="https://tarcisiobispo.github.io/portfolio/contato/" />
-    <meta property="og:site_name" content="Portfólio UX - Tarcisio Bispo" />
+    <meta property="og:site_name" content="Portfólio | Tarcisio Bispo de Araujo" />
     <meta property="og:locale" content="pt_BR" />
     
     <!-- Canonical URL -->
     <link rel="canonical" href="https://tarcisiobispo.github.io/portfolio/contato/" />
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "ContactPage",
+      "url": "https://tarcisiobispo.github.io/portfolio/contato/",
+      "mainEntity": {
+        "@type": "Person",
+        "@id": "https://tarcisiobispo.github.io/portfolio/#person",
+        "name": "Tarcisio Bispo de Araujo",
+        "email": "tarcisiobispodearaujo@gmail.com",
+        "url": "https://tarcisiobispo.github.io/portfolio/"
+      }
+    }
+    </script>
+
     <!--Styling-->
-    <link rel="stylesheet" href="../css/case-study-style.css">
-    <link rel="stylesheet" href="../css/nav.css">
+    <link rel="stylesheet" href="../css/case-study-style.css?v=1.5">
+    <link rel="stylesheet" href="../css/nav.css?v=1.5">
+    <link rel="stylesheet" href="../css/shared-motion.css?v=1.1">
 
     <!-- Favicon -->
     <link rel="icon" type="image/webp" href="/portfolio/favicon_uxproduct.webp">
@@ -54,9 +70,9 @@
 
         .contact__title {
             font-family: var(--font-family-serif);
-            font-size: clamp(1.5rem, 4vw, 2.25rem);
-            font-weight: 500;
-            line-height: 1.25;
+            font-size: clamp(1.85rem, 3.5vw, 2.5rem);
+            font-weight: 700;
+            line-height: 1.2;
             letter-spacing: -0.02em;
             color: var(--text-primary);
             margin: 0;
@@ -73,9 +89,9 @@
 
         .contact__text {
             font-family: var(--font-family-sans);
-            font-size: var(--font-size-base);
+            font-size: 1.06rem;
             font-weight: 400;
-            line-height: var(--line-height-base);
+            line-height: 1.68;
             color: var(--text-secondary);
             margin: 0;
         }
@@ -103,11 +119,11 @@
 
         .contact__label {
             font-family: var(--font-family-sans);
-            font-size: var(--font-size-xs);
-            font-weight: 600;
-            letter-spacing: 0.1em;
+            font-size: 0.76rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
             text-transform: uppercase;
-            color: var(--text-muted);
+            color: var(--brand-accent-dark, var(--text-muted));
             margin: 0 0 var(--space-sm) 0;
         }
 
@@ -117,12 +133,15 @@
         
         .contact__email {
             font-family: var(--font-family-serif);
-            font-size: clamp(1.125rem, 3vw, 1.5rem);
-            font-weight: 400;
+            font-size: clamp(1.25rem, 3vw, 1.65rem);
+            font-weight: 600;
             color: var(--text-primary);
             text-decoration: none;
             transition: color 0.2s ease;
             display: inline-block;
+            max-width: 100%;
+            overflow-wrap: anywhere;
+            word-break: break-word;
         }
 
         .contact__email:hover {
@@ -142,8 +161,8 @@
 
         .contact__link {
             font-family: var(--font-family-sans);
-            font-size: var(--font-size-base);
-            font-weight: 400;
+            font-size: 1rem;
+            font-weight: 600;
             color: var(--text-primary);
             text-decoration: none;
             display: inline-flex;
@@ -202,7 +221,7 @@
             
             <ul class="site-nav__menu">
                 <li><a href="../sobre/" class="site-nav__link">Sobre</a></li>
-                <li><a href="./" class="site-nav__link">Entre em Contato</a></li>
+                <li><a href="./" class="site-nav__link" aria-current="page">Entre em Contato</a></li>
                             <li>
                     <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema de cor" title="Alternar tema claro/escuro">
                         <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -227,21 +246,39 @@
 
     <main class="container" id="conteudo">
         
-        <header class="contact__header">
+        <header class="contact__header portfolio-reveal">
             <h1 class="contact__title">Vamos trabalhar juntos</h1>
         </header>
 
-        <div class="contact__intro">
+        <div class="contact__intro portfolio-reveal" data-reveal-delay="1">
             <p class="contact__text">
-                Disponível para projetos freelance ou posições full-time em UX/UI Design.
+                Disponível para projetos freelance ou posições full-time em Product Design, UX Design e UX Research.
             </p>
         </div>
 
-        <div class="contact__sections">
+        <div class="contact__sections portfolio-reveal" data-reveal-delay="2">
             
             <section class="contact__section">
                 <h2 class="contact__label">E-mail</h2>
-                <a href="mailto:tarcisiobispodearaujo@gmail.com" class="contact__email" aria-label="Enviar e-mail para Tarcisio Bispo" data-tooltip="Enviar e-mail">tarcisiobispodearaujo@gmail.com</a>
+                <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
+                    <a href="mailto:tarcisiobispodearaujo@gmail.com" class="contact__email" aria-label="Enviar e-mail para Tarcisio Bispo" data-tooltip="Enviar e-mail" style="text-decoration:underline;text-underline-offset:4px;">tarcisiobispodearaujo@gmail.com</a>
+                    <button type="button" id="copyEmailBtn" style="font-size:0.82rem;font-weight:600;padding:8px 14px;min-height:44px;border-radius:8px;border:1px solid var(--border-color);background:var(--bg-surface);color:var(--text-primary);cursor:pointer;">Copiar e-mail</button>
+                    <span id="copyEmailStatus" aria-live="polite" style="font-size:0.82rem;font-weight:600;color:var(--brand-accent-dark, var(--text-muted));"></span>
+                </div>
+                <script>
+                (function(){
+                    var btn = document.getElementById('copyEmailBtn');
+                    var status = document.getElementById('copyEmailStatus');
+                    if (btn && status) {
+                        btn.addEventListener('click', function(){
+                            navigator.clipboard.writeText('tarcisiobispodearaujo@gmail.com').then(function(){
+                                status.textContent = 'E-mail copiado';
+                                setTimeout(function(){ status.textContent = ''; }, 2000);
+                            });
+                        });
+                    }
+                })();
+                </script>
             </section>
 
             <section class="contact__section">
@@ -280,6 +317,7 @@
     </main>
 
     <script src="../scripts/nav.js"></script>
+    <script src="../scripts/shared-motion.js"></script>
 
         <!-- cookie banner removed: site does not perform visitor tracking -->
     <!-- privacy modal removed -->

@@ -1,28 +1,29 @@
 /*
-Design System - Atomic Design & Utility-First CSS
+Design System - Atomic Design & Global Tokens
 Consolidated Design Tokens for Portfolio
+Author: Tarcisio Bispo de Araujo
 */
 
 :root {
   /* ==========================
-     Surface Colors
+     Surface Colors (Default / Dark Base)
      ========================== */
   --color-surface-primary: #121212;
   --color-surface-secondary: #1e1e1e;
   --color-surface-tertiary: #2a2a2a;
-  
+
   /* Text Colors */
   --color-text-main: rgba(255, 255, 255, 0.98);
   --color-text-muted: rgba(255, 255, 255, 0.85);
   --color-text-subtle: rgba(255, 255, 255, 0.75);
   --color-text-inverse: #000000;
-  
+
   /* Accent Colors */
   --color-accent-primary: #FFFFFF;
   --color-accent-secondary: rgba(255, 255, 255, 0.1);
-  
+
   /* ==========================
-     Light Theme Colors (for case studies)
+     Light Theme Colors (Case Studies & Light Mode)
      ========================== */
   --color-light-surface: #FAFAF9;
   --color-light-surface-secondary: rgba(31, 41, 51, 0.02);
@@ -30,15 +31,15 @@ Consolidated Design Tokens for Portfolio
   --color-light-text-muted: #52606D;
   --color-light-border: rgba(31, 41, 51, 0.08);
   --color-light-accent: rgba(31, 41, 51, 0.04);
-  
+
   /* ==========================
      Navigation & Header
      ========================== */
-  --nav-height: 72px;
+  --nav-height: 64px;
   --nav-background: rgba(18, 18, 18, 0.95);
   --nav-backdrop: blur(10px);
   --nav-border: rgba(255, 255, 255, 0.08);
-  
+
   /* ==========================
      Spacing Scale (Base 8)
      ========================== */
@@ -49,56 +50,62 @@ Consolidated Design Tokens for Portfolio
   --space-xl: 48px;
   --space-2xl: 64px;
   --space-3xl: 96px;
-  
-  /* Aliases numéricos (para compatibilidade) */
-  --space-2: 8px;   /* = --space-xs */
-  --space-3: 12px;  /* Não tem equivalente semântico */
-  --space-4: 16px;  /* = --space-sm */
-  --space-8: 32px;  /* = --space-lg */
-  --space-12: 48px; /* = --space-xl */
+
+  /* Numeric Aliases */
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
 
   /* ==========================
      Transitions & Animation
      ========================== */
-  --transition-fast: 0.2s ease;
+  --transition-fast: 0.15s ease;
+  --transition-base: 0.2s ease;
   --transition-medium: 0.3s ease;
   --transition-slow: 0.5s ease;
   --transition-spring: cubic-bezier(0.175, 0.885, 0.32, 1.275);
-  
+  --motion-enter: 450ms cubic-bezier(0.22, 1, 0.36, 1);
+  --motion-reveal: 550ms cubic-bezier(0.22, 1, 0.36, 1);
+
   /* ==========================
      Z-Index Scale
      ========================== */
   --z-navigation: 100;
   --z-modal: 200;
   --z-overlay: 300;
-  --space-16: 64px; /* = --space-2xl */
-  --space-24: 96px; /* = --space-3xl */
-  
+
   /* ==========================
      Typography Scale
      ========================== */
-  --font-family-sans: "Source Sans 3", system-ui, sans-serif;
+  --font-family-sans: "Source Sans 3", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
   --font-family-serif: "Source Serif 4", Georgia, serif;
-  
+  --font-sans: var(--font-family-sans);
+  --font-serif: var(--font-family-serif);
+  --font-mono: "JetBrains Mono", "Consolas", "Courier New", monospace;
+
   --font-size-sm: 15px;
   --font-size-base: 21px;
   --font-size-lg: 22px;
   --font-size-xl: 24px;
-  --font-size-2_5xl: 34px;
   --font-size-2xl: 30px;
+  --font-size-2_5xl: 34px;
   --font-size-3xl: 38px;
   --font-size-3_5xl: 42px;
   --font-size-4xl: 50px;
-  
+
   --line-height-tight: 1.25;
   --line-height-base: 1.58;
   --line-height-loose: 1.9;
-  
+
   --font-weight-normal: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
   --font-weight-bold: 700;
-  
+
   /* ==========================
      Border Radius
      ========================== */
@@ -106,39 +113,32 @@ Consolidated Design Tokens for Portfolio
   --radius-md: 12px;
   --radius-lg: 16px;
 
-    /* ==========================
-      Layout / Content Width
-      ========================== */
-    --content-max-width: 1200px; /* largura padrão do conteúdo (homepage) */
-  
+  /* ==========================
+     Layout / Content Width
+     ========================== */
+  --content-max-width: 1200px;
+
   /* ==========================
      Shadows
      ========================== */
   --shadow-sm: 0 2px 8px rgba(0, 0, 0, 0.1);
   --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.2);
   --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.3);
-  
-  /* ==========================
-     Transitions
-     ========================== */
-  --transition-fast: 0.15s ease;
-  --transition-base: 0.2s ease;
-  --transition-slow: 0.3s ease;
 }
 
 /* ==========================
    Accessibility Utilities
    ========================== */
 .sr-only {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  padding: 0;
-  margin: -1px;
-  overflow: hidden;
-  clip: rect(0, 0, 0, 0);
-  white-space: nowrap;
-  border: 0;
+  position: absolute !important;
+  width: 1px !important;
+  height: 1px !important;
+  padding: 0 !important;
+  margin: -1px !important;
+  overflow: hidden !important;
+  clip: rect(0, 0, 0, 0) !important;
+  white-space: nowrap !important;
+  border: 0 !important;
 }
 
 /* Reduced motion preferences */
@@ -151,436 +151,8 @@ Consolidated Design Tokens for Portfolio
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
-  
+
   [data-tooltip]::after {
     transition: none;
-  }
-}
-
-/* ==========================
-   Base Styles
-   ========================== */
-* {
-  box-sizing: border-box;
-}
-
-body {
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-base);
-  line-height: 1.9;
-  font-weight: var(--font-weight-normal);
-  letter-spacing: 0;
-  font-variation-settings: "wght" 400, "wdth" 100, "SOFT" 0;
-  text-align: left;
-  color: var(--color-text-muted);
-  background: var(--color-surface-primary);
-  margin: 0;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
-}
-
-h1, h2, h3, h4, h5, h6 {
-  font-family: var(--font-family-serif);
-}
-
-.skip-link {
-  position: absolute;
-  left: 16px;
-  top: 16px;
-  padding: 10px 12px;
-  border-radius: 12px;
-  background: var(--color-text-inverse);
-  color: var(--color-accent-primary);
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-sm);
-  text-decoration: none;
-  transform: translateY(-140%);
-  transition: transform var(--transition-fast);
-  z-index: 1000;
-}
-
-.skip-link:focus,
-.skip-link:focus-visible {
-  transform: translateY(0);
-}
-
-a:focus-visible,
-.btn:focus-visible,
-.social-link:focus-visible {
-  outline: none;
-  box-shadow: 0 0 0 2px var(--color-text-inverse), 0 0 0 4px var(--color-accent-primary);
-}
-
-[data-tooltip] {
-  position: relative;
-}
-
-[data-tooltip]::after {
-  content: attr(data-tooltip);
-  position: absolute;
-  left: 50%;
-  bottom: calc(100% + 10px);
-  transform: translateX(-50%) translateY(4px);
-  padding: 8px 10px;
-  border-radius: 10px;
-  background: rgba(0, 0, 0, 0.92);
-  color: rgba(255, 255, 255, 0.95);
-  font-family: var(--font-family-sans);
-  font-size: 14px;
-  line-height: 1.2;
-  white-space: nowrap;
-  pointer-events: none;
-  opacity: 0;
-  z-index: 999;
-  transition: opacity var(--transition-fast), transform var(--transition-fast);
-}
-
-[data-tooltip]:hover::after,
-[data-tooltip]:focus-visible::after {
-  opacity: 1;
-  transform: translateX(-50%) translateY(0);
-}
-
-@media (prefers-reduced-motion: reduce) {
-  [data-tooltip]::after {
-    transition: none;
-  }
-}
-
-/* ==========================
-   Layout Components
-   ========================== */
-.container {
-  max-width: var(--content-max-width);
-  margin: 0 auto;
-  padding: var(--space-lg) var(--space-sm);
-  width: 100%;
-}
-
-@media (min-width: 1400px) {
-  .container {
-    max-width: calc(var(--content-max-width) + 200px);
-    padding: var(--space-xl) var(--space-md);
-  }
-}
-
-@media (min-width: 1920px) {
-  .container {
-    max-width: calc(var(--content-max-width) + 400px);
-  }
-}
-
-/* ==========================
-   Hero Section
-   ========================== */
-.hero {
-  max-width: min(900px, calc(var(--content-max-width) * 0.75));
-  margin-bottom: var(--space-2xl);
-  padding-top: var(--space-lg);
-  width: 100%;
-}
-
-@media (min-width: 1400px) {
-  .hero {
-    max-width: min(1000px, calc(var(--content-max-width) * 0.8));
-  }
-}
-
-.hero__pre {
-  color: var(--color-text-muted);
-  margin-bottom: var(--space-md);
-  font-size: var(--font-size-lg);
-}
-
-.hero__title {
-  font-family: var(--font-family-serif);
-  font-size: var(--font-size-4xl);
-  line-height: 1.3;
-  font-weight: var(--font-weight-bold);
-  color: var(--color-text-main);
-  margin: 0 0 var(--space-lg) 0;
-}
-
-.hero__subtitle {
-  color: var(--color-text-muted);
-  font-size: var(--font-size-lg);
-  line-height: var(--line-height-base);
-  max-width: 650px;
-  margin: 0 0 var(--space-lg) 0;
-}
-
-.hero__actions {
-  display: flex;
-  align-items: center;
-  gap: var(--space-md);
-  margin: var(--space-lg) 0;
-}
-
-/* ==========================
-   Social Links
-   ========================== */
-.social-links {
-  display: flex;
-  gap: var(--space-md);
-}
-
-.social-link {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 10px;
-  width: 44px;
-  height: 44px;
-  min-width: 44px;
-  min-height: 44px;
-  color: var(--color-text-muted);
-  text-decoration: none;
-  transition: color var(--transition-base);
-  background: none;
-  border: none;
-  box-shadow: none;
-}
-
-.social-link:hover {
-  color: var(--color-text-main);
-  background: none;
-  transform: none;
-  box-shadow: none;
-}
-
-.social-link svg {
-  width: 16px;
-  height: 16px;
-  flex-shrink: 0;
-}
-
-/* ==========================
-   Buttons
-   ========================== */
-.btn {
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  padding: 12px 24px;
-  min-height: 44px;
-  border-radius: 0;
-  font-family: var(--font-family-sans);
-  font-weight: var(--font-weight-medium);
-  font-size: var(--font-size-base);
-  line-height: 1.2;
-  text-decoration: none;
-  transition: all var(--transition-base);
-  cursor: pointer;
-  border: 1px solid var(--color-text-muted);
-  background: transparent;
-  color: var(--color-text-main);
-  box-shadow: none;
-  position: relative;
-}
-
-.btn:hover {
-  text-decoration: none;
-}
-
-.btn:active {
-  transform: translateY(0);
-}
-
-.btn[aria-disabled="true"],
-.btn:disabled {
-  opacity: 0.6;
-  cursor: not-allowed;
-}
-
-.btn--primary {
-  border-color: var(--color-text-main);
-  background: transparent;
-  color: var(--color-text-main);
-}
-
-.btn--primary:hover {
-  background: var(--color-text-main);
-  color: var(--color-text-inverse);
-  transform: none;
-  box-shadow: none;
-}
-
-.btn--ghost {
-  background: transparent;
-  color: var(--color-text-main);
-  border-color: var(--color-text-muted);
-}
-
-.btn--ghost:hover {
-  border-color: var(--color-text-main);
-  background: transparent;
-  transform: none;
-  box-shadow: none;
-}
-
-/* ==========================
-   Work Section
-   ========================== */
-.work-section {
-  margin-top: var(--space-xl);
-}
-
-.work-section__header {
-  margin-bottom: var(--space-md);
-}
-
-.work-section__title {
-  color: var(--color-text-main);
-  font-size: var(--font-size-2xl);
-  font-weight: var(--font-weight-semibold);
-  line-height: 1.3;
-  margin: 0 0 var(--space-xs) 0;
-  letter-spacing: -0.01em;
-}
-
-.work-section__subtitle {
-  margin: 0;
-  color: var(--color-text-muted);
-  font-size: var(--font-size-lg);
-  line-height: var(--line-height-base);
-  max-width: 65ch;
-}
-
-/* ==========================
-   Card Grid
-   ========================== */
-.card-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
-  gap: var(--space-md);
-}
-
-@media (max-width: 1024px) {
-  .card-grid {
-    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-    gap: var(--space-md);
-  }
-}
-
-@media (max-width: 768px) {
-  .card-grid {
-    grid-template-columns: 1fr;
-    gap: var(--space-md);
-  }
-}
-
-/* ==========================
-   Case Cards
-   ========================== */
-.case-card {
-  display: grid;
-  grid-template-rows: auto auto;
-  gap: var(--space-sm); /* manter espaçamento máximo de 16px entre blocos do card */
-  transition: transform var(--transition-base);
-  padding: var(--space-md);
-  border-radius: var(--radius-lg);
-  background: var(--color-accent-primary);
-  border: 1px solid rgba(0, 0, 0, 0.12);
-}
-
-.case-card:hover {
-  transform: translateY(-4px);
-  border-color: rgba(0, 0, 0, 0.22);
-  box-shadow: var(--shadow-md);
-}
-
-.case-card__image {
-  width: 100%;
-  aspect-ratio: 5 / 2; /* preserve 1200x480 (2.5:1) visual slot while avoiding crop */
-  object-fit: contain; /* show whole image without cropping */
-  object-position: center center; /* center the image inside the slot */
-  background: var(--color-light-surface); /* neutral backdrop for letterboxing */
-  border-radius: var(--radius-md);
-  margin-bottom: 0; /* remove any extra gap under the image */
-  transition: transform var(--transition-base);
-}
-
-.case-card:hover .case-card__image {
-  transform: scale(1.02);
-}
-
-.case-card__content {
-  display: grid;
-  grid-template-rows: auto auto auto;
-  gap: var(--space-sm); /* usar 16px entre título, descrição e botão */
-}
-
-.case-card__title {
-  font-family: var(--font-family-sans);
-  font-size: var(--font-size-xl);
-  font-weight: 700;
-  color: var(--color-text-inverse);
-  margin: 0;
-  line-height: 1.3;
-}
-
-.case-card__description {
-  color: var(--color-light-text-muted);
-  line-height: var(--line-height-base);
-  margin: 0;
-}
-
-.case-card .btn--primary {
-  background: transparent;
-  color: var(--color-light-text-main);
-  border-color: var(--color-light-text-main);
-  box-shadow: none;
-  border-radius: var(--radius-sm, 6px);
-}
-
-.case-card .btn--primary:hover {
-  background: var(--color-light-text-main);
-  color: var(--color-surface-primary);
-  border-color: var(--color-light-text-main);
-  transform: none;
-}
-
-/* ==========================
-   Responsive Design
-   ========================== */
-@media (max-width: 768px) {
-  .hero__title {
-    font-size: var(--font-size-3xl);
-  }
-  
-  .hero__subtitle {
-    font-size: var(--font-size-base);
-  }
-  
-  .hero__actions {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: var(--space-sm);
-  }
-  
-  .container {
-    padding: var(--space-md) var(--space-sm);
-  }
-}
-
-@media (max-width: 480px) {
-  .hero__title {
-    font-size: var(--font-size-2xl);
-  }
-  /* smaller screens: keep same aspect ratio but allow the image slot to scale */
-  .case-card__image {
-    aspect-ratio: 5 / 2;
-  }
-  
-  .card-grid {
-    gap: var(--space-sm);
-  }
-}
-
-@media (min-width: 1400px) {
-  /* larger viewports: allow slightly taller visual slot while preserving aspect */
-  .case-card__image {
-    aspect-ratio: 5 / 2;
-    max-height: 280px;
   }
 }

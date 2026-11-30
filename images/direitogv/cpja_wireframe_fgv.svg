@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 660" width="1200" height="660" role="img" aria-labelledby="wf-title wf-desc">
+  <title id="wf-title">Wireframe em Baixa Fidelidade da Homepage do CPJA</title>
+  <desc id="wf-desc">Reconstrução estrutural em baixa fidelidade da página inicial do CPJA (1024x768px), destacando Flip Logo, Flip Menu, Fale Conosco, grade de Linhas de Pesquisa, ICJ Brasil e Debates.</desc>
+  <defs>
+    <style>
+      .canvas { fill: #f8fafc; }
+      .frame { fill: #ffffff; stroke: #94a3b8; stroke-width: 2; }
+      .bar { fill: #e2e8f0; stroke: #94a3b8; stroke-width: 1.5; }
+      .box { fill: #f1f5f9; stroke: #64748b; stroke-width: 1.5; }
+      .box-dash { fill: #ffffff; stroke: #64748b; stroke-width: 1.5; stroke-dasharray: 6 4; }
+      .accent { fill: #dbeafe; stroke: #2563eb; stroke-width: 2; }
+      .dark-box { fill: #0f2744; }
+      .h-title { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 16px; font-weight: 700; fill: #0f172a; }
+      .lbl { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0f172a; }
+      .sub { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #475569; }
+      .inv { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #ffffff; }
+      .tag { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 11px; font-weight: 700; fill: #1d4ed8; }
+      .menu-item { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #334155; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect class="canvas" x="0" y="0" width="1200" height="660" rx="8"/>
+
+  <!-- Top Wireframe Annotation Bar -->
+  <text class="h-title" x="32" y="34">Wireframe Estrutural (Baixa Fidelidade) — Homepage CPJA • Grid 1024x768px</text>
+  <text class="sub" x="1168" y="34" text-anchor="end">Validação de Arquitetura • Fev 2012 – Jul 2013</text>
+
+  <!-- Browser Frame -->
+  <rect class="frame" x="32" y="50" width="1136" height="584" rx="6"/>
+  <!-- Browser Top Bar -->
+  <rect class="bar" x="32" y="50" width="1136" height="32" rx="6"/>
+  <rect fill="#e2e8f0" x="32" y="70" width="1136" height="12"/>
+  <circle cx="52" cy="66" r="5" fill="#94a3b8"/>
+  <circle cx="70" cy="66" r="5" fill="#94a3b8"/>
+  <circle cx="88" cy="66" r="5" fill="#94a3b8"/>
+  <rect fill="#ffffff" stroke="#94a3b8" x="112" y="57" width="420" height="18" rx="3"/>
+  <text class="sub" x="122" y="70">direitogv.fgv.br/cpja</text>
+
+  <!-- Institutional Top Strip (Shared Header) -->
+  <rect fill="#f1f5f9" stroke="#cbd5e1" x="48" y="94" width="1104" height="34" rx="3"/>
+  <text class="sub" x="62" y="115">CABEÇALHO INSTITUCIONAL COMPARTILHADO FGV</text>
+  <text class="menu-item" x="820" y="115">Busca [ ____________ ]</text>
+  <rect fill="#ffffff" stroke="#64748b" x="1032" y="101" width="106" height="20" rx="3"/>
+  <text class="lbl" x="1085" y="115" text-anchor="middle">Fale Conosco</text>
+
+  <!-- LEFT COLUMN (Flip Logo + Flip Menu) -->
+  <g transform="translate(48, 142)">
+    <!-- Flip Logo -->
+    <rect class="accent" x="0" y="0" width="236" height="92" rx="4"/>
+    <text class="tag" x="12" y="18">FLIP LOGO (ROTATEY 180°)</text>
+    <text class="lbl" x="12" y="42">CPJA • DIREITO GV</text>
+    <text class="sub" x="12" y="60">Centro de Pesquisa Jurídica</text>
+    <text class="sub" x="12" y="78">&lt; Alternar: CPJA / DIREITO GV &gt;</text>
+
+    <!-- Menu 3 Blocks -->
+    <rect class="box" x="0" y="104" width="236" height="278" rx="4"/>
+    <!-- Block 1 -->
+    <rect class="dark-box" x="10" y="114" width="216" height="24" rx="2"/>
+    <text class="inv" x="20" y="130">1. O CENTRO</text>
+    <text class="menu-item" x="20" y="156">• Apresentação &amp; Missão</text>
+    <text class="menu-item" x="20" y="174">• Equipe &amp; Pesquisadores (A–Z)</text>
+    <text class="menu-item" x="20" y="192">• Fale Conosco</text>
+
+    <!-- Block 2 -->
+    <rect class="dark-box" x="10" y="206" width="216" height="24" rx="2"/>
+    <text class="inv" x="20" y="222">2. PESQUISAS</text>
+    <text class="menu-item" x="20" y="248">• 6 Linhas de Pesquisa</text>
+    <text class="menu-item" x="20" y="266">• ICJ Brasil (Relatórios PDF)</text>
+    <text class="menu-item" x="20" y="284">• Papers &amp; Publicações</text>
+
+    <!-- Block 3 -->
+    <rect class="dark-box" x="10" y="298" width="216" height="24" rx="2"/>
+    <text class="inv" x="20" y="314">3. MURAL</text>
+    <text class="menu-item" x="20" y="340">• Debates Jurídicos (JAN–DEZ)</text>
+    <text class="menu-item" x="20" y="358">• Galeria de Vídeos (RIO+20)</text>
+
+    <!-- Flip Menu CTA -->
+    <rect class="accent" x="0" y="394" width="236" height="52" rx="4"/>
+    <text class="tag" x="118" y="414" text-anchor="middle">FLIP MENU</text>
+    <text class="lbl" x="118" y="434" text-anchor="middle">Trocar para o menu DIREITO GV</text>
+  </g>
+
+  <!-- RIGHT MAIN CONTENT AREA -->
+  <g transform="translate(304, 142)">
+    <!-- Hero Banner Rotativo -->
+    <rect class="box-dash" x="0" y="0" width="848" height="176" rx="4"/>
+    <line x1="0" y1="0" x2="848" y2="176" stroke="#cbd5e1" stroke-width="1"/>
+    <line x1="848" y1="0" x2="0" y2="176" stroke="#cbd5e1" stroke-width="1"/>
+    <rect fill="#ffffff" stroke="#64748b" x="224" y="54" width="400" height="68" rx="4"/>
+    <text class="lbl" x="424" y="82" text-anchor="middle">BANNER ROTATIVO DE DESTAQUE</text>
+    <text class="sub" x="424" y="102" text-anchor="middle">Pesquisas Empíricas &amp; Relatórios • Contador [ 1 / 4 ]</text>
+
+    <!-- Grid: Linhas de Pesquisa + ICJ Brasil + Debates -->
+    <!-- Card A: Linhas de Pesquisa -->
+    <rect class="box" x="0" y="192" width="272" height="176" rx="4"/>
+    <text class="lbl" x="16" y="218">LINHAS DE PESQUISA (6 ÁREAS)</text>
+    <line x1="16" y1="228" x2="256" y2="228" stroke="#cbd5e1" stroke-width="1"/>
+    <text class="menu-item" x="16" y="250">[+] Administração da Justiça</text>
+    <text class="menu-item" x="16" y="272">[+] Respeito à Lei &amp; Segurança</text>
+    <text class="menu-item" x="16" y="294">[+] Direito, Economia &amp; Regulação</text>
+    <text class="menu-item" x="16" y="316">[+] Direitos Humanos &amp; Ambiente</text>
+    <text class="tag" x="16" y="348">Ver todas as linhas &gt;</text>
+
+    <!-- Card B: ICJ Brasil -->
+    <rect class="box" x="288" y="192" width="272" height="176" rx="4"/>
+    <text class="lbl" x="304" y="218">ICJ BRASIL (DESTAQUE)</text>
+    <line x1="304" y1="228" x2="544" y2="228" stroke="#cbd5e1" stroke-width="1"/>
+    <rect fill="#ffffff" stroke="#94a3b8" x="304" y="242" width="240" height="58" rx="3"/>
+    <text class="sub" x="424" y="268" text-anchor="middle">Série Histórica Trimestral</text>
+    <text class="sub" x="424" y="286" text-anchor="middle">Índice de Confiança na Justiça</text>
+    <rect fill="#0f2744" x="304" y="314" width="164" height="30" rx="3"/>
+    <text class="inv" x="386" y="333" text-anchor="middle">Baixar PDF (1 Clique)</text>
+
+    <!-- Card C: Debates -->
+    <rect class="box" x="576" y="192" width="272" height="176" rx="4"/>
+    <text class="lbl" x="592" y="218">DEBATES &amp; EVENTOS</text>
+    <line x1="592" y1="228" x2="832" y2="228" stroke="#cbd5e1" stroke-width="1"/>
+    <text class="menu-item" x="592" y="250">Filtro: [ 2012 | 2013 ] JAN–DEZ</text>
+    <rect fill="#ffffff" stroke="#94a3b8" x="592" y="264" width="240" height="32" rx="3"/>
+    <text class="sub" x="602" y="284">Seminário Ciclo RIO+20 (Vídeo)</text>
+    <rect fill="#ffffff" stroke="#94a3b8" x="592" y="304" width="240" height="32" rx="3"/>
+    <text class="sub" x="602" y="324">Mesa: Acesso à Informação</text>
+    <text class="tag" x="592" y="354">Explorar mural completo &gt;</text>
+
+    <!-- Parcerias / Apoio / Financiadores Strip -->
+    <rect class="box" x="0" y="384" width="848" height="62" rx="4"/>
+    <text class="lbl" x="16" y="410">PARCERIAS / APOIO / FINANCIADORES</text>
+    <text class="sub" x="16" y="430">Carrossel horizontal em P/B com transição RGB no hover</text>
+    <rect fill="#ffffff" stroke="#94a3b8" x="480" y="398" width="76" height="34" rx="2"/>
+    <rect fill="#ffffff" stroke="#94a3b8" x="568" y="398" width="76" height="34" rx="2"/>
+    <rect fill="#ffffff" stroke="#94a3b8" x="656" y="398" width="76" height="34" rx="2"/>
+    <rect fill="#ffffff" stroke="#94a3b8" x="744" y="398" width="76" height="34" rx="2"/>
+  </g>
+
+  <!-- Shared Footer -->
+  <rect fill="#f1f5f9" stroke="#cbd5e1" x="48" y="598" width="1104" height="24" rx="3"/>
+  <text class="sub" x="600" y="614" text-anchor="middle">RODAPÉ INSTITUCIONAL COMPARTILHADO FGV DIREITO SP</text>
+</svg>

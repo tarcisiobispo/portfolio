@@ -1,0 +1,366 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Tarcisio Bispo de Araujo">
+    <title>FGV Direito SP · CPJA: Taxonomia Científica e Flip Component | Tarcisio Bispo de Araujo</title>
+
+    <meta name="description" content="Estudo de caso de Arquitetura de Informação e Engenharia de Interação: definição taxonômica com a coordenação de pesquisa do CPJA (FGV), taxonomia relacional de dados jurídicos e o componente de interface Flip Logo/Flip Menu.">
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="FGV Direito SP · CPJA: Taxonomia Científica e Flip Component">
+    <meta property="og:description" content="Como o alinhamento taxonômico com a pesquisadora-chefe do CPJA e um componente interativo Flip em 3D conectaram a produção científica de ponta ao ecossistema da FGV Direito SP.">
+    <meta property="og:image" content="https://tarcisiobispo.github.io/portfolio/images/direitogv/cpja_home_screen.webp">
+    <meta property="og:url" content="https://tarcisiobispo.github.io/portfolio/case-studies/case-study-fgv-cpja/">
+    <meta property="og:site_name" content="Portfólio UX | Tarcisio Bispo de Araujo">
+    <meta property="og:locale" content="pt_BR">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="FGV Direito SP · CPJA: Taxonomia Científica e Flip Component">
+    <meta name="twitter:description" content="Arquitetura de informação com a coordenação de pesquisa do CPJA (FGV), taxonomia relacional e prototipagem interativa.">
+    <meta name="twitter:image" content="https://tarcisiobispo.github.io/portfolio/images/direitogv/cpja_home_screen.webp">
+
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://tarcisiobispo.github.io/portfolio/case-studies/case-study-fgv-cpja/">
+
+    <!-- Styling do Design System Oficial do Portfólio -->
+    <link rel="stylesheet" href="../../css/case-study-style.css">
+    <link rel="stylesheet" href="../../css/case-editorial.css">
+    <link rel="stylesheet" href="../../css/shared-motion.css">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="../../favicon_uxproduct.webp">
+    <link rel="icon" type="image/png" href="../../favicon_uxproduct.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../../favicon_uxproduct.png">
+
+    <!-- Google Fonts: Source Sans 3 & Source Serif 4 -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+
+    <!-- Schema.org structured data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "CreativeWork",
+      "name": "FGV Direito SP · CPJA: Taxonomia Científica e Flip Component",
+      "description": "Estudo de caso de UX Research e Engenharia de Interação no Centro de Pesquisa Jurídica Aplicada da FGV Direito SP.",
+      "author": {
+        "@type": "Person",
+        "name": "Tarcisio Bispo de Araujo",
+        "jobTitle": "UX Researcher & Interaction Designer"
+      },
+      "datePublished": "2026-11-06",
+      "dateModified": "2026-11-21",
+      "temporalCoverage": "2012-02/2013-07",
+      "image": "https://tarcisiobispo.github.io/portfolio/images/direitogv/cpja_home_screen.webp",
+      "url": "https://tarcisiobispo.github.io/portfolio/case-studies/case-study-fgv-cpja/",
+      "about": {
+        "@type": "Thing",
+        "name": "Arquitetura de Informação, Card Sorting & Interaction Design",
+        "description": "Arquitetura de informação e organização taxonômica conduzida com a coordenação de pesquisa do CPJA na FGV."
+      }
+    }
+    </script>
+
+    <script src="../../scripts/theme-init.js"></script>
+</head>
+<body data-case="fgv-cpja">
+    <a class="skip-link" href="#conteudo">Pular para conteúdo</a>
+
+    <!-- Navigation -->
+    <nav class="site-nav site-nav--light" role="navigation" aria-label="Navegação principal">
+        <div class="site-nav__inner">
+            <a href="../../" class="site-nav__brand">Tarcisio Bispo de Araujo</a>
+
+            <button class="site-nav__toggle" aria-label="Menu" aria-expanded="false">
+                <span class="site-nav__toggle-icon"></span>
+            </button>
+
+            <ul class="site-nav__menu">
+                <li><a href="../../sobre/" class="site-nav__link">Sobre</a></li>
+                <li><a href="../../contato/" class="site-nav__link">Entre em Contato</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema de cor" title="Alternar tema claro/escuro">
+                        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" id="conteudo">
+
+        <!-- ABERTURA: SUBCASE CPJA -->
+        <header class="case-header">
+            <p class="case-header__kicker">FGV Direito SP • Subcase de UX Research &amp; Interação</p>
+            <h1 class="case-header__title">CPJA: Taxonomia Científica e Flip Component</h1>
+            <p class="case-subtitle">Como o Card Sorting com a pesquisadora-chefe do CPJA e a especificação do Flip Logo / Flip Menu transformaram pesquisas jurídicas isoladas em uma plataforma relacional de conhecimento aberto.</p>
+
+            <div class="case-meta">
+                <div class="case-meta-basic">
+                    <div class="case-meta-item">
+                        <span class="case-meta-label">Meu papel</span>
+                        <span class="case-meta-value">Arquitetura de Informação, Card Sorting, Especificação de Interação &amp; Protótipo</span>
+                    </div>
+                    <div class="case-meta-item">
+                        <span class="case-meta-label">Colaboração</span>
+                        <span class="case-meta-value">Pesquisadora-chefe do CPJA, pesquisadores convidados e equipe técnica Drupal</span>
+                    </div>
+                    <div class="case-meta-item">
+                        <span class="case-meta-label">Período</span>
+                        <span class="case-meta-value">2012 – 2013</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- KPIs Estruturais -->
+        <section class="ce-kpis" aria-label="Indicadores estruturais do subportal CPJA">
+            <div>
+                <span class="ce-kpi__val">6 linhas</span>
+                <span class="ce-kpi__label">Linhas de pesquisa estruturadas no CMS via Card Sorting</span>
+            </div>
+            <div>
+                <span class="ce-kpi__val">12 telas</span>
+                <span class="ce-kpi__label">Especificadas em alta fidelidade com navegação integrada ao portal</span>
+            </div>
+            <div>
+                <span class="ce-kpi__val">4 nós</span>
+                <span class="ce-kpi__label">Taxonomia relacional (Pesquisador ↔ Linha ↔ Relatório ↔ Debate)</span>
+            </div>
+            <div>
+                <span class="ce-kpi__val">1 clique</span>
+                <span class="ce-kpi__label">Acesso direto aos relatórios executivos em PDF nas listagens temáticas</span>
+            </div>
+        </section>
+
+        <!-- Snapshot 4 Colunas -->
+        <section class="ce-snapshot" aria-label="Resumo executivo do subcase CPJA">
+            <p class="ce-snapshot__eyebrow">Snapshot do Subcase</p>
+            <div class="ce-snapshot__grid">
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Problema</span>
+                    <p class="ce-snapshot__value">Estudos empíricos de impacto nacional (como o ICJ Brasil) ficavam isolados em PDFs soltos e subsites herméticos desconectados da FGV.</p>
+                </div>
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Decisão-chave</span>
+                    <p class="ce-snapshot__value">Taxonomia em 4 nós relacionais e componente de alternância 3D (<em>Flip Logo / Flip Menu</em>) unindo autonomia científica e identidade institucional.</p>
+                </div>
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Entregas</span>
+                    <p class="ce-snapshot__value">Card Sorting, wireframes em papel, 12 telas em alta fidelidade, Caderno de Especificações Técnicas e protótipo web interativo.</p>
+                </div>
+                <div class="ce-snapshot__item">
+                    <span class="ce-snapshot__label">Recorte &amp; Transparência</span>
+                    <p class="ce-snapshot__value">Trabalho conduzido direto com a pesquisadora-chefe (sem testes formais em grupo) e contrato encerrado antes do ciclo anual de analytics.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Palco Visual de Abertura -->
+        <figure class="ce-stage">
+            <img alt="Homepage final do subportal CPJA homologada em alta fidelidade" class="zoomable-image lightbox-trigger" data-full="../../images/direitogv/cpja_home_screen.webp" decoding="async" fetchpriority="high" height="560" src="../../images/direitogv/cpja_home_screen-800.webp" width="800"/>
+            <figcaption class="ce-stage__caption">
+                Homepage final homologada do subportal CPJA integrada à arquitetura da DIREITO GV.
+                <a href="./app/index.html" target="_blank" rel="noopener noreferrer">Abrir protótipo interativo (12 telas) →</a>
+            </figcaption>
+        </figure>
+
+        <!-- Barra Horizontal Sticky de Capítulos -->
+        <nav class="ce-chapters" aria-label="Navegação por capítulos do subcase CPJA">
+            <ul class="ce-chapters__list">
+                <li><a class="ce-chapters__link" href="#card-sorting">01. Card Sorting e taxonomia</a></li>
+                <li><a class="ce-chapters__link" href="#flip-component">02. Flip Component e retrospectiva</a></li>
+                <li><a class="ce-chapters__link" href="#telas-cpja">03. Do papel às 12 telas</a></li>
+                <li><a class="ce-chapters__link" href="#prototipo-aprendizados">04. Protótipo e aprendizados</a></li>
+            </ul>
+        </nav>
+
+        <div class="content-body">
+            <article class="case-content">
+
+                <!-- MÓDULO 01: CARD SORTING E TAXONOMIA RELACIONAL -->
+                <section class="ce-section ce-section--first" id="card-sorting">
+                    <h2><span class="underline-text">01. Card Sorting com a pesquisadora-chefe e taxonomia relacional em 4 nós</span></h2>
+                    <p class="case-study-text ce-prose">
+                        Em vez de impor uma taxonomia de cima para baixo, conduzi sessões de organização e Card Sorting com a pesquisadora-chefe do CPJA para traduzir o jargão jurídico especializado em uma estrutura clara para juízes, imprensa, estudantes e sociedade civil.
+                    </p>
+
+                    <figure class="ce-stage">
+                        <img alt="Síntese esquemática do agrupamento taxonômico (Card Sorting) conduzido com a pesquisadora-chefe do CPJA na DIREITO GV" class="zoomable-image" decoding="async" height="540" loading="lazy" src="../../images/direitogv/cpja_card_sorting_fgv.svg" width="960"/>
+                        <figcaption class="ce-stage__caption">Síntese esquemática do agrupamento taxonômico (Card Sorting) que consolidou as 6 linhas de pesquisa do CPJA no CMS.</figcaption>
+                    </figure>
+
+                    <div class="ce-strip-3" aria-label="Três descobertas críticas de arquitetura">
+                        <div>
+                            <h3 class="ce-strip__title">Pesquisador como eixo</h3>
+                            <p class="ce-strip__desc">Leitores buscavam estudos pelo nome do docente responsável — o perfil do pesquisador passou a conectar automaticamente suas linhas e publicações.</p>
+                        </div>
+                        <div>
+                            <h3 class="ce-strip__title">Temática acima de fases</h3>
+                            <p class="ce-strip__desc">Enquanto a academia pensava em fases internas de projeto, imprensa e sociedade buscavam temas concretos (<em>Confiança na Justiça, Segurança Pública</em>).</p>
+                        </div>
+                        <div>
+                            <h3 class="ce-strip__title">Download em 1 clique</h3>
+                            <p class="ce-strip__desc">Relatórios executivos, séries históricas em PDF e debates em vídeo passaram a ficar acessíveis diretamente na listagem, sem páginas intermediárias.</p>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 02: FLIP COMPONENT & RETROSPECTIVA TÉCNICA -->
+                <section class="ce-section" id="flip-component">
+                    <h2><span class="underline-text">02. Flip Logo &amp; Flip Menu: mediando autonomia científica e identidade institucional</span></h2>
+                    <div class="ce-prose">
+                        <p class="case-study-text">
+                            O ponto mais sensível de governança era o conflito de identidade: o CPJA precisava de autoridade própria como centro científico, mas era parte orgânica da DIREITO GV. Especifiquei o <strong>Flip Logo</strong> (placa de identidade que gira em 3D via <code>rotateY(180deg)</code>) sincronizado ao <strong>Flip Menu</strong> lateral, permitindo alternar entre os dois contextos sem perder o rumo cognitivo.
+                        </p>
+                        <p class="ce-note">
+                            <strong>Retrospectiva técnica (olhar atual):</strong> o Flip 3D destravou a aprovação política entre as lideranças em 2012/2013, mas sob padrões atuais de descobribilidade e WCAG (preferência de movimento reduzido), eu substituiria o giro 3D por um alternador de contexto explícito (<em>context switcher</em> / tabs com rótulo claro) e suporte a <code>prefers-reduced-motion</code>.
+                        </p>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 03: DO PAPEL ÀS 12 TELAS -->
+                <section class="ce-section" id="telas-cpja">
+                    <h2><span class="underline-text">03. Do wireframe em papel às 12 telas especificadas no CMS</span></h2>
+                    <p class="case-study-text ce-prose">
+                        Rascunhei a hierarquia à mão em papel para validar rapidamente com a coordenação do CPJA antes de desdobrar a família completa das 12 telas no Illustrator e Photoshop.
+                    </p>
+
+                    <div class="ce-gallery-2" aria-label="Evolução do wireframe em papel às telas em alta fidelidade do CPJA">
+                        <figure>
+                            <img alt="Reconstrução estrutural em baixa fidelidade da arquitetura validada para a página inicial do CPJA" class="zoomable-image" decoding="async" height="540" loading="lazy" src="../../images/direitogv/cpja_wireframe_fgv.svg" width="960"/>
+                            <figcaption><strong>Wireframe estrutural:</strong> validação rápida da hierarquia da homepage e da coluna lateral antes do visual final.</figcaption>
+                        </figure>
+                        <figure>
+                            <img alt="Página de Linhas de Pesquisa CPJA" class="zoomable-image lightbox-trigger" data-full="../../images/direitogv/cpja_pesquisas_screen.webp" decoding="async" height="560" loading="lazy" src="../../images/direitogv/cpja_pesquisas_screen-800.webp" width="800"/>
+                            <figcaption><strong>Linhas de Pesquisa:</strong> agrupamento temático com acesso direto aos dossiês e PDFs em um clique.</figcaption>
+                        </figure>
+                        <figure>
+                            <img alt="Página de Equipe e Pesquisadores CPJA" class="zoomable-image lightbox-trigger" data-full="../../images/direitogv/cpja_equipe_screen.webp" decoding="async" height="560" loading="lazy" src="../../images/direitogv/cpja_equipe_screen-800.webp" width="800"/>
+                            <figcaption><strong>Equipe &amp; Pesquisadores:</strong> eixo relacional ligando cada jurista às suas investigações e publicações.</figcaption>
+                        </figure>
+                        <figure>
+                            <img alt="Página de Debates do CPJA" class="zoomable-image lightbox-trigger" data-full="../../images/direitogv/cpja_debates_screen.webp" decoding="async" height="560" loading="lazy" src="../../images/direitogv/cpja_debates_screen-800.webp" width="800"/>
+                            <figcaption><strong>Debates em Vídeo:</strong> seminários e conferências vinculados diretamente aos projetos de pesquisa.</figcaption>
+                        </figure>
+                    </div>
+                </section>
+
+                <!-- MÓDULO 04: PROTÓTIPO INTERATIVO & APRENDIZADOS -->
+                <section class="ce-section" id="prototipo-aprendizados">
+                    <h2><span class="underline-text">04. Protótipo interativo ao vivo e aprendizados</span></h2>
+
+                    <div class="app-showcase-box app-showcase-box--editorial" id="app-demo">
+                        <div class="app-showcase-content">
+                            <div class="app-editorial-eyebrow">
+                                <span class="app-editorial-dot" aria-hidden="true"></span>
+                                <span>Protótipo Interativo • 12 Telas</span>
+                            </div>
+                            <h3 class="app-showcase-title">Portal Interativo do CPJA ao Vivo</h3>
+                            <p class="app-showcase-desc">Navegue pelas 12 telas especificadas, gire o cabeçalho 3D no Flip Logo e acione o Flip Menu para testar a alternância entre CPJA e DIREITO GV.</p>
+                            <p class="app-editorial-specs">12 telas originais • Flip Logo / Flip Menu • Taxonomia de 6 linhas</p>
+                            <div class="app-showcase-actions">
+                                <a href="./app/index.html" class="app-launch-btn" target="_blank" rel="noopener noreferrer">
+                                    <span>Abrir Protótipo Interativo do CPJA</span>
+                                    <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="ce-prose">
+                        <ul class="process-list">
+                            <li><strong>Designer como mediador técnico reduz resistência:</strong> construir a taxonomia em conjunto com a pesquisadora-chefe homologou as 6 linhas no CMS sem atrito editorial.</li>
+                            <li><strong>Arquitetura relacional elimina becos sem saída:</strong> conectar Pesquisador, Linha, Relatório e Debate transformou PDFs soltos em acervo navegável.</li>
+                            <li><strong>Avaliação crítica de soluções históricas:</strong> reconhecer que o Flip 3D resolveu o contexto político de 2012 mas hoje daria lugar a um <em>context switcher</em> acessível demonstra maturidade de produto.</li>
+                        </ul>
+                    </div>
+                </section>
+
+                <section id="deep-dives" class="ecosystem-section">
+                    <div class="ecosystem-section__head">
+                        <span class="case-meta-tag">Ecossistema de Design FGV DIREITO SP</span>
+                    </div>
+                    <h3 class="ecosystem-section__title">Explore os Estudos e Protótipos Deste Ecossistema</h3>
+                    <p class="ecosystem-section__desc">Este estudo integra o ecossistema institucional da FGV DIREITO SP. Conheça o portal principal e o estudo de sinalização corporativa desenvolvidos no mesmo projeto:</p>
+
+                    <div class="ecosystem-grid">
+                        <!-- Card 1: Portal Principal FGV -->
+                        <a href="../case-study-fgv/" class="crosslink-card">
+                            <div class="crosslink-card__head">
+                                <span class="crosslink-card__kicker">Portal Core &bull; 6 min</span>
+                                <span class="crosslink-card__arrow">&rarr;</span>
+                            </div>
+                            <strong class="crosslink-card__title">Arquitetura de Informação e Governança Editorial no Portal</strong>
+                            <p class="crosslink-card__desc">Redesenho do portal acadêmico, taxonomia de cursos e pós-graduação, arquitetura escalável e design system editorial da Escola de Direito de São Paulo.</p>
+                        </a>
+
+                        <!-- Card 2: DIREITO GV TV -->
+                        <a href="../case-study-fgv-tv/" class="crosslink-card">
+                            <div class="crosslink-card__head">
+                                <span class="crosslink-card__kicker">Sinalização &amp; Telas &bull; 6 min</span>
+                                <span class="crosslink-card__arrow">&rarr;</span>
+                            </div>
+                            <strong class="crosslink-card__title">DIREITO GV TV: Sinalização Digital e Microatenção</strong>
+                            <p class="crosslink-card__desc">Engenharia visual para microatenção de 3 a 5 segundos em ambientes de alta circulação (halls e elevadores), display flutuante 16:9 Full HD e templates de omnicanalidade.</p>
+                        </a>
+                    </div>
+                </section>
+
+                <!-- Navegação de Estudos de Caso do Portfólio -->
+                <nav class="case-study-nav" aria-label="Navegação entre estudos de caso">
+                    <div class="case-study-nav__center">
+                        <a href="../../contato/" class="btn btn--primary">Quero conversar sobre este projeto</a>
+                    </div>
+                    <div class="case-study-nav__row">
+                        <a href="../case-study-fgv/" class="btn btn--ghost case-study-nav__prev">&larr; Estudo Anterior: FGV Direito SP</a>
+                        <a href="../case-study-fgv-tv/" class="btn btn--ghost case-study-nav__next">Próximo Estudo: FGV &middot; DIREITO GV TV &rarr;</a>
+                    </div>
+                    <div class="case-study-nav__center">
+                        <a href="../../" class="btn btn--ghost">Voltar à Galeria de Projetos</a>
+                    </div>
+                </nav>
+
+            </article>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox-overlay" id="lightboxOverlay" role="dialog" aria-modal="true" aria-label="Visualizador de imagem em tela cheia">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Fechar">&times;</button>
+        <div class="lightbox-content">
+            <img alt="Visualização ampliada" id="lightboxImage">
+            <p class="lightbox-caption" id="lightbox-caption"></p>
+        </div>
+    </div>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Tarcisio Bispo de Araujo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="../../scripts/nav.js"></script>
+    <script src="../../scripts/shared-motion.js"></script>
+    <script src="../../scripts/case-study.js"></script>
+</body>
+</html>

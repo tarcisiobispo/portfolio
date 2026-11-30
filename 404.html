@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>404 — Página não encontrada | Tarcisio Bispo de Araujo</title>
+
+    <meta name="description" content="A página solicitada não foi encontrada no portfólio de Product &amp; UX Design de Tarcisio Bispo de Araujo.">
+    <meta name="robots" content="noindex, follow">
+
+    <!-- Base automática: usa /portfolio/ no GitHub Pages (qualquer profundidade de URL) e caminhos relativos no duplo clique local -->
+    <script>
+    (function(){
+      if (location.hostname.endsWith('github.io') || location.pathname.indexOf('/portfolio/') === 0) {
+        document.write('<base href="/portfolio/">');
+      }
+    })();
+    </script>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/webp" href="favicon_uxproduct.webp">
+    <link rel="icon" type="image/png" href="favicon_uxproduct.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="favicon_uxproduct.png">
+
+    <!-- Styling -->
+    <link rel="stylesheet" href="css/design-tokens.css?v=1.3">
+    <link rel="stylesheet" href="css/base-style.css?v=1.4">
+    <link rel="stylesheet" href="css/nav.css?v=1.5">
+    <link rel="stylesheet" href="css/shared-motion.css?v=1.1">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link rel="preload" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&amp;family=Source+Serif+4:wght@400;600;700&amp;display=swap" as="style" onload="this.onload=null;this.rel='stylesheet'">
+    <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Source+Sans+3:wght@400;600;700;800&family=Source+Serif+4:wght@400;600;700&display=swap"></noscript>
+
+    <!-- Inicialização de tema sem flash -->
+    <script>
+    (function(){
+      try {
+        var t = localStorage.getItem('theme');
+        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+          t = 'dark';
+        }
+        document.documentElement.setAttribute('data-theme', t || 'light');
+      } catch (e) {}
+    })();
+    </script>
+
+    <!-- Estilos locais escopados para a página 404 (respeitando design-tokens.css em dark/light) -->
+    <style>
+        .error-hero {
+            padding: var(--space-2xl, 64px) 0 var(--space-xl, 48px);
+            max-width: 720px;
+        }
+
+        .error-hero__code {
+            display: inline-block;
+            font-family: var(--font-family-sans);
+            font-size: 0.875rem;
+            font-weight: 700;
+            letter-spacing: 0.08em;
+            text-transform: uppercase;
+            padding: 4px 12px;
+            border-radius: 999px;
+            margin-bottom: var(--space-sm, 16px);
+            border: 1px solid currentColor;
+            opacity: 0.85;
+        }
+
+        .error-hero__title {
+            font-family: var(--font-family-serif);
+            font-size: clamp(2rem, 4vw, 3rem);
+            line-height: 1.15;
+            margin: 0 0 var(--space-sm, 16px);
+        }
+
+        .error-hero__desc {
+            font-size: 1.125rem;
+            line-height: 1.6;
+            margin: 0 0 var(--space-lg, 32px);
+            opacity: 0.85;
+        }
+
+        .error-hero__actions {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: var(--space-sm, 16px);
+        }
+
+        .error-cases {
+            padding: var(--space-lg, 32px) 0 var(--space-2xl, 64px);
+            border-top: 1px solid var(--color-light-border, rgba(128, 128, 128, 0.2));
+        }
+
+        [data-theme="dark"] .error-cases {
+            border-top-color: rgba(255, 255, 255, 0.12);
+        }
+
+        .error-cases__title {
+            font-size: 1.125rem;
+            font-weight: 700;
+            margin: 0 0 var(--space-md, 24px);
+        }
+
+        .error-cases__grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+            gap: var(--space-sm, 16px);
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+
+        .error-cases__link {
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            padding: var(--space-md, 24px);
+            border-radius: 12px;
+            text-decoration: none;
+            color: inherit;
+            border: 1px solid var(--color-light-border, rgba(31, 41, 51, 0.12));
+            background: var(--color-light-surface-secondary, rgba(31, 41, 51, 0.02));
+            transition: transform var(--transition-base, 0.2s ease), border-color var(--transition-base, 0.2s ease);
+        }
+
+        [data-theme="dark"] .error-cases__link {
+            border-color: rgba(255, 255, 255, 0.12);
+            background: var(--color-surface-secondary, #1e1e1e);
+        }
+
+        .error-cases__link:hover,
+        .error-cases__link:focus-visible {
+            transform: translateY(-2px);
+            border-color: currentColor;
+        }
+
+        .error-cases__link:focus-visible {
+            outline: 2px solid currentColor;
+            outline-offset: 3px;
+        }
+
+        .error-cases__brand {
+            font-size: 0.8125rem;
+            font-weight: 700;
+            letter-spacing: 0.04em;
+            text-transform: uppercase;
+            opacity: 0.72;
+        }
+
+        .error-cases__name {
+            font-size: 1rem;
+            font-weight: 600;
+            line-height: 1.4;
+        }
+
+        .site-nav__brand {
+            text-decoration: none;
+            color: inherit;
+        }
+    </style>
+</head>
+<body>
+
+    <a class="skip-link" href="#conteudo">Pular para conteúdo</a>
+
+    <!-- Navigation -->
+    <nav class="site-nav" role="navigation" aria-label="Navegação principal">
+        <div class="site-nav__inner">
+            <a href="index.html" class="site-nav__brand">Tarcisio Bispo de Araujo</a>
+
+            <button class="site-nav__toggle" aria-label="Menu" aria-expanded="false">
+                <span class="site-nav__toggle-icon"></span>
+            </button>
+
+            <ul class="site-nav__menu">
+                <li><a href="index.html" class="site-nav__link">Estudos de Caso</a></li>
+                <li><a href="sobre/" class="site-nav__link">Sobre</a></li>
+                <li><a href="contato/" class="site-nav__link">Entre em Contato</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema de cor" title="Alternar tema claro/escuro">
+                        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" id="conteudo">
+        <header class="error-hero">
+            <p class="error-hero__code">Erro 404</p>
+            <h1 class="error-hero__title">Esta página não foi encontrada</h1>
+            <p class="error-hero__desc">O endereço pode ter sido movido, renomeado ou digitado incorretamente. Você pode voltar à página inicial ou acessar diretamente um dos estudos de caso abaixo.</p>
+
+            <div class="error-hero__actions">
+                <a class="btn btn--primary" href="index.html">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="19" y1="12" x2="5" y2="12"></line><polyline points="12 19 5 12 12 5"></polyline></svg>
+                    <span>Voltar para o início</span>
+                </a>
+                <a class="hero__text-link" href="contato/">
+                    <span>Reportar link quebrado</span>
+                </a>
+            </div>
+        </header>
+
+        <section class="error-cases" aria-labelledby="atalhos-cases">
+            <h2 class="error-cases__title" id="atalhos-cases">Acessar estudos de caso</h2>
+            <ul class="error-cases__grid">
+                <li>
+                    <a class="error-cases__link" href="case-studies/case-study-taliparts/">
+                        <span class="error-cases__brand">TALIPARTS</span>
+                        <span class="error-cases__name">Unit Economics, UX Research e Protocolo Visual 360°</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="error-cases__link" href="case-studies/case-study-triunfante/">
+                        <span class="error-cases__brand">Grupo Triunfante</span>
+                        <span class="error-cases__name">Recrutamento Omnichannel do Ônibus ao Celular</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="error-cases__link" href="case-studies/case-study-fgv/">
+                        <span class="error-cases__brand">FGV Direito SP</span>
+                        <span class="error-cases__name">Arquitetura de Informação e Governança Editorial no Portal</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="error-cases__link" href="case-studies/case-study-delore/">
+                        <span class="error-cases__brand">Delore</span>
+                        <span class="error-cases__name">Vitrine Consultiva e Conversational Commerce na Operação Solo</span>
+                    </a>
+                </li>
+                <li>
+                    <a class="error-cases__link" href="case-studies/case-study-ea-filmes/">
+                        <span class="error-cases__brand">EA Filmes</span>
+                        <span class="error-cases__name">Identidade Digital, Portal Audiovisual e Design System</span>
+                    </a>
+                </li>
+            </ul>
+        </section>
+
+        <footer class="site-footer" aria-label="Rodapé e contato">
+            <div class="site-footer__inner">
+                <div>
+                    <p class="site-footer__title">Vamos conversar sobre produto e design?</p>
+                    <p class="site-footer__desc">Disponível para oportunidades de Product Design, UX Research e Design Systems.</p>
+                </div>
+                <div class="site-footer__actions">
+                    <a href="contato/" class="btn btn--primary">Entre em Contato</a>
+                    <a href="mailto:tarcisiobispodearaujo@gmail.com" class="site-footer__email">tarcisiobispodearaujo@gmail.com</a>
+                </div>
+            </div>
+            <div class="site-footer__bottom">
+                <span>Tarcisio Bispo de Araujo</span>
+                <div class="site-footer__links">
+                    <a href="https://www.linkedin.com/in/tarcisiobispouxdesigner" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+                    <a href="https://www.coroflot.com/tarcisio_bispo" target="_blank" rel="noopener noreferrer">Coroflot</a>
+                    <a href="https://medium.com/@tarcisiobispodearaujo" target="_blank" rel="noopener noreferrer">Medium</a>
+                </div>
+            </div>
+        </footer>
+    </main>
+
+    <script src="scripts/nav.js"></script>
+    <script src="scripts/shared-motion.js"></script>
+</body>
+</html>

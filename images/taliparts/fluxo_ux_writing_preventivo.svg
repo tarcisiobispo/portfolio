@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 520" width="100%" height="100%" style="font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; background: #080e1a; border-radius: 12px; border: 1px solid #1e293b;">
+  <defs>
+    <linearGradient id="gradRed" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="100%" stop-color="#dc2626"/>
+    </linearGradient>
+    <linearGradient id="gradGreen" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <linearGradient id="gradCardDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e293b"/>
+      <stop offset="100%" stop-color="#0f172a"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Header Banner -->
+  <rect x="0" y="0" width="1200" height="64" fill="#0f172a"/>
+  <line x1="0" y1="64" x2="1200" y2="64" stroke="#1e293b" stroke-width="1"/>
+  
+  <rect x="36" y="22" width="8" height="20" rx="2" fill="#14b8a6"/>
+  <text x="54" y="37" fill="#f8fafc" font-size="16" font-weight="700" letter-spacing="0.5">ARQUITETURA DE UX WRITING PREVENTIVO (ANTI-DEVOLUÇÃO)</text>
+  <text x="1164" y="37" text-anchor="end" fill="#94a3b8" font-size="12" font-weight="600">CONTENT DESIGN &amp; ERROR PREVENTION MATRIX</text>
+
+  <!-- COLUNA ESQUERDA: O PROBLEMA DO E-COMMERCE CONVENCIONAL -->
+  <g transform="translate(36, 88)">
+    <rect width="540" height="396" rx="8" fill="url(#gradCardDark)" stroke="#991b1b" stroke-width="1"/>
+    
+    <!-- Header Box Red -->
+    <path d="M 0 8 Q 0 0 8 0 L 532 0 Q 540 0 540 8 L 540 44 L 0 44 Z" fill="#450a0a"/>
+    <circle cx="28" cy="22" r="10" fill="#ef4444" fill-opacity="0.2"/>
+    <line x1="24" y1="18" x2="32" y2="26" stroke="#f87171" stroke-width="2" stroke-linecap="round"/>
+    <line x1="32" y1="18" x2="24" y2="26" stroke="#f87171" stroke-width="2" stroke-linecap="round"/>
+    <text x="48" y="27" fill="#fca5a5" font-size="14" font-weight="700">FLUXO AMADOR (COPY PERSUASIVA VAZIA)</text>
+
+    <!-- Step 1: Copy Genérica -->
+    <rect x="20" y="60" width="500" height="64" rx="6" fill="#1e293b" stroke="#334155" stroke-width="1"/>
+    <text x="36" y="82" fill="#94a3b8" font-size="11" font-weight="700">ANÚNCIO SEM PRECISÃO TÉCNICA</text>
+    <text x="36" y="104" fill="#cbd5e1" font-size="12" font-style="italic">"RÁDIO TOP O MELHOR DO MERCADO COMPRE JÁ! SERVE EM TUDO!!!"</text>
+
+    <!-- Step 2: Instalação Errada -->
+    <rect x="20" y="136" width="500" height="74" rx="6" fill="#450a0a" fill-opacity="0.3" stroke="#7f1d1d" stroke-width="1"/>
+    <text x="36" y="158" fill="#f87171" font-size="11" font-weight="700">O ERRO PREVISÍVEL DO USUÁRIO (FRICÇÃO)</text>
+    <text x="36" y="178" fill="#fca5a5" font-size="12">• Pluga o rádio 12V em caminhão 24V (queima instantânea do fusível)</text>
+    <text x="36" y="196" fill="#fca5a5" font-size="12">• Tenta espelhamento do Waze na USB frontal usando cabo paralelo</text>
+
+    <!-- Step 3: Desastre Operacional -->
+    <rect x="20" y="222" width="500" height="90" rx="6" fill="#450a0a" fill-opacity="0.6" stroke="#dc2626" stroke-width="1"/>
+    <text x="36" y="244" fill="#fca5a5" font-size="11" font-weight="700">IMPACTO DESTRUTIVO NO NEGÓCIO &amp; REPUTAÇÃO</text>
+    <text x="36" y="266" fill="#fef2f2" font-size="12">• Abertura de Reclamação: "Produto veio com defeito / não funciona"</text>
+    <text x="36" y="284" fill="#fef2f2" font-size="12">• Custo de Frete Reverso (R$ 25 a R$ 45) devora todo o lucro da conta</text>
+    <text x="36" y="302" fill="#f87171" font-size="12" font-weight="700">• Queda do Termômetro do Mercado Livre de Verde para Amarelo</text>
+
+    <!-- Result Footer -->
+    <rect x="20" y="324" width="500" height="52" rx="6" fill="#18181b" stroke="#27272a" stroke-width="1"/>
+    <text x="270" y="354" text-anchor="middle" fill="#ef4444" font-size="13" font-weight="700">RESULTADO: CAIXA NEGATIVO &amp; CONTA BLOQUEADA</text>
+  </g>
+
+  <!-- COLUNA DIREITA: A SOLUÇÃO TALIPARTS (UX WRITING PREVENTIVO) -->
+  <g transform="translate(624, 88)">
+    <rect width="540" height="396" rx="8" fill="url(#gradCardDark)" stroke="#059669" stroke-width="1"/>
+    
+    <!-- Header Box Green -->
+    <path d="M 0 8 Q 0 0 8 0 L 532 0 Q 540 0 540 8 L 540 44 L 0 44 Z" fill="#064e3b"/>
+    <circle cx="28" cy="22" r="10" fill="#10b981" fill-opacity="0.2"/>
+    <polyline points="24 22 27 25 32 19" fill="none" stroke="#34d399" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="48" y="27" fill="#a7f3d0" font-size="14" font-weight="700">SISTEMA TALIPARTS (UX WRITING &amp; AUTOATENDIMENTO)</text>
+
+    <!-- Step 1: Microcopy Preventiva -->
+    <rect x="20" y="60" width="500" height="64" rx="6" fill="#042f2e" fill-opacity="0.4" stroke="#0f766e" stroke-width="1"/>
+    <text x="36" y="80" fill="#2dd4bf" font-size="11" font-weight="700">MICROCOPY PREVENTIVA ANTES DO CHECKOUT</text>
+    <text x="36" y="98" fill="#ccfbf1" font-size="12">"Exclusivo 12V com fusível 10A. Espelhamento opera exclusivamente"</text>
+    <text x="36" y="114" fill="#ccfbf1" font-size="12">"conectando o cabo original na porta USB traseira do aparelho."</text>
+
+    <!-- Step 2: Protocolo de Suporte -->
+    <rect x="20" y="136" width="500" height="74" rx="6" fill="#064e3b" fill-opacity="0.3" stroke="#047857" stroke-width="1"/>
+    <text x="36" y="156" fill="#34d399" font-size="11" font-weight="700">"TEXTO LEGAL" MODULAR DE 8 PONTOS (SELF-SERVICE)</text>
+    <text x="36" y="174" fill="#d1fae5" font-size="12">• Guia de Rastreio direto no menu: Minhas Compras &gt; Acompanhar</text>
+    <text x="36" y="192" fill="#d1fae5" font-size="12">• Instrução de cancelamento em rota: "Recuse a entrega ao carteiro"</text>
+
+    <!-- Step 3: Blindagem da Operação -->
+    <rect x="20" y="222" width="500" height="90" rx="6" fill="#064e3b" fill-opacity="0.6" stroke="#059669" stroke-width="1"/>
+    <text x="36" y="244" fill="#a7f3d0" font-size="11" font-weight="700">IMPACTO PROTETIVO NO NEGÓCIO &amp; UX</text>
+    <text x="36" y="266" fill="#f0fdf4" font-size="12">• -30% Devoluções Técnicas por erro de instalação ou chicote</text>
+    <text x="36" y="284" fill="#f0fdf4" font-size="12">• Zero mediação de litígio no marketplace (recusa limpa sem custo)</text>
+    <text x="36" y="302" fill="#34d399" font-size="12" font-weight="700">• Blindagem definitiva do Termômetro Verde no Mercado Livre</text>
+
+    <!-- Result Footer -->
+    <rect x="20" y="324" width="500" height="52" rx="6" fill="#022c22" stroke="#065f46" stroke-width="1"/>
+    <text x="270" y="354" text-anchor="middle" fill="#34d399" font-size="13" font-weight="700">RESULTADO: MARGEM PROTEGIDA &amp; ZERO DISPUTA</text>
+  </g>
+</svg>

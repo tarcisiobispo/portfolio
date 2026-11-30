@@ -39,7 +39,7 @@
   <!-- Case Study 2: FGV Direito SP -->
   <url>
     <loc>https://tarcisiobispo.github.io/portfolio/case-studies/case-study-fgv/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
@@ -47,7 +47,55 @@
   <!-- Case Study 3: EA Filmes -->
   <url>
     <loc>https://tarcisiobispo.github.io/portfolio/case-studies/case-study-ea-filmes/</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Case Study 4: Delore -->
+  <url>
+    <loc>https://tarcisiobispo.github.io/portfolio/case-studies/case-study-delore/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Case Study 5: FGV Direito SP - CPJA -->
+  <url>
+    <loc>https://tarcisiobispo.github.io/portfolio/case-studies/case-study-fgv-cpja/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Case Study 6: DIREITO GV TV -->
+  <url>
+    <loc>https://tarcisiobispo.github.io/portfolio/case-studies/case-study-fgv-tv/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Case Study 7: TALIPARTS (Unit Economics & UX Research) -->
+  <url>
+    <loc>https://tarcisiobispo.github.io/portfolio/case-studies/case-study-taliparts/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Case Study 8: TALIPARTS (Brand Identity & Packaging) -->
+  <url>
+    <loc>https://tarcisiobispo.github.io/portfolio/case-studies/case-study-taliparts-brand/</loc>
+    <lastmod>2026-11-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- Case Study 9: TALIPARTS (Content Design & UX Writing) -->
+  <url>
+    <loc>https://tarcisiobispo.github.io/portfolio/case-studies/case-study-taliparts-content/</loc>
+    <lastmod>2026-11-19</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>

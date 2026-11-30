@@ -1,0 +1,139 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="auditoria-title auditoria-desc">
+  <title id="auditoria-title">Auditoria de Arquitetura de Informação: Antes (4 níveis) vs. Depois (2 níveis) — FGV Direito SP</title>
+  <desc id="auditoria-desc">Diagrama comparativo mostrando a redução da profundidade de navegação do portal DIREITO GV de 4 níveis fragmentados em 2012 para uma taxonomia achatada em 2 níveis no Drupal entre 2012 e 2013.</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #FAF9F6; }
+      .card { fill: #FFFFFF; stroke: #DDD7CE; stroke-width: 1.5; }
+      .title { font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; font-weight: 700; fill: #1E242B; }
+      .subtitle { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 14px; font-weight: 600; fill: #525B66; letter-spacing: 0.4px; }
+      .badge-before { fill: #8B1220; }
+      .badge-after { fill: #1B4965; }
+      .badge-text { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; letter-spacing: 0.8px; }
+      .node-before { fill: #FDF4F5; stroke: #C97A82; stroke-width: 1.5; }
+      .node-before-alert { fill: #8B1220; stroke: #8B1220; stroke-width: 1.5; }
+      .node-after { fill: #F2F7FA; stroke: #6C9AB8; stroke-width: 1.5; }
+      .node-after-main { fill: #1B4965; stroke: #1B4965; stroke-width: 1.5; }
+      .level-tag-before { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #8B1220; letter-spacing: 0.6px; }
+      .level-tag-after { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #1B4965; letter-spacing: 0.6px; }
+      .node-title { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #1E242B; }
+      .node-title-inv { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 15px; font-weight: 700; fill: #FFFFFF; }
+      .node-body { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 13px; font-weight: 400; fill: #3E4752; }
+      .node-body-inv { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 13px; font-weight: 400; fill: #F4F7FA; }
+      .connector-before { stroke: #B86B73; stroke-width: 2; fill: none; }
+      .connector-after { stroke: #4D82A4; stroke-width: 2; fill: none; }
+      .footer-box-before { fill: #F9ECEE; stroke: #E5C1C5; stroke-width: 1; }
+      .footer-box-after { fill: #EAF2F7; stroke: #BDD5E4; stroke-width: 1; }
+      .footer-text-before { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 13px; font-weight: 600; fill: #7A0E1B; }
+      .footer-text-after { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 13px; font-weight: 600; fill: #153B52; }
+      .pill-text { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 12px; font-weight: 700; fill: #FFFFFF; }
+    </style>
+    <marker id="arrow-before" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#B86B73"/>
+    </marker>
+    <marker id="arrow-after" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#4D82A4"/>
+    </marker>
+  </defs>
+
+  <!-- Fundo -->
+  <rect class="bg" x="0" y="0" width="1200" height="640" rx="12"/>
+
+  <!-- Cabeçalho -->
+  <text class="title" x="48" y="54">Auditoria de Arquitetura de Informação — Portal DIREITO GV</text>
+  <text class="subtitle" x="48" y="78">REDUÇÃO DE PROFUNDIDADE DE NAVEGAÇÃO E ELIMINAÇÃO DE REDUNDÂNCIAS (FEV 2012 – JUL 2013)</text>
+  <line x1="48" y1="94" x2="1152" y2="94" stroke="#DDD7CE" stroke-width="1.5"/>
+
+  <!-- PAINEL ESQUERDO: ANTES -->
+  <rect class="card" x="48" y="114" width="504" height="486" rx="10"/>
+  <rect class="badge-before" x="72" y="136" width="230" height="28" rx="4"/>
+  <text class="badge-text" x="86" y="154">ANTES · PORTAL LEGADO (2012)</text>
+
+  <!-- Nível 1 Antes -->
+  <rect class="node-before" x="72" y="182" width="456" height="58" rx="6"/>
+  <text class="level-tag-before" x="88" y="201">NÍVEL 1 · ENTRADA</text>
+  <text class="node-title" x="88" y="220">Homepage Institucional Fragmentada</text>
+  <text class="node-body" x="348" y="220">Múltiplos menus concorrentes</text>
+
+  <line class="connector-before" x1="300" y1="240" x2="300" y2="262" marker-end="url(#arrow-before)"/>
+
+  <!-- Nível 2 Antes -->
+  <rect class="node-before" x="72" y="268" width="456" height="58" rx="6"/>
+  <text class="level-tag-before" x="88" y="287">NÍVEL 2 · SUBÁREAS REDUNDANTES</text>
+  <text class="node-title" x="88" y="306">Menus Departamentais Sobrepostos</text>
+  <text class="node-body" x="348" y="306">Rotulagem interna por setor</text>
+
+  <line class="connector-before" x1="300" y1="326" x2="300" y2="348" marker-end="url(#arrow-before)"/>
+
+  <!-- Nível 3 Antes -->
+  <rect class="node-before" x="72" y="354" width="456" height="58" rx="6"/>
+  <text class="level-tag-before" x="88" y="373">NÍVEL 3 · SUBMENUS INTERNOS</text>
+  <text class="node-title" x="88" y="392">Casoteca Oculta no 3º Item Interno</text>
+  <text class="node-body" x="348" y="392">Baixa descoberta acadêmica</text>
+
+  <line class="connector-before" x1="300" y1="412" x2="300" y2="434" marker-end="url(#arrow-before)"/>
+
+  <!-- Nível 4 Antes -->
+  <rect class="node-before-alert" x="72" y="440" width="456" height="64" rx="6"/>
+  <text class="badge-text" x="88" y="460">NÍVEL 4 · LACUNAS E PÁGINAS ISOLADAS</text>
+  <text class="node-title-inv" x="88" y="480">Revista sem Vitrine no 1º Nível e sem Vídeos</text>
+  <text class="node-body-inv" x="88" y="497">Conteúdos críticos dispersos em links profundos e PDFs soltos</text>
+
+  <!-- Rodapé Antes -->
+  <rect class="footer-box-before" x="72" y="524" width="456" height="54" rx="6"/>
+  <text class="footer-text-before" x="88" y="547">Diagnóstico: 4 níveis de profundidade e alta carga cognitiva</text>
+  <text class="node-body" x="88" y="566">Gargalo para alunos, docentes, pesquisadores e equipe de Marketing.</text>
+
+  <!-- CONECTOR CENTRAL DE TRANSFORMAÇÃO -->
+  <g transform="translate(566, 314)">
+    <rect x="0" y="0" width="68" height="68" rx="34" fill="#1E242B"/>
+    <text class="pill-text" x="34" y="30" text-anchor="middle">4 → 2</text>
+    <text class="pill-text" x="34" y="47" text-anchor="middle" font-size="10">NÍVEIS</text>
+  </g>
+
+  <!-- PAINEL DIREITO: DEPOIS -->
+  <rect class="card" x="648" y="114" width="504" height="486" rx="10"/>
+  <rect class="badge-after" x="672" y="136" width="276" height="28" rx="4"/>
+  <text class="badge-text" x="686" y="154">DEPOIS · TAXONOMIA DRUPAL (2012–2013)</text>
+
+  <!-- Nível 1 Depois -->
+  <rect class="node-after-main" x="672" y="182" width="456" height="74" rx="6"/>
+  <text class="badge-text" x="688" y="203">NÍVEL 1 · NAVEGAÇÃO PRINCIPAL UNIFICADA</text>
+  <text class="node-title-inv" x="688" y="224">Homepage Orientada a Jornadas Acadêmicas</text>
+  <text class="node-body-inv" x="688" y="243">Barra de serviços + vitrine direta de programas e diferenciais</text>
+
+  <!-- Conexões ramificadas para Nível 2 -->
+  <path class="connector-after" d="M 900 256 L 900 282 M 782 282 L 1018 282 M 782 282 L 782 302 M 1018 282 L 1018 302" marker-end="url(#arrow-after)"/>
+  <line class="connector-after" x1="782" y1="282" x2="782" y2="302" marker-end="url(#arrow-after)"/>
+
+  <!-- Nível 2 Depois (Grid 2x2 de destinos diretos) -->
+  <rect class="node-after" x="672" y="308" width="220" height="90" rx="6"/>
+  <text class="level-tag-after" x="686" y="328">NÍVEL 2 · PROGRAMAS</text>
+  <text class="node-title" x="686" y="348">Graduação &amp; Pós</text>
+  <text class="node-body" x="686" y="368">GVlaw, Mestrado Acadêmico</text>
+  <text class="node-body" x="686" y="385">e Profissional em 1 clique.</text>
+
+  <rect class="node-after" x="908" y="308" width="220" height="90" rx="6"/>
+  <text class="level-tag-after" x="922" y="328">NÍVEL 2 · ENSINO PRÁTICO</text>
+  <text class="node-title" x="922" y="348">Casoteca em Destaque</text>
+  <text class="node-body" x="922" y="368">Acesso direto ao repositório</text>
+  <text class="node-body" x="922" y="385">e à Metodologia de Ensino.</text>
+
+  <rect class="node-after" x="672" y="414" width="220" height="90" rx="6"/>
+  <text class="level-tag-after" x="686" y="434">NÍVEL 2 · VITRINE DEDICADA</text>
+  <text class="node-title" x="686" y="454">Revista DIREITO GV</text>
+  <text class="node-body" x="686" y="474">Acervo Qualis Capes A1 e</text>
+  <text class="node-body" x="686" y="491">portal de submissões.</text>
+
+  <rect class="node-after" x="908" y="414" width="220" height="90" rx="6"/>
+  <text class="level-tag-after" x="922" y="434">NÍVEL 2 · ÁREA INÉDITA</text>
+  <text class="node-title" x="922" y="454">Canal de Vídeos</text>
+  <text class="node-body" x="922" y="474">Aulas, eventos e palestras</text>
+  <text class="node-body" x="922" y="491">organizados por tema.</text>
+
+  <!-- Rodapé Depois -->
+  <rect class="footer-box-after" x="672" y="524" width="456" height="54" rx="6"/>
+  <text class="footer-text-after" x="688" y="547">Resultado: Taxonomia achatada em 2 níveis no CMS Drupal</text>
+  <text class="node-body" x="688" y="566">Descoberta direta, templates padronizados e governança editorial.</text>
+</svg>

@@ -1,0 +1,523 @@
+/* ==========================================================================
+   PORTFOLIO DESIGN SYSTEM: CASE EDITORIAL LAYER (case-editorial.css)
+   Camada aditiva de chassi editorial para todos os estudos de caso.
+   - Prefixo isolado (.ce-*) sem !important e sem colisão com CSS existente
+   - Herda automaticamente tokens e acentos [data-case="..."] de case-study-style.css
+   - Suporte nativo a Light/Dark mode, WCAG 2.2 AA, Print e Reduced Motion
+   Autor: Tarcisio Bispo de Araujo
+   ========================================================================== */
+
+/* --------------------------------------------------------------------------
+   1. MEDIDA EDITORIAL VS. PALCO LARGO DE ARTEFATOS
+   (Texto confortável em ~72ch; imagens/diagramas abrem para 100% do container)
+   -------------------------------------------------------------------------- */
+.ce-prose {
+    max-width: 100%;
+}
+
+.ce-section {
+    margin-top: clamp(2.5rem, 5vw, 3.75rem);
+    padding-top: 0;
+    border-top: none;
+}
+
+.ce-section--first {
+    margin-top: clamp(2rem, 4vw, 3rem);
+    padding-top: 0;
+    border-top: none;
+}
+
+.ce-stage {
+    width: 100%;
+    margin: var(--space-lg, 32px) 0;
+    padding: clamp(1.25rem, 3vw, 2.25rem);
+    border-radius: var(--radius-md, 12px);
+    background: var(--bg-subtle, #f1f5f9);
+    border: 1px solid var(--border-color, #e2e8f0);
+    box-sizing: border-box;
+}
+
+.ce-stage img {
+    display: block;
+    width: 100%;
+    max-width: 880px;
+    height: auto;
+    border-radius: var(--radius-sm, 6px);
+    margin: 0 auto;
+}
+
+.ce-stage__caption {
+    margin: var(--space-sm, 16px) auto 0;
+    font-size: 0.9rem;
+    line-height: 1.5;
+    color: var(--text-muted, #475569);
+    max-width: 68ch;
+    text-align: center;
+}
+
+/* --------------------------------------------------------------------------
+   2. ABERTURA EXECUTIVA: SNAPSHOT SIMÉTRICO (ZERO CARD ÓRFÃO 3+1)
+   -------------------------------------------------------------------------- */
+.ce-snapshot {
+    margin: var(--space-lg, 32px) 0 var(--space-xl, 48px);
+    padding: var(--space-md, 24px) 0;
+    border-top: 1px solid var(--border-color, #e2e8f0);
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.ce-snapshot__eyebrow {
+    font-family: var(--font-sans);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--brand-accent, #238f9c);
+    margin: 0 0 var(--space-sm, 16px);
+}
+
+.ce-snapshot__grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-md, 24px);
+}
+
+.ce-snapshot__grid--2col {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.ce-snapshot__item {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.ce-snapshot__label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-muted, #475569);
+}
+
+.ce-snapshot__value {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: var(--text-primary, #0f172a);
+    font-weight: 400;
+    margin: 0;
+}
+
+/* Nota metodológica / transparência discreta em linha única */
+.ce-note {
+    margin: var(--space-sm, 16px) 0 0;
+    padding: 12px 16px;
+    border-left: 3px solid var(--brand-accent, #238f9c);
+    background: var(--bg-subtle, #f1f5f9);
+    border-radius: 0 var(--radius-sm, 6px) var(--radius-sm, 6px) 0;
+    font-size: 0.9rem;
+    line-height: 1.55;
+    color: var(--text-secondary, #334155);
+}
+
+/* --------------------------------------------------------------------------
+   3. BARRA HORIZONTAL STICKY DE CAPÍTULOS (ESTILO MARCOS REZENDE / RRB)
+   -------------------------------------------------------------------------- */
+.ce-chapters {
+    position: sticky;
+    top: 64px;
+    z-index: 850;
+    margin: 0 0 var(--space-lg, 32px);
+    padding: 10px 0;
+    background: var(--bg-body, #f8fafc);
+    border-top: 1px solid var(--border-color, #e2e8f0);
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.ce-chapters__list {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 4px 6px;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.ce-chapters__list::-webkit-scrollbar {
+    display: none;
+}
+
+.ce-chapters__link {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 0 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+    text-decoration: none;
+    font-size: 0.85rem;
+    font-weight: 600;
+    color: var(--text-secondary, #334155);
+    border: 1px solid transparent;
+    transition: background-color var(--transition-fast, 0.15s ease),
+                color var(--transition-fast, 0.15s ease),
+                border-color var(--transition-fast, 0.15s ease);
+}
+
+.ce-chapters__link:hover {
+    color: var(--text-primary, #0f172a);
+    background: var(--bg-subtle, #f1f5f9);
+    border-color: var(--border-color, #e2e8f0);
+}
+
+.ce-chapters__link:focus-visible {
+    outline: 2px solid var(--brand-accent, #238f9c);
+    outline-offset: 2px;
+}
+
+/* --------------------------------------------------------------------------
+   4. COMPONENTES POLIMÓRFICOS DE ARTEFATOS (1 NÍVEL DE SUPERFÍCIE)
+   -------------------------------------------------------------------------- */
+
+/* 4a. Comparativo Binário 2 Colunas (Antes/Depois ou Descartado/Adotado) */
+.ce-compare {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md, 24px);
+    margin: var(--space-lg, 32px) 0;
+}
+
+.ce-compare__col {
+    padding: var(--space-md, 24px);
+    border-radius: var(--radius-md, 12px);
+    background: var(--bg-surface, #ffffff);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-top: 3px solid var(--border-strong, #cbd5e1);
+}
+
+.ce-compare__col--reject {
+    border-top-color: var(--exec-red, #b91c1c);
+}
+
+.ce-compare__col--approve {
+    border-top-color: var(--exec-green, #15803d);
+}
+
+.ce-compare__eyebrow {
+    display: block;
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: var(--text-muted, #475569);
+    margin-bottom: 6px;
+}
+
+.ce-compare__col--reject .ce-compare__eyebrow { color: var(--exec-red, #b91c1c); }
+.ce-compare__col--approve .ce-compare__eyebrow { color: var(--exec-green, #15803d); }
+
+.ce-compare__title {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: var(--text-primary, #0f172a);
+    margin: 0 0 10px;
+}
+
+.ce-compare__metric {
+    font-family: var(--font-serif);
+    font-size: clamp(1.65rem, 3vw, 2.25rem);
+    font-weight: 700;
+    line-height: 1.15;
+    color: var(--text-primary, #0f172a);
+    margin: 0 0 8px;
+}
+
+.ce-compare__desc {
+    font-size: 0.95rem;
+    line-height: 1.55;
+    color: var(--text-secondary, #334155);
+    margin: 0;
+}
+
+/* 4b. Faixa Tipográfica de KPIs (3 ou 4 colunas, sem caixas) */
+.ce-kpis {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--space-md, 24px);
+    margin: var(--space-lg, 32px) 0;
+    padding: var(--space-md, 24px) 0;
+    border-top: 1px solid var(--border-color, #e2e8f0);
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+}
+
+.ce-kpis--3col {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.ce-kpi__val {
+    display: block;
+    font-family: var(--font-serif);
+    font-size: clamp(1.5rem, 2.6vw, 2.1rem);
+    font-weight: 700;
+    line-height: 1.1;
+    color: var(--text-primary, #0f172a);
+    margin-bottom: 6px;
+}
+
+.ce-kpi__label {
+    display: block;
+    font-size: 0.85rem;
+    line-height: 1.4;
+    color: var(--text-muted, #475569);
+}
+
+/* 4c. Faixa Editorial 3 Colunas (Decisões / Restrições / Trade-offs sem caixas) */
+.ce-strip-3 {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: var(--space-lg, 32px);
+    margin: var(--space-md, 24px) 0 var(--space-lg, 32px);
+    padding-top: 0;
+    border-top: none;
+}
+
+.ce-strip-3 code {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+.ce-strip__title {
+    font-size: 1rem;
+    font-weight: 700;
+    color: var(--text-primary, #0f172a);
+    margin: 0 0 8px;
+}
+
+.ce-strip__desc {
+    font-size: 0.94rem;
+    line-height: 1.55;
+    color: var(--text-secondary, #334155);
+    margin: 0;
+}
+
+/* 4d. Matriz Horizontal Limpa (Pesquisa -> Evidência -> Decisão de Interface) */
+.ce-matrix {
+    margin: var(--space-lg, 32px) 0;
+    border-top: 1px solid var(--border-color, #e2e8f0);
+}
+
+.ce-matrix__row {
+    display: grid;
+    grid-template-columns: minmax(180px, 220px) 1fr 1fr;
+    gap: var(--space-md, 24px);
+    padding: 20px 0;
+    border-bottom: 1px solid var(--border-color, #e2e8f0);
+    align-items: start;
+}
+
+.ce-matrix__profile {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.ce-matrix__avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.ce-matrix__label {
+    display: block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    color: var(--text-muted, #475569);
+    margin-bottom: 4px;
+}
+
+.ce-matrix__text {
+    margin: 0;
+    font-size: 0.94rem;
+    line-height: 1.55;
+    color: var(--text-secondary, #334155);
+}
+
+/* 4e. Galeria Aberta 2 Colunas (Telas, Fotos 360°, Pranchas de Marca) */
+.ce-gallery-2 {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: var(--space-md, 24px);
+    margin: var(--space-lg, 32px) 0;
+    align-items: start;
+}
+
+.ce-gallery-2 figure {
+    margin: 0;
+    padding: var(--space-sm, 16px);
+    border-radius: var(--radius-md, 12px);
+    background: var(--bg-subtle, #f1f5f9);
+    border: 1px solid var(--border-color, #e2e8f0);
+}
+
+.ce-gallery-2 img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: var(--radius-sm, 6px);
+}
+
+.ce-gallery-2 figcaption {
+    margin-top: 12px;
+    font-size: 0.875rem;
+    line-height: 1.45;
+    color: var(--text-muted, #475569);
+}
+
+/* 4f. Drawer Técnico Sob Demanda (Simuladores, Anexos e Especificações Longas) */
+.ce-drawer {
+    margin: var(--space-md, 24px) 0 var(--space-lg, 32px);
+    border: 1px solid var(--border-color, #e2e8f0);
+    border-radius: var(--radius-md, 12px);
+    background: var(--bg-surface, #ffffff);
+}
+
+.ce-drawer > summary {
+    list-style: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: var(--space-sm, 16px);
+    min-height: 52px;
+    padding: 12px 20px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: var(--text-primary, #0f172a);
+}
+
+.ce-drawer > summary::-webkit-details-marker { display: none; }
+
+.ce-drawer > summary:focus-visible {
+    outline: 2px solid var(--brand-accent, #238f9c);
+    outline-offset: -2px;
+    border-radius: var(--radius-md, 12px);
+}
+
+.ce-drawer__body {
+    padding: 0 20px 20px;
+    border-top: 1px solid var(--border-color, #e2e8f0);
+}
+
+/* --------------------------------------------------------------------------
+   5. DARK MODE (HERDA TOKENS E GARANTE CONTRASTE WCAG AA)
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] .ce-stage,
+[data-theme="dark"] .ce-note,
+[data-theme="dark"] .ce-gallery-2 figure {
+    background: rgba(255, 255, 255, 0.035);
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .ce-compare__col,
+[data-theme="dark"] .ce-drawer {
+    background: rgba(255, 255, 255, 0.025);
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .ce-compare__col--reject { border-top-color: #f87171; }
+[data-theme="dark"] .ce-compare__col--reject .ce-compare__eyebrow { color: #f87171; }
+[data-theme="dark"] .ce-compare__col--approve { border-top-color: #4ade80; }
+[data-theme="dark"] .ce-compare__col--approve .ce-compare__eyebrow { color: #4ade80; }
+
+[data-theme="dark"] .ce-chapters {
+    background: var(--bg-body, #0f172a);
+    border-color: rgba(255, 255, 255, 0.12);
+}
+
+[data-theme="dark"] .ce-chapters__link:hover {
+    background: rgba(255, 255, 255, 0.07);
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+/* --------------------------------------------------------------------------
+   6. RESPONSIVIDADE (ALINHADA AOS BREAKPOINTS DE case-study-style.css)
+   -------------------------------------------------------------------------- */
+@media (max-width: 900px) {
+    .ce-snapshot__grid,
+    .ce-kpis {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .ce-strip-3,
+    .ce-kpis--3col {
+        grid-template-columns: 1fr;
+        gap: var(--space-md, 24px);
+    }
+
+    .ce-matrix__row {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+}
+
+@media (max-width: 768px) {
+    .ce-compare,
+    .ce-gallery-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .ce-chapters {
+        top: 56px;
+        padding: 8px 0;
+    }
+
+    .ce-chapters__list {
+        flex-wrap: nowrap;
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+        scrollbar-width: none;
+    }
+
+    .ce-chapters__link {
+        min-height: 44px;
+    }
+}
+
+@media (max-width: 560px) {
+    .ce-snapshot__grid,
+    .ce-snapshot__grid--2col,
+    .ce-kpis {
+        grid-template-columns: 1fr;
+        gap: var(--space-sm, 16px);
+    }
+
+    .ce-compare__col,
+    .ce-stage {
+        padding: var(--space-sm, 16px);
+    }
+}
+
+/* --------------------------------------------------------------------------
+   7. ACESSIBILIDADE DE MOVIMENTO E IMPRESSÃO
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+    .ce-chapters__link {
+        transition: none;
+    }
+}
+
+@media print {
+    .ce-chapters {
+        display: none;
+    }
+
+    .ce-stage,
+    .ce-compare__col,
+    .ce-gallery-2 figure {
+        break-inside: avoid;
+    }
+}

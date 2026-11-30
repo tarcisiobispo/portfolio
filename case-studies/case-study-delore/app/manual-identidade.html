@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DELORE — Manual de Identidade Visual &amp; Diretrizes da Marca</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,400&family=Inter:wght@300;400;500;600;700&display=swap');
+
+    :root {
+      --bg-cream: #FAF9F6;
+      --charcoal: #1A1A1A;
+      --text-main: #222222;
+      --muted: #4A4642;
+      --border: #D1CDC4;
+      --gold: #8A6518;
+      --burgundy: #540A2E;
+      --white: #FFFFFF;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      font-family: 'Inter', -apple-system, sans-serif;
+      font-size: 16px;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 1080px;
+      margin: 0 auto;
+      padding: 40px 24px 80px;
+    }
+
+    /* Top Action Bar */
+    .top-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 48px;
+    }
+
+    .btn-action {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--charcoal);
+      color: #fff;
+      padding: 12px 24px;
+      text-decoration: none;
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 600;
+      border: 1px solid var(--charcoal);
+      cursor: pointer;
+      transition: all 0.2s ease;
+    }
+
+    .btn-action:hover {
+      background: #000;
+      border-color: #000;
+    }
+
+    .btn-outline {
+      background: #fff;
+      color: var(--charcoal);
+      border-color: var(--border);
+    }
+
+    .btn-outline:hover {
+      background: #f0eee9;
+      border-color: var(--charcoal);
+    }
+
+    /* Cover / Header Page */
+    .cover {
+      text-align: center;
+      padding: 60px 20px 80px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 64px;
+    }
+
+    .cover-tag {
+      font-size: 13px;
+      text-transform: uppercase;
+      letter-spacing: 0.25em;
+      color: var(--muted);
+      font-weight: 600;
+      margin-bottom: 24px;
+      display: block;
+    }
+
+    .cover-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 64px;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      color: var(--charcoal);
+      margin-bottom: 14px;
+    }
+
+    .cover-subtitle {
+      font-size: 16px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--muted);
+      font-weight: 500;
+      margin-bottom: 40px;
+    }
+
+    .cover-logo-box {
+      display: inline-block;
+      padding: 36px 64px;
+      background: #fff;
+      border: 1px solid var(--border);
+      margin-top: 20px;
+    }
+
+    /* Section Styling */
+    .section {
+      margin-bottom: 72px;
+      page-break-inside: avoid;
+    }
+
+    .section-num {
+      font-size: 13px;
+      letter-spacing: 0.2em;
+      color: var(--gold);
+      text-transform: uppercase;
+      font-weight: 700;
+      margin-bottom: 8px;
+      display: block;
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 38px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      color: var(--charcoal);
+      margin-bottom: 18px;
+    }
+
+    .section-desc {
+      font-size: 16px;
+      color: var(--muted);
+      width: 100%;
+      margin-bottom: 28px;
+      line-height: 1.7;
+    }
+
+    /* Grid Displays */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 36px 28px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .card.dark {
+      background: var(--charcoal);
+      border-color: var(--charcoal);
+    }
+
+    .card.burgundy {
+      background: var(--burgundy);
+      border-color: var(--burgundy);
+    }
+
+    .card-label {
+      font-size: 13px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-weight: 600;
+      color: var(--muted);
+      margin-top: 20px;
+    }
+
+    .card.dark .card-label, .card.burgundy .card-label {
+      color: #FFFFFF;
+      font-weight: 500;
+    }
+
+    /* Technical Specs / Proportions */
+    .spec-diagram {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 48px 24px;
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      margin-bottom: 24px;
+    }
+
+    .spec-grid-overlay {
+      position: relative;
+      padding: 36px 56px;
+      border: 2px dashed #8A6518;
+      background: rgba(138, 101, 24, 0.06);
+    }
+
+    .spec-grid-overlay::before {
+      content: 'Margem de Segurança X = Altura da Tagline';
+      position: absolute;
+      top: -12px;
+      left: 16px;
+      background: #fff;
+      padding: 0 10px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+    }
+
+    /* Rules Lists (Do / Don't) */
+    .rules-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+    }
+
+    .rule-box {
+      background: #fff;
+      border: 1px solid var(--border);
+      padding: 28px;
+    }
+
+    .rule-title {
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-bottom: 18px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .rule-title.prohibited {
+      color: #8B0000;
+    }
+
+    .rule-title.permitted {
+      color: #1B5E20;
+    }
+
+    .rule-list {
+      list-style: none;
+      font-size: 15px;
+      color: var(--text-main);
+    }
+
+    .rule-list li {
+      margin-bottom: 12px;
+      padding-left: 20px;
+      position: relative;
+      line-height: 1.6;
+    }
+
+    .rule-list li::before {
+      content: '•';
+      position: absolute;
+      left: 0;
+      color: var(--charcoal);
+      font-weight: bold;
+      font-size: 18px;
+      line-height: 1;
+      top: 0;
+    }
+
+    /* Color Swatches */
+    .color-swatches {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .swatch {
+      background: #fff;
+      border: 1px solid var(--border);
+      overflow: hidden;
+    }
+
+    .swatch-color {
+      height: 100px;
+      width: 100%;
+    }
+
+    .swatch-info {
+      padding: 20px;
+    }
+
+    .swatch-name {
+      font-size: 15px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--charcoal);
+      margin-bottom: 6px;
+    }
+
+    .swatch-hex {
+      font-size: 14px;
+      color: var(--muted);
+      font-family: monospace;
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    .swatch-detail {
+      font-size: 14px;
+      color: var(--text-main);
+      line-height: 1.5;
+    }
+
+    /* Responsive Screen Styles (Onda 4) */
+    @media (max-width: 768px) {
+      .container {
+        padding: 24px 16px;
+      }
+      .top-bar {
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .cover-title {
+        font-size: clamp(2rem, 8vw, 3.5rem);
+      }
+      .cover-logo-box {
+        padding: 24px;
+        max-width: 100%;
+      }
+      .cover-logo-box img,
+      .spec-grid-overlay img {
+        max-width: 100%;
+        height: auto;
+      }
+      .spec-grid-overlay {
+        padding: 24px 16px;
+        max-width: 100%;
+      }
+      .rules-grid,
+      .card-grid {
+        grid-template-columns: minmax(0, 1fr) !important;
+      }
+      footer {
+        flex-wrap: wrap !important;
+        gap: 12px !important;
+      }
+    }
+
+    /* Print Styles */
+    @media print {
+      body {
+        background: #fff;
+      }
+      .top-bar {
+        display: none;
+      }
+      .container {
+        max-width: 100%;
+        padding: 0;
+      }
+      .section {
+        page-break-inside: avoid;
+        margin-bottom: 40px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Action Bar -->
+    <header class="top-bar">
+      <div>
+        <a href="./index.html" class="btn-action btn-outline">← Voltar para a Vitrine</a>
+      </div>
+      <div style="display: flex; gap: 12px;">
+        <button onclick="window.print()" class="btn-action">
+          Baixar / Imprimir PDF (A4)
+        </button>
+      </div>
+    </header>
+
+    <!-- Cover Page -->
+    <div class="cover">
+      <span class="cover-tag">Manual Simplificado de Identidade Visual • V 1.0</span>
+      <h1 class="cover-title">DELORE</h1>
+      <p class="cover-subtitle">Guia Oficial de Uso da Marca &amp; Diretrizes Tipográficas</p>
+      
+      <div class="cover-logo-box">
+        <img src="./logo-delore.svg" alt="DELORE - Fashion till you" style="height: 72px; width: auto;" />
+      </div>
+    </div>
+
+    <!-- 01. Identidade & Conceito -->
+    <section class="section">
+      <span class="section-num">01 / Conceito</span>
+      <h2 class="section-title">A Identidade Visual</h2>
+      <p class="section-desc">
+        A DELORE combina a tradição da alta-costura com a leveza minimalista contemporânea. O logotipo utiliza tipografia clássica serifada de transição em caixa alta com kerning expandido, transmitindo sobriedade, atemporalidade e elegância refinada para o segmento de moda feminina autoral e consultoria direta de estilo.
+      </p>
+    </section>
+
+    <!-- 02. Assinatura Principal & Variações -->
+    <section class="section">
+      <span class="section-num">02 / Aplicações</span>
+      <h2 class="section-title">Versões do Logotipo</h2>
+      <p class="section-desc">
+        O logotipo oficial é composto pelo nome DELORE em caixa alta e pela assinatura institucional <em>Fashion till you</em> logo abaixo. Ambas as partes devem ser preservadas em conjunto na proporção exata.
+      </p>
+
+      <div class="card-grid">
+        <div class="card">
+          <img src="./logo-delore.svg" alt="Logotipo Positivo" style="height: 64px; width: auto;" />
+          <span class="card-label">Versão Principal (Fundos Claros / Off-White)</span>
+        </div>
+        <div class="card dark">
+          <img src="./logo-delore-white.svg" alt="Logotipo Negativo" style="height: 64px; width: auto;" />
+          <span class="card-label">Versão Negativa (Fundo Carvão / Fotográfico)</span>
+        </div>
+        <div class="card burgundy">
+          <img src="./logo-delore-white.svg" alt="Logotipo em Fundo Vinho" style="height: 64px; width: auto;" />
+          <span class="card-label">Versão Especial (Fundo Vinho / Promocional)</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03. Área de Não Interferência (Margens de Segurança) -->
+    <section class="section">
+      <span class="section-num">03 / Especificações Técnicas</span>
+      <h2 class="section-title">Margem de Segurança &amp; Redução</h2>
+      <p class="section-desc">
+        Para assegurar a legibilidade e a integridade da marca, nenhuma tipografia, elemento decorativo ou corte deve invadir a margem mínima de segurança ao redor do logotipo.
+      </p>
+
+      <div class="spec-diagram">
+        <div class="spec-grid-overlay">
+          <img src="./logo-delore.svg" alt="DELORE com grid" style="height: 60px; width: auto;" />
+        </div>
+        <span class="card-label" style="margin-top: 16px;">
+          Margem de segurança X = altura da tagline "Fashion till you". Deve ser preservada em todos os 4 lados.
+        </span>
+      </div>
+
+      <div class="card-grid" style="grid-template-columns: 1fr 1fr;">
+        <div class="card" style="align-items: flex-start; text-align: left;">
+          <strong style="font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; color: var(--charcoal);">Tamanho Mínimo Digital</strong>
+          <p style="font-size: 15px; color: var(--muted); margin-bottom: 12px; line-height: 1.5;">Largura mínima em telas e interfaces para preservar a leitura de <em>Fashion till you</em>:</p>
+          <code style="font-size: 15px; font-weight: 700; color: var(--charcoal); background: var(--bg-cream); padding: 6px 10px; border: 1px solid var(--border);">130px de largura</code>
+        </div>
+        <div class="card" style="align-items: flex-start; text-align: left;">
+          <strong style="font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; color: var(--charcoal);">Tamanho Mínimo Impresso</strong>
+          <p style="font-size: 15px; color: var(--muted); margin-bottom: 12px; line-height: 1.5;">Largura mínima para etiquetas, caixas e papelaria em offset:</p>
+          <code style="font-size: 15px; font-weight: 700; color: var(--charcoal); background: var(--bg-cream); padding: 6px 10px; border: 1px solid var(--border);">32 mm de largura</code>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04. Paleta Cromática Institucional -->
+    <section class="section">
+      <span class="section-num">04 / Cores</span>
+      <h2 class="section-title">Paleta Cromática Oficial</h2>
+      <p class="section-desc">
+        Cores nobres e contidas inspiradas em tecidos orgânicos, couro natural e banhos de ouro.
+      </p>
+
+      <div class="color-swatches">
+        <div class="swatch">
+          <div class="swatch-color" style="background-color: #313131;"></div>
+          <div class="swatch-info">
+            <p class="swatch-name">Carvão Delore</p>
+            <p class="swatch-hex">#313131</p>
+            <p class="swatch-detail">Cor primária do logotipo e textos principais.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="swatch-color" style="background-color: #8C8C8C;"></div>
+          <div class="swatch-info">
+            <p class="swatch-name">Cinza Tagline</p>
+            <p class="swatch-hex">#8C8C8C</p>
+            <p class="swatch-detail">Cor oficial da assinatura "Fashion till you".</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="swatch-color" style="background-color: #F7F6F2; border-bottom: 1px solid var(--border);"></div>
+          <div class="swatch-info">
+            <p class="swatch-name">Areia Editorial</p>
+            <p class="swatch-hex">#F7F6F2</p>
+            <p class="swatch-detail">Fundo editorial de respiro e packaging.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="swatch-color" style="background-color: #750E40;"></div>
+          <div class="swatch-info">
+            <p class="swatch-name">Vinho Promo</p>
+            <p class="swatch-hex">#750E40</p>
+            <p class="swatch-detail">Cor de acento para vouchers e campanhas.</p>
+          </div>
+        </div>
+
+        <div class="swatch">
+          <div class="swatch-color" style="background-color: #D95B00;"></div>
+          <div class="swatch-info">
+            <p class="swatch-name">Âmbar Verão</p>
+            <p class="swatch-hex">#D95B00</p>
+            <p class="swatch-detail">Acento solar das campanhas de Alto Verão e acessórios.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05. Diretrizes de Uso Incorreto -->
+    <section class="section">
+      <span class="section-num">05 / Governança</span>
+      <h2 class="section-title">Usos Permitidos &amp; Proibições</h2>
+      <p class="section-desc">
+        A integridade visual protege o valor percebido da marca. Siga rigorosamente as instruções abaixo em qualquer peça ou suporte.
+      </p>
+
+      <div class="rules-grid">
+        <div class="rule-box">
+          <span class="rule-title prohibited"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg> O que NUNCA fazer</span>
+          <ul class="rule-list">
+            <li>Não distorcer a proporção vertical ou horizontal das letras.</li>
+            <li>Não alterar a família tipográfica serifada do logotipo.</li>
+            <li>Não separar a assinatura <em>Fashion till you</em> do nome principal sem autorização prévia.</li>
+            <li>Não aplicar sombras projetadas pesadas, chanfros ou efeitos 3D no logotipo.</li>
+            <li>Não rotacionar ou inclinar o logotipo em diagonais.</li>
+            <li>Não aplicar o logotipo preto sobre fundos escuros de baixo contraste.</li>
+          </ul>
+        </div>
+
+        <div class="rule-box">
+          <span class="rule-title permitted"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg> Usos Recomendados</span>
+          <ul class="rule-list">
+            <li>Sempre manter o logotipo alinhado horizontalmente com respiro generoso ao redor.</li>
+            <li>Utilizar sobre fundos brancos, off-white ou superfícies de papel com texturas naturais.</li>
+            <li>Em fundos fotográficos, garantir que a imagem tenha contraste suficiente e não haja interferência no rosto de modelos.</li>
+            <li>Utilizar o monograma "D" em caixa quadrada (#313131) apenas para favicon e avatares de redes sociais.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rodapé do Manual -->
+    <footer style="padding-top: 32px; border-top: 1px solid var(--border); display: flex; justify-content: space-between; align-items: center; font-size: 14px; font-weight: 500; color: var(--muted);">
+      <p>© DELORE — Todos os direitos reservados.</p>
+      <p>www.delore.com.br • contato@delore.com.br</p>
+    </footer>
+  </div>
+</body>
+</html>

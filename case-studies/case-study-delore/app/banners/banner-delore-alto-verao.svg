@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440" role="img" aria-label="DELORE - Alto Verão Lançamento">
+  <defs>
+    <linearGradient id="leftWarmOverlay" x1="0%" y1="0%" x2="65%" y2="0%">
+      <stop offset="0%" stop-color="#381805" stop-opacity="0.72" />
+      <stop offset="55%" stop-color="#381805" stop-opacity="0.28" />
+      <stop offset="100%" stop-color="#381805" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="bottomWarmBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E0C02" stop-opacity="0.78" />
+      <stop offset="100%" stop-color="#3D1A04" stop-opacity="0.88" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fotografia Editorial: Moça correndo na praia ao pôr do sol com biquíni e saída de praia -->
+  <image
+    href="./photo-alto-verao.webp"
+    x="0"
+    y="-110"
+    width="1100"
+    height="614"
+    preserveAspectRatio="xMidYMid slice"
+  />
+
+  <!-- Vinheta Quente de Leitura à Esquerda -->
+  <rect width="1100" height="440" fill="url(#leftWarmOverlay)" />
+
+  <!-- Selo Sazonal Superior -->
+  <rect x="56" y="48" width="168" height="28" fill="#FFFFFF" fill-opacity="0.18" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="1" />
+  <text x="140" y="66" text-anchor="middle" fill="#FFFFFF" font-family="'Inter', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3">COLEÇÃO RESORT</text>
+
+  <!-- Título Principal: Alto Verão LANÇAMENTO -->
+  <text x="54" y="168" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="92" font-weight="400" letter-spacing="1">Alto Verão</text>
+  <text x="58" y="218" fill="#FFF3D6" font-family="'Inter', Arial, sans-serif" font-size="28" font-weight="300" letter-spacing="14">LANÇAMENTO</text>
+
+  <!-- Assinatura da Marca à Esquerda -->
+  <line x1="58" y1="246" x2="140" y2="246" stroke="#FFE099" stroke-width="1.5" />
+  <text x="58" y="278" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="22" letter-spacing="3">DELORE</text>
+  <text x="172" y="278" fill="#FFE8B8" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" letter-spacing="1.5">Fashion till you</text>
+
+  <!-- Faixa Inferior de Contato (Mesmas informações originais) -->
+  <rect x="520" y="330" width="540" height="84" fill="url(#bottomWarmBar)" stroke="#FFD280" stroke-opacity="0.35" stroke-width="1" />
+  <text x="1032" y="368" text-anchor="end" fill="#FFFFFF" font-family="'Inter', Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="2.5">(11) 9 0000-0000</text>
+  <text x="1032" y="398" text-anchor="end" fill="#FFE6B3" font-family="'Inter', Arial, sans-serif" font-size="19" font-weight="400" letter-spacing="1.5">contato@delore.com.br</text>
+</svg>

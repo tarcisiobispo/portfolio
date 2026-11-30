@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 440" width="1100" height="440" role="img" aria-label="Ticket Promocional DELORE - Fashion till you - off 20% somente nas peças marcadas">
+  <defs>
+    <!-- Máscara de Recorte com Picotes de Ticket / Voucher de Luxo -->
+    <mask id="ticketCutoutMask">
+      <rect x="28" y="24" width="1044" height="392" rx="12" fill="#FFFFFF" />
+      <!-- Entalhes Circulares nos 4 Cantos Externos -->
+      <circle cx="28" cy="24" r="22" fill="#000000" />
+      <circle cx="1072" cy="24" r="22" fill="#000000" />
+      <circle cx="28" cy="416" r="22" fill="#000000" />
+      <circle cx="1072" cy="416" r="22" fill="#000000" />
+      <!-- Entalhes Semicirculares nas Laterais (Meio do Bilhete) -->
+      <circle cx="28" cy="220" r="26" fill="#000000" />
+      <circle cx="1072" cy="220" r="26" fill="#000000" />
+      <!-- Picote Duplo na Linha Tracejada do Canhoto (x = 710) -->
+      <circle cx="710" cy="24" r="20" fill="#000000" />
+      <circle cx="710" cy="416" r="20" fill="#000000" />
+    </mask>
+
+    <linearGradient id="wineRightFade" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#4A0726" stop-opacity="0" />
+      <stop offset="48%" stop-color="#4A0726" stop-opacity="0.72" />
+      <stop offset="68%" stop-color="#420521" stop-opacity="0.98" />
+      <stop offset="100%" stop-color="#36031A" stop-opacity="1" />
+    </linearGradient>
+  </defs>
+
+  <!-- Fundo Neutro Editorial por trás do Ticket -->
+  <rect width="1100" height="440" fill="#F4F1EC" />
+
+  <!-- Corpo Principal do Ticket com Picotes Recortados -->
+  <g mask="url(#ticketCutoutMask)">
+    <!-- Base Vinho Profundo -->
+    <rect x="28" y="24" width="1044" height="392" fill="#52082B" />
+
+    <!-- Fotografia Editorial da Modelo em Estúdio Vinho à Esquerda -->
+    <image
+      href="./photo-off20.webp"
+      x="28"
+      y="0"
+      width="780"
+      height="440"
+      preserveAspectRatio="xMidYMid slice"
+    />
+
+    <!-- Transição Suave para o Canhoto do Ticket à Direita -->
+    <rect x="28" y="24" width="1044" height="392" fill="url(#wineRightFade)" />
+
+    <!-- Moldura Interna Dourada Estilo Voucher Boutique -->
+    <rect x="46" y="42" width="1008" height="356" fill="none" stroke="#E5C384" stroke-opacity="0.45" stroke-width="1.2" />
+
+    <!-- Lado Esquerdo Superior: Marca DELORE — Fashion till you -->
+    <rect x="68" y="64" width="286" height="106" fill="#2D0316" fill-opacity="0.72" stroke="#E5C384" stroke-opacity="0.4" stroke-width="1" />
+    <text x="211" y="116" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="46" font-weight="400" letter-spacing="4">DELORE</text>
+    <text x="211" y="148" text-anchor="middle" fill="#E8D2DC" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="400" letter-spacing="2.2">Fashion till you</text>
+
+    <!-- Selo Inferior Esquerdo: VIP VOUCHER -->
+    <text x="70" y="376" fill="#E5C384" font-family="'Inter', Arial, sans-serif" font-size="11" font-weight="600" letter-spacing="3.5">TICKET PROMOCIONAL EXCLUSIVO • ATENDIMENTO WHATSAPP</text>
+
+    <!-- Linha Pontilhada de Destacar o Ticket (Picote em x = 710) -->
+    <line x1="710" y1="44" x2="710" y2="396" stroke="#E5C384" stroke-opacity="0.65" stroke-width="2" stroke-dasharray="7 7" />
+
+    <!-- Lado Direito (Canhoto do Ticket): OFF 20% + Contatos -->
+    <text x="882" y="86" text-anchor="middle" fill="#E5C384" font-family="'Inter', Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="4">VOUCHER DE DESCONTO</text>
+
+    <!-- Caixa de Destaque OFF 20% -->
+    <rect x="742" y="104" width="280" height="142" fill="#2A0214" stroke="#E5C384" stroke-opacity="0.55" stroke-width="1.2" />
+    <text x="882" y="186" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="68" font-weight="700" letter-spacing="1">off 20%</text>
+    <text x="882" y="220" text-anchor="middle" fill="#F2DCE6" font-family="'Inter', Arial, sans-serif" font-size="13" font-weight="400" letter-spacing="1.5">somente nas peças marcadas</text>
+
+    <!-- Código de Barras Estilizado de Ticket no Canhoto -->
+    <g fill="#E5C384" opacity="0.45" transform="translate(762, 264)">
+      <rect x="0" y="0" width="3" height="22" />
+      <rect x="7" y="0" width="1.5" height="22" />
+      <rect x="12" y="0" width="4" height="22" />
+      <rect x="20" y="0" width="2" height="22" />
+      <rect x="26" y="0" width="1.5" height="22" />
+      <rect x="32" y="0" width="5" height="22" />
+      <rect x="41" y="0" width="2" height="22" />
+      <rect x="47" y="0" width="3" height="22" />
+      <rect x="54" y="0" width="1.5" height="22" />
+      <rect x="60" y="0" width="4" height="22" />
+      <text x="76" y="15" fill="#E5C384" font-family="monospace" font-size="12" letter-spacing="2">DELORE-OFF20</text>
+    </g>
+
+    <!-- Telefone e E-mail no Canhoto (Mesmas Informações Originais) -->
+    <text x="1022" y="336" text-anchor="end" fill="#FFFFFF" font-family="'Inter', Arial, sans-serif" font-size="25" font-weight="800" letter-spacing="2">(11) 9 0000-0000</text>
+    <text x="1022" y="366" text-anchor="end" fill="#F2DCE6" font-family="'Inter', Arial, sans-serif" font-size="18" font-weight="400" letter-spacing="1.2">contato@delore.com.br</text>
+  </g>
+</svg>

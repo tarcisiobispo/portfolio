@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 580" width="1200" height="580" role="img" aria-labelledby="uxw-title uxw-desc">
+  <title id="uxw-title">Arquitetura de UX Writing Preventivo — TALIPARTS</title>
+  <desc id="uxw-desc">Comparativo editorial entre o fluxo convencional de anúncios sem precisão técnica e o sistema TALIPARTS de UX Writing preventivo e autoatendimento, resultando em menos 30 por cento de devoluções técnicas e margem protegida.</desc>
+
+  <defs>
+    <style>
+      .paper { fill: #FAFAF9; stroke: #DDD7CE; stroke-width: 1; }
+      .rule-strong { stroke: #1F2933; stroke-width: 2; }
+      .rule-thin { stroke: #DDD7CE; stroke-width: 1; }
+      .rule-subtle { stroke: #E8E3DC; stroke-width: 1; }
+
+      .kicker { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 11px; font-weight: 700; fill: #52606D; letter-spacing: 1.4px; }
+      .doc-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 26px; font-weight: 700; fill: #1F2933; letter-spacing: -0.3px; }
+      .doc-meta { font-family: 'Source Sans 3', system-ui, -apple-system, sans-serif; font-size: 12px; font-weight: 600; fill: #616E7C; letter-spacing: 0.6px; }
+
+      .col-eyebrow-risk { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #8B2635; letter-spacing: 1.2px; }
+      .col-eyebrow-safe { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #1B4D3E; letter-spacing: 1.2px; }
+      .col-title { font-family: 'Source Serif 4', Georgia, serif; font-size: 19px; font-weight: 700; fill: #1F2933; }
+
+      .step-num-risk { font-family: 'Source Serif 4', Georgia, serif; font-size: 16px; font-weight: 700; fill: #8B2635; }
+      .step-num-safe { font-family: 'Source Serif 4', Georgia, serif; font-size: 16px; font-weight: 700; fill: #1B4D3E; }
+      .step-label { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #52606D; letter-spacing: 0.9px; }
+      .step-body { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 13.5px; font-weight: 400; fill: #323F4B; }
+      .step-body-strong-risk { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #7A1E2C; }
+      .step-body-strong-safe { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 13.5px; font-weight: 700; fill: #153E32; }
+      .step-quote { font-family: 'Source Serif 4', Georgia, serif; font-size: 13.5px; font-style: italic; fill: #3E4C59; }
+
+      .footer-risk { fill: #F6ECEE; }
+      .footer-safe { fill: #EBF3F0; }
+      .footer-label-risk { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #8B2635; letter-spacing: 1.1px; }
+      .footer-label-safe { font-family: 'Source Sans 3', system-ui, sans-serif; font-size: 11px; font-weight: 700; fill: #1B4D3E; letter-spacing: 1.1px; }
+      .footer-value-risk { font-family: 'Source Serif 4', Georgia, serif; font-size: 16px; font-weight: 700; fill: #691724; }
+      .footer-value-safe { font-family: 'Source Serif 4', Georgia, serif; font-size: 16px; font-weight: 700; fill: #12362B; }
+    </style>
+  </defs>
+
+  <!-- Folha Editorial -->
+  <rect class="paper" x="0.5" y="0.5" width="1199" height="579" rx="4"/>
+
+  <!-- Filete Superior -->
+  <line class="rule-strong" x1="48" y1="36" x2="1152" y2="36"/>
+
+  <!-- Cabeçalho Editorial -->
+  <text class="kicker" x="48" y="60">CONTENT DESIGN &amp; ERROR PREVENTION MATRIX</text>
+  <text class="doc-meta" x="1152" y="60" text-anchor="end">ESTUDO DE CASO · TALIPARTS</text>
+  <text class="doc-title" x="48" y="92">Arquitetura de UX Writing Preventivo (Anti-Devolução)</text>
+  <line class="rule-thin" x1="48" y1="112" x2="1152" y2="112"/>
+
+  <!-- Divisor Vertical Central -->
+  <line class="rule-thin" x1="600" y1="132" x2="600" y2="536"/>
+
+  <!-- ========================================================= -->
+  <!-- COLUNA ESQUERDA: FLUXO CONVENCIONAL                       -->
+  <!-- ========================================================= -->
+  <g transform="translate(48, 136)">
+    <text class="col-eyebrow-risk" x="0" y="14">ANTES · RISCO OPERACIONAL</text>
+    <text class="col-title" x="0" y="38">Fluxo Amador (Copy Persuasiva Vazia)</text>
+    <line x1="0" y1="52" x2="520" y2="52" stroke="#8B2635" stroke-width="1.5"/>
+
+    <!-- Etapa 01 -->
+    <text class="step-num-risk" x="0" y="84">01</text>
+    <text class="step-label" x="34" y="82">ANÚNCIO SEM PRECISÃO TÉCNICA</text>
+    <text class="step-quote" x="34" y="106">"Rádio top, o melhor do mercado, compre já! Serve em tudo!"</text>
+    <line class="rule-subtle" x1="0" y1="126" x2="520" y2="126"/>
+
+    <!-- Etapa 02 -->
+    <text class="step-num-risk" x="0" y="156">02</text>
+    <text class="step-label" x="34" y="154">O ERRO PREVISÍVEL DO USUÁRIO (FRICÇÃO)</text>
+    <text class="step-body" x="34" y="178">— Pluga o rádio 12V em caminhão 24V (queima instantânea do fusível)</text>
+    <text class="step-body" x="34" y="198">— Tenta espelhamento do Waze na USB frontal usando cabo paralelo</text>
+    <line class="rule-subtle" x1="0" y1="218" x2="520" y2="218"/>
+
+    <!-- Etapa 03 -->
+    <text class="step-num-risk" x="0" y="248">03</text>
+    <text class="step-label" x="34" y="246">IMPACTO DESTRUTIVO NO NEGÓCIO &amp; REPUTAÇÃO</text>
+    <text class="step-body" x="34" y="270">— Abertura de reclamação: "Produto veio com defeito / não funciona"</text>
+    <text class="step-body" x="34" y="290">— Custo de frete reverso (R$ 25 a R$ 45) consome toda a margem</text>
+    <text class="step-body-strong-risk" x="34" y="310">— Queda do Termômetro do Mercado Livre de Verde para Amarelo</text>
+
+    <!-- Resultado Esquerda -->
+    <rect class="footer-risk" x="0" y="336" width="520" height="64" rx="2"/>
+    <line x1="0" y1="336" x2="520" y2="336" stroke="#8B2635" stroke-width="2"/>
+    <text class="footer-label-risk" x="20" y="360">RESULTADO OPERACIONAL</text>
+    <text class="footer-value-risk" x="20" y="384">Caixa negativo e conta em risco de bloqueio</text>
+  </g>
+
+  <!-- ========================================================= -->
+  <!-- COLUNA DIREITA: SISTEMA TALIPARTS                         -->
+  <!-- ========================================================= -->
+  <g transform="translate(632, 136)">
+    <text class="col-eyebrow-safe" x="0" y="14">DEPOIS · BLINDAGEM DE MARGEM</text>
+    <text class="col-title" x="0" y="38">Sistema TALIPARTS (UX Writing &amp; Autoatendimento)</text>
+    <line x1="0" y1="52" x2="520" y2="52" stroke="#1B4D3E" stroke-width="1.5"/>
+
+    <!-- Etapa 01 -->
+    <text class="step-num-safe" x="0" y="84">01</text>
+    <text class="step-label" x="34" y="82">MICROCOPY PREVENTIVA ANTES DO CHECKOUT</text>
+    <text class="step-quote" x="34" y="104">"Exclusivo 12V com fusível 10A. Espelhamento opera exclusivamente</text>
+    <text class="step-quote" x="34" y="122">conectando o cabo original na porta USB traseira do aparelho."</text>
+    <line class="rule-subtle" x1="0" y1="138" x2="520" y2="138"/>
+
+    <!-- Etapa 02 -->
+    <text class="step-num-safe" x="0" y="164">02</text>
+    <text class="step-label" x="34" y="162">"TEXTO LEGAL" MODULAR DE 8 PONTOS (SELF-SERVICE)</text>
+    <text class="step-body" x="34" y="186">— Guia de rastreio direto no menu: Minhas Compras &gt; Acompanhar</text>
+    <text class="step-body" x="34" y="206">— Instrução de cancelamento em rota: "Recuse a entrega ao carteiro"</text>
+    <line class="rule-subtle" x1="0" y1="224" x2="520" y2="224"/>
+
+    <!-- Etapa 03 -->
+    <text class="step-num-safe" x="0" y="252">03</text>
+    <text class="step-label" x="34" y="250">IMPACTO PROTETIVO NO NEGÓCIO &amp; UX</text>
+    <text class="step-body" x="34" y="274">— -30% de devoluções técnicas por erro de instalação ou chicote</text>
+    <text class="step-body" x="34" y="294">— Zero mediação de litígio no marketplace (recusa limpa sem custo)</text>
+    <text class="step-body-strong-safe" x="34" y="314">— Blindagem definitiva do Termômetro Verde no Mercado Livre</text>
+
+    <!-- Resultado Direita -->
+    <rect class="footer-safe" x="0" y="336" width="520" height="64" rx="2"/>
+    <line x1="0" y1="336" x2="520" y2="336" stroke="#1B4D3E" stroke-width="2"/>
+    <text class="footer-label-safe" x="20" y="360">RESULTADO OPERACIONAL</text>
+    <text class="footer-value-safe" x="20" y="384">Margem protegida e zero disputa no marketplace</text>
+  </g>
+</svg>

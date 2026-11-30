@@ -1,0 +1,420 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Tarcisio Bispo de Araujo">
+    <title>TALIPARTS: Discovery de Portfólio e Benchmark Competitivo | Tarcisio Bispo de Araujo</title>
+    <meta name="description" content="Apêndice técnico web do Case Study TALIPARTS: auditoria de 6 fabricantes, triagem de +100 SKUs em 4 clusters e amostra reconciliada de 10 SKUs-âncora (Clássico 11,5% vs. Premium 16,5%).">
+
+    <link rel="icon" type="image/webp" href="../../../favicon_uxproduct.webp">
+    <link rel="icon" type="image/png" href="../../../favicon_uxproduct.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="stylesheet" href="../../../css/case-study-style.css">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Source+Sans+3:ital,wght@0,400;0,600;0,700;0,800;1,400&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;0,8..60,700;1,8..60,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../../../css/taliparts-case.css">
+    <script src="../../../scripts/theme-init.js"></script>
+    <style>
+        .disc-tabs {
+            display: grid;
+            grid-template-columns: repeat(3, minmax(0, 1fr));
+            gap: 6px;
+            padding: 6px;
+            background: #F1F5F9;
+            border: 1px solid #E2E8F0;
+            border-radius: 10px;
+            margin: 0 0 2rem 0;
+        }
+        @media (max-width: 720px) {
+            .disc-tabs { grid-template-columns: 1fr; }
+        }
+        .disc-tab-btn {
+            border: 1px solid transparent;
+            background: transparent;
+            border-radius: 7px;
+            padding: 0.7rem 1rem;
+            font-family: var(--font-sans);
+            font-size: 0.86rem;
+            font-weight: 700;
+            color: #475569;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            gap: 0.55rem;
+            transition: all 0.18s ease;
+            text-align: left;
+        }
+        .disc-tab-btn:hover {
+            background: rgba(255, 255, 255, 0.7);
+            color: #0F172A;
+        }
+        .disc-tab-btn.active {
+            background: #FFFFFF;
+            color: #0F172A;
+            border-color: rgba(13, 110, 122, 0.35);
+            box-shadow: 0 2px 6px rgba(15, 23, 42, 0.08);
+        }
+        .disc-tab-num {
+            font-family: var(--font-mono);
+            font-size: 0.72rem;
+            font-weight: 800;
+            color: #0D6E7A;
+            background: rgba(13, 110, 122, 0.1);
+            padding: 2px 7px;
+            border-radius: 5px;
+        }
+        .disc-panel {
+            display: none;
+            animation: fadeInSim 0.25s ease-out;
+        }
+        .disc-panel.active {
+            display: block;
+        }
+    </style>
+</head>
+<body data-case="taliparts-discovery">
+    <a class="skip-link" href="#conteudo">Pular para conteúdo</a>
+
+    <nav class="site-nav site-nav--light" role="navigation" aria-label="Navegação principal">
+        <div class="site-nav__inner">
+            <a href="../../../" class="site-nav__brand">Tarcisio Bispo de Araujo</a>
+            <button class="site-nav__toggle" aria-label="Menu" aria-expanded="false">
+                <span class="site-nav__toggle-icon"></span>
+            </button>
+            <ul class="site-nav__menu">
+                <li><a href="../" class="site-nav__link">&larr; Voltar ao Case TALIPARTS</a></li>
+                <li><a href="../../../sobre/" class="site-nav__link">Sobre</a></li>
+                <li><a href="../../../contato/" class="site-nav__link">Contato</a></li>
+                <li>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Alternar tema de cor" title="Alternar tema claro/escuro">
+                        <svg class="theme-toggle__icon theme-toggle__icon--sun" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                            <circle cx="12" cy="12" r="5"></circle>
+                            <line x1="12" y1="1" x2="12" y2="3"></line>
+                            <line x1="12" y1="21" x2="12" y2="23"></line>
+                            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                            <line x1="1" y1="12" x2="3" y2="12"></line>
+                            <line x1="21" y1="12" x2="23" y2="12"></line>
+                            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                        </svg>
+                        <svg class="theme-toggle__icon theme-toggle__icon--moon" viewBox="0 0 24 24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+                        </svg>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="container" id="conteudo">
+        <div class="case-breadcrumb">
+            <a href="../">&larr; Case Principal: TALIPARTS</a>
+        </div>
+        <header class="case-header">
+            <p class="case-header__kicker">TALIPARTS &middot; Sub-case</p>
+            <h1>Discovery de Portfólio e Benchmark Competitivo</h1>
+            <p class="case-subtitle">Alterne entre as 3 visões abaixo para inspecionar a auditoria de 6 fabricantes, o mapa de 4 clusters (+100 SKUs) e a DRE reconciliada dos 10 SKUs-âncora.</p>
+        </header>
+
+        <div class="content-body">
+            <article class="case-content">
+
+                <!-- SELETOR POR ABAS (ZERO ROLAGEM INFINITA) -->
+                <div class="disc-tabs" role="tablist" aria-label="Seções do Discovery">
+                    <button type="button" class="disc-tab-btn active" role="tab" aria-selected="true" onclick="selectDiscTab(0)">
+                        <span class="disc-tab-num">01</span>
+                        <span>Benchmark (6 Fabricantes)</span>
+                    </button>
+                    <button type="button" class="disc-tab-btn" role="tab" aria-selected="false" onclick="selectDiscTab(1)">
+                        <span class="disc-tab-num">02</span>
+                        <span>Mapa de Clusters (+100 SKUs)</span>
+                    </button>
+                    <button type="button" class="disc-tab-btn" role="tab" aria-selected="false" onclick="selectDiscTab(2)">
+                        <span class="disc-tab-num">03</span>
+                        <span>Amostra DRE (10 SKUs)</span>
+                    </button>
+                </div>
+
+                <!-- PAINEL 1: BENCHMARK COMPETITIVO -->
+                <section class="disc-panel active" data-disc-panel="0">
+                    <p class="case-study-text">
+                        Auditoria de 6 fabricantes no Mercado Livre confrontando custo atacado (BOM), risco técnico relatado em oficinas (RMA), certificação Anatel e margem líquida real.
+                    </p>
+
+                    <div class="benchmark-executive-panel">
+                        <div class="benchmark-lead-card">
+                            <div class="benchmark-lead-header">
+                                <div class="benchmark-lead-title-group">
+                                    <span class="benchmark-status-badge benchmark-status-badge--success">
+                                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true" focusable="false"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                        Marca Homologada (Carro-Chefe)
+                                    </span>
+                                    <h3 class="benchmark-lead-brand">Lelong &bull; Som &amp; Multimídia Automotiva</h3>
+                                    <p class="benchmark-lead-models">Modelos Homologados: LE-6303 (1-DIN) e LE-6312 (MP5 7" Touch)</p>
+                                </div>
+                                <div class="benchmark-lead-decision">
+                                    <span class="decision-label">Decisão Estratégica</span>
+                                    <p class="decision-text">Melhor equilíbrio entre margem líquida unitária, estabilidade de espelhamento e blindagem jurídica com certificação Anatel.</p>
+                                </div>
+                            </div>
+
+                            <div class="benchmark-metrics-grid">
+                                <div class="benchmark-metric-item">
+                                    <span class="metric-label">Margem Líquida</span>
+                                    <span class="metric-value metric-value--green">R$ 22,96 a R$ 157,00</span>
+                                    <span class="metric-sub">Por unidade vendida</span>
+                                </div>
+                                <div class="benchmark-metric-item">
+                                    <span class="metric-label">Risco Técnico (RMA)</span>
+                                    <span class="metric-value metric-value--green">Baixo</span>
+                                    <span class="metric-sub">Alta confiabilidade relatada</span>
+                                </div>
+                                <div class="benchmark-metric-item">
+                                    <span class="metric-label">Custo Atacado &rarr; Venda</span>
+                                    <span class="metric-value">R$ 68 &rarr; R$ 600</span>
+                                    <span class="metric-sub">Spread de precificação</span>
+                                </div>
+                                <div class="benchmark-metric-item">
+                                    <span class="metric-label">Conformidade Técnica</span>
+                                    <span class="metric-value">Anatel Oficial</span>
+                                    <span class="metric-sub">Chicote ISO 16 vias (ISO 10487) + 4 RCA</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="benchmark-cards-grid" style="margin-top:1.25rem;">
+                            <div class="benchmark-card benchmark-card--approved">
+                                <div class="benchmark-card-head">
+                                    <span class="benchmark-brand-name">IT-Blue</span>
+                                    <span class="benchmark-badge badge-blue">Aprovada em Eletrônicos</span>
+                                </div>
+                                <p class="benchmark-card-scope">Power Banks e Cabos Turbo &bull; Risco: Baixo</p>
+                                <p class="benchmark-card-diagnosis">Excelente para periféricos de giro rápido; em som automotivo, a Lelong ofereceu melhor lote mínimo.</p>
+                            </div>
+
+                            <div class="benchmark-card benchmark-card--monitored">
+                                <div class="benchmark-card-head">
+                                    <span class="benchmark-brand-name">Roadstar / H-Tech</span>
+                                    <span class="benchmark-badge badge-slate">Monitorada</span>
+                                </div>
+                                <p class="benchmark-card-scope">RS-404BR / HT-1122 CarPlay &bull; Risco: Baixo</p>
+                                <p class="benchmark-card-diagnosis">Ótima confiabilidade, mas o custo atacado (R$ 110–R$ 390) exigia capital de giro acima do orçamento inicial.</p>
+                            </div>
+
+                            <div class="benchmark-card benchmark-card--rejected">
+                                <div class="benchmark-card-head">
+                                    <span class="benchmark-brand-name">Knup</span>
+                                    <span class="benchmark-badge badge-amber">Reprovada por Risco</span>
+                                </div>
+                                <p class="benchmark-card-scope">KP-RA901 / KP-C19 &bull; Risco: Moderado</p>
+                                <p class="benchmark-card-diagnosis">Relatos recorrentes de ruído estático e superaquecimento de carcaça, ameaçando a reputação da conta.</p>
+                            </div>
+
+                            <div class="benchmark-card benchmark-card--rejected">
+                                <div class="benchmark-card-head">
+                                    <span class="benchmark-brand-name">Positron / Pioneer</span>
+                                    <span class="benchmark-badge badge-amber">Reprovada para Entrada</span>
+                                </div>
+                                <p class="benchmark-card-scope">MVH-98UB / SP2230BT &bull; Risco: Muito Baixo</p>
+                                <p class="benchmark-card-diagnosis">Guerra direta com grandes distribuidores espreme a margem líquida para 8%–11%, inviabilizando entrada.</p>
+                            </div>
+
+                            <div class="benchmark-card benchmark-card--discarded">
+                                <div class="benchmark-card-head">
+                                    <span class="benchmark-brand-name">Genéricos White-Label</span>
+                                    <span class="benchmark-badge badge-red">Descartada</span>
+                                </div>
+                                <p class="benchmark-card-scope">Modelos 7010B / 7018B &bull; Risco: Crítico</p>
+                                <p class="benchmark-card-diagnosis">Sem certificação Anatel e fiação fora do padrão ISO. Risco severo de suspensão de conta no ML.</p>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- PAINEL 2: OS 4 CLUSTERS DE DISCOVERY -->
+                <section class="disc-panel" data-disc-panel="1">
+                    <p class="case-study-text">
+                        Estratégia híbrida (Avantpro, Nubimetrics e ML Trends, 2022–2023) equilibrando eletrônicos de giro rápido com áudio automotivo e autopeças de margem blindada acima da trava de R$ 15,00.
+                    </p>
+
+                    <div class="cluster-cards-grid-4" style="margin:1.5rem 0;">
+                        <div class="cluster-mini-card">
+                            <span class="cluster-tag cluster-tag--eletronicos">Cluster 1</span>
+                            <h4>Eletrônicos &amp; Conectividade</h4>
+                            <p class="cluster-mini-desc">Power Banks 10k/20k, Cabos Tipo-C Turbo e Carregadores QC 3.0.</p>
+                            <div class="cluster-mini-kpis">
+                                <div><span class="kpi-label">Margem Real:</span> +18,2% a +24,8%</div>
+                                <div><span class="kpi-label">Papel:</span> <span class="badge-blue">Giro &amp; Reputação</span></div>
+                            </div>
+                        </div>
+                        <div class="cluster-mini-card">
+                            <span class="cluster-tag cluster-tag--mecanica">Cluster 2</span>
+                            <h4>Autopeças Curva A</h4>
+                            <p class="cluster-mini-desc">Retrovisores F800, Câmeras de Ré e mecânica pesada (Fase 2 sob demanda).</p>
+                            <div class="cluster-mini-kpis">
+                                <div><span class="kpi-label">Margem Real:</span> +18,0% a +26,0%</div>
+                                <div><span class="kpi-label">Papel:</span> <span class="badge-green">Demanda Orgânica</span></div>
+                            </div>
+                        </div>
+                        <div class="cluster-mini-card">
+                            <span class="cluster-tag cluster-tag--som">Cluster 3</span>
+                            <h4>Som &amp; Multimídia</h4>
+                            <p class="cluster-mini-desc">Rádio 1-DIN LE-6303 e Multimídia MP5 7" CarPlay LE-6312 homologados.</p>
+                            <div class="cluster-mini-kpis">
+                                <div><span class="kpi-label">Margem Real:</span> +15,4% a +26,2%</div>
+                                <div><span class="kpi-label">Papel:</span> <span class="badge-green">Carro-Chefe de Lucro</span></div>
+                            </div>
+                        </div>
+                        <div class="cluster-mini-card">
+                            <span class="cluster-tag cluster-tag--descartado">Cluster 4</span>
+                            <h4>Reprovados no Crivo</h4>
+                            <p class="cluster-mini-desc">Lâmpadas T10, Chaveiros, Umidificadores e Super LED (CONTRAN 970/2022).</p>
+                            <div class="cluster-mini-kpis">
+                                <div><span class="kpi-label">Critério:</span> Prejuízo, &lt; R$ 15 ou Vetado</div>
+                                <div><span class="kpi-label">Papel:</span> <span class="badge-red">Descarte</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- PAINEL 3: TABELA MESTRA RECONCILIADA (10 SKUs-ÂNCORA) -->
+                <section class="disc-panel" data-disc-panel="2">
+                    <p class="case-study-text">
+                        DRE fechada sob premissa única (ML Brasil 2º Sem/2023): <strong>Clássico 11,5% / Premium 16,5%</strong> + <strong>Simples Nacional 4,0%</strong> + Frete Mercado Envios Reputação Verde (50% desc. &ge; R$ 79).
+                    </p>
+
+                    <div class="benchmark-table-wrapper" style="margin:1.5rem 0;">
+                        <table class="benchmark-table">
+                            <thead>
+                                <tr>
+                                    <th>SKU / Kit (Cluster)</th>
+                                    <th>Venda</th>
+                                    <th>CMV</th>
+                                    <th>Emb. / Fixo</th>
+                                    <th>Frete ML</th>
+                                    <th>Lucro Clássico (11,5%)</th>
+                                    <th>Lucro Premium (16,5%)</th>
+                                    <th>Decisão</th>
+                                </tr>
+                            </thead>
+                            <tbody>
+                                <tr>
+                                    <td><strong>Kit Central LE-6312 + Câm. + Moldura</strong> (C3)</td>
+                                    <td>R$ 600,00</td><td>R$ 315,00</td><td>R$ 6,00</td><td>R$ 29,00</td>
+                                    <td><strong style="color:#047857;">+R$ 157,00 (26,2%)</strong></td>
+                                    <td>+R$ 127,00 (21,2%)</td>
+                                    <td><span class="badge-green">Aprovado (Kit Escala)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Central Multimídia LE-6312 Solo</strong> (C3)</td>
+                                    <td>R$ 409,00</td><td>R$ 249,00</td><td>R$ 6,00</td><td>R$ 27,65</td>
+                                    <td><strong style="color:#047857;">+R$ 62,95 (15,4%)</strong></td>
+                                    <td>+R$ 42,51 (10,4%)*</td>
+                                    <td><span class="badge-green">Aprovado (Só Clássico)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lote Clássico Automotivo</strong> (C3)</td>
+                                    <td>R$ 249,00</td><td>R$ 130,00</td><td>R$ 6,00</td><td>R$ 21,90</td>
+                                    <td><strong style="color:#047857;">+R$ 52,50 (21,1%)</strong></td>
+                                    <td>+R$ 40,05 (16,1%)</td>
+                                    <td><span class="badge-green">Aprovado (Kit)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Som 1-DIN Lelong LE-6303 Topo</strong> (C3)</td>
+                                    <td>R$ 179,90</td><td>R$ 80,00</td><td>R$ 6,00</td><td>R$ 19,40</td>
+                                    <td><strong style="color:#047857;">+R$ 46,61 (25,9%)</strong></td>
+                                    <td>+R$ 37,62 (20,9%)</td>
+                                    <td><span class="badge-green">Aprovado (Giro)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Power Bank 10.000mAh Homologado</strong> (C1)</td>
+                                    <td>R$ 118,00</td><td>R$ 48,00</td><td>R$ 6,00</td><td>R$ 19,00</td>
+                                    <td><strong style="color:#047857;">+R$ 26,71 (22,6%)</strong></td>
+                                    <td>+R$ 20,81 (17,6%)</td>
+                                    <td><span class="badge-blue">Aprovado (Reputação)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Som 1-DIN Lelong LE-6303 Base</strong> (C3)</td>
+                                    <td>R$ 140,00</td><td>R$ 68,00</td><td>R$ 6,00</td><td>R$ 19,40</td>
+                                    <td><strong style="color:#047857;">+R$ 24,90 (17,8%)</strong></td>
+                                    <td>+R$ 17,90 (12,8%)</td>
+                                    <td><span class="badge-green">Aprovado (Entrada)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Par Retrovisor Moto F800 M10</strong> (C2)</td>
+                                    <td>R$ 89,90</td><td>R$ 28,00</td><td>R$ 6,00</td><td>R$ 19,00</td>
+                                    <td><strong style="color:#047857;">+R$ 22,96 (25,5%)</strong></td>
+                                    <td>+R$ 18,47 (20,5%)</td>
+                                    <td><span class="badge-green">Aprovado (Curva A)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Suporte Magnético Neodímio &lt; R$ 79</strong> (C1)</td>
+                                    <td>R$ 39,90</td><td>R$ 16,00</td><td>R$ 8,00</td><td>R$ 0,00</td>
+                                    <td><strong style="color:#92400E;">+R$ 9,71 (24,3%)</strong></td>
+                                    <td>+R$ 7,72 (19,3%)</td>
+                                    <td><span class="badge-amber">Restrito a Kit (&lt; R$ 15)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Chaveiro Universal &lt; R$ 79</strong> (C4)</td>
+                                    <td>R$ 19,90</td><td>R$ 5,00</td><td>R$ 8,00</td><td>R$ 0,00</td>
+                                    <td><strong style="color:#991B1B;">+R$ 3,81 (19,1%)</strong></td>
+                                    <td>+R$ 2,82 (14,2%)</td>
+                                    <td><span class="badge-red">Reprovado (&lt; R$ 15)</span></td>
+                                </tr>
+                                <tr>
+                                    <td><strong>Lâmpadas Pingo T10 LED &lt; R$ 79</strong> (C4)</td>
+                                    <td>R$ 12,00</td><td>R$ 2,50</td><td>R$ 8,00</td><td>R$ 0,00</td>
+                                    <td><strong style="color:#991B1B;">-R$ 0,36 (-3,0%)</strong></td>
+                                    <td>-R$ 0,96 (-8,0%)</td>
+                                    <td><span class="badge-red">Reprovado (Prejuízo)</span></td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+
+                    <p class="audit-footnote">
+                        <strong>Notas Técnicas:</strong> *No anúncio Premium (16,5%), a LE-6312 avulsa cai para 10,4% (abaixo do piso de 12%), validando a priorização do Kit 2-DIN. <strong>Logística Reversa:</strong> no Mercado Livre (defeito/divergência), 1 devolução (~R$ 22,00) anula ~6 vendas do Chaveiro; na loja própria Nuvemshop (Art. 49 CDC, ~R$ 38,00), anula ~10 vendas.
+                    </p>
+                </section>
+
+                <nav class="case-study-nav" aria-label="Navegação entre estudos de caso">
+                    <div class="case-study-nav__center">
+                        <a href="../../../contato/" class="btn btn--primary">Quero conversar sobre este projeto</a>
+                    </div>
+                    <div class="case-study-nav__row">
+                        <a href="../" class="btn btn--ghost case-study-nav__prev">&larr; Estudo Anterior: TALIPARTS</a>
+                        <a href="../../case-study-taliparts-content/" class="btn btn--ghost case-study-nav__next">Próximo Estudo: TALIPARTS &middot; Content &rarr;</a>
+                    </div>
+                    <div class="case-study-nav__center">
+                        <a href="../../../" class="btn btn--ghost">Voltar à Galeria de Projetos</a>
+                    </div>
+                </nav>
+            </article>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-container">
+            <p>&copy; 2026 Tarcisio Bispo de Araujo. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../../../scripts/nav.js"></script>
+    <script>
+        function selectDiscTab(idx) {
+            var btns = document.querySelectorAll('.disc-tab-btn');
+            var panels = document.querySelectorAll('.disc-panel');
+            btns.forEach(function (b, i) {
+                var act = i === idx;
+                b.classList.toggle('active', act);
+                b.setAttribute('aria-selected', act ? 'true' : 'false');
+            });
+            panels.forEach(function (p, i) {
+                p.classList.toggle('active', i === idx);
+            });
+        }
+    </script>
+</body>
+</html>

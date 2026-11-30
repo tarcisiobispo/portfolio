@@ -6,15 +6,13 @@
 User-agent: *
 Allow: /
 
-# Diretórios Internos, Backups e Projetos em Rascunho
-Disallow: /Taliparts/
-Disallow: /case-studies/case-study-taliparts/
-Disallow: /case-studies/case-study-delore/
-Disallow: /backups-images/
-Disallow: /backups-html/
+# Templates e diretórios internos (caso existam em ambiente de teste)
+Disallow: /case-studies/microcase-template.html
 Disallow: /docs/
-Disallow: /FGV DIREITO GV/
-Disallow: /FGV%20DIREITO%20GV/
+Disallow: /backups-images/
+Disallow: /backups-cases/
+Disallow: /backups-html/
+Disallow: /.github/
 
 # Mapa do Site Oficial
 Sitemap: https://tarcisiobispo.github.io/portfolio/sitemap.xml

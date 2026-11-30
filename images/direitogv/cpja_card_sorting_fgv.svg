@@ -1,0 +1,152 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" width="1200" height="640" role="img" aria-labelledby="title desc">
+  <title id="title">Agrupamento Taxonômico (Card Sorting) - CPJA DIREITO GV</title>
+  <desc id="desc">Síntese esquemática do agrupamento taxonômico conduzido com a pesquisadora-chefe do CPJA (Fev 2012 - Jul 2013), consolidando projetos nas 6 linhas de pesquisa reais do portal e 3 blocos de navegação.</desc>
+  <defs>
+    <style>
+      .bg { fill: #f8fafc; }
+      .panel { fill: #ffffff; stroke: #cbd5e1; stroke-width: 1.5; }
+      .header-bg { fill: #0f2744; }
+      .title { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 22px; font-weight: 700; fill: #ffffff; }
+      .subtitle { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 400; fill: #cbd5e1; }
+      .badge-bg { fill: #1e3a5f; stroke: #38bdf8; stroke-width: 1; }
+      .badge-txt { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #e0f2fe; }
+      .sec-label { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #0f2744; letter-spacing: 0.6px; }
+      .card-head { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 13.5px; font-weight: 700; fill: #0f172a; }
+      .card-num { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 700; fill: #ffffff; }
+      .note { fill: #fef9c3; stroke: #eab308; stroke-width: 1; }
+      .note-blue { fill: #e0f2fe; stroke: #0284c7; stroke-width: 1; }
+      .note-txt { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #1e293b; }
+      .meta-txt { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 11.5px; fill: #475569; }
+      .foot-bg { fill: #f1f5f9; stroke: #cbd5e1; stroke-width: 1.5; }
+      .foot-title { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 13px; font-weight: 700; fill: #0f2744; }
+      .foot-txt { font-family: 'Source Sans 3', 'Segoe UI', Arial, sans-serif; font-size: 12px; fill: #334155; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect class="bg" x="0" y="0" width="1200" height="640" rx="8"/>
+
+  <!-- Header -->
+  <rect class="header-bg" x="0" y="0" width="1200" height="82" rx="8"/>
+  <rect class="header-bg" x="0" y="66" width="1200" height="16"/>
+  <text class="title" x="36" y="38">Agrupamento Taxonômico (Card Sorting) — CPJA (DIREITO GV)</text>
+  <text class="subtitle" x="36" y="61">Organização de conteúdo conduzida com a pesquisadora-chefe do CPJA • Fev 2012 – Jul 2013</text>
+  <rect class="badge-bg" x="952" y="24" width="212" height="32" rx="16"/>
+  <text class="badge-txt" x="1058" y="44" text-anchor="middle">6 Linhas de Pesquisa (2012/2013)</text>
+
+  <!-- Section label -->
+  <text class="sec-label" x="36" y="114">CONSOLIDAÇÃO TAXONÔMICA: PROJETOS AGRUPADOS NAS 6 LINHAS DE PESQUISA DO PORTAL</text>
+
+  <!-- Row 1: 3 Cards -->
+  <!-- Card 1 -->
+  <g transform="translate(36, 130)">
+    <rect class="panel" x="0" y="0" width="360" height="176" rx="8"/>
+    <rect fill="#0f2744" x="16" y="16" width="24" height="24" rx="4"/>
+    <text class="card-num" x="28" y="33" text-anchor="middle">01</text>
+    <text class="card-head" x="50" y="33">Violência e Segurança Pública</text>
+    <rect class="note" x="16" y="54" width="156" height="44" rx="4"/>
+    <text class="note-txt" x="24" y="73">Homicídio em 3 Regiões</text>
+    <text class="meta-txt" x="24" y="89">Guarulhos, Belém e Maceió</text>
+    <rect class="note" x="186" y="54" width="158" height="44" rx="4"/>
+    <text class="note-txt" x="194" y="73">Queixas Criminais</text>
+    <text class="meta-txt" x="194" y="89">Eficácia da justiça criminal</text>
+    <rect class="note-blue" x="16" y="110" width="328" height="48" rx="4"/>
+    <text class="note-txt" x="26" y="130">O Estado de Direito, violência e segurança pública</text>
+    <text class="meta-txt" x="26" y="147">Abas: Assista aos Eventos • Papers • Opiniões</text>
+  </g>
+
+  <!-- Card 2 -->
+  <g transform="translate(420, 130)">
+    <rect class="panel" x="0" y="0" width="360" height="176" rx="8"/>
+    <rect fill="#0f2744" x="16" y="16" width="24" height="24" rx="4"/>
+    <text class="card-num" x="28" y="33" text-anchor="middle">02</text>
+    <text class="card-head" x="50" y="33">Administração da Justiça</text>
+    <rect class="note" x="16" y="54" width="156" height="44" rx="4"/>
+    <text class="note-txt" x="24" y="73">ICJ Brasil (Trimestral)</text>
+    <text class="meta-txt" x="24" y="89">Confiança no Judiciário</text>
+    <rect class="note" x="186" y="54" width="158" height="44" rx="4"/>
+    <text class="note-txt" x="194" y="73">Gestão do Judiciário</text>
+    <text class="meta-txt" x="194" y="89">Estudos empíricos</text>
+    <rect class="note-blue" x="16" y="110" width="328" height="48" rx="4"/>
+    <text class="note-txt" x="26" y="130">Estado de Direito e administração da justiça</text>
+    <text class="meta-txt" x="26" y="147">Filtro anual (2012 / 2013) e download de relatórios</text>
+  </g>
+
+  <!-- Card 3 -->
+  <g transform="translate(804, 130)">
+    <rect class="panel" x="0" y="0" width="360" height="176" rx="8"/>
+    <rect fill="#0f2744" x="16" y="16" width="24" height="24" rx="4"/>
+    <text class="card-num" x="28" y="33" text-anchor="middle">03</text>
+    <text class="card-head" x="50" y="33">Meio Ambiente</text>
+    <rect class="note" x="16" y="54" width="156" height="44" rx="4"/>
+    <text class="note-txt" x="24" y="73">Ciclo RIO+20</text>
+    <text class="meta-txt" x="24" y="89">Seminários e acervo em vídeo</text>
+    <rect class="note" x="186" y="54" width="158" height="44" rx="4"/>
+    <text class="note-txt" x="194" y="73">Regulação Ambiental</text>
+    <text class="meta-txt" x="194" y="89">Políticas e pareceres</text>
+    <rect class="note-blue" x="16" y="110" width="328" height="48" rx="4"/>
+    <text class="note-txt" x="26" y="130">Estado de Direito e meio ambiente</text>
+    <text class="meta-txt" x="26" y="147">Integração entre pesquisas, eventos e papers</text>
+  </g>
+
+  <!-- Row 2: 3 Cards -->
+  <!-- Card 4 -->
+  <g transform="translate(36, 326)">
+    <rect class="panel" x="0" y="0" width="360" height="176" rx="8"/>
+    <rect fill="#0f2744" x="16" y="16" width="24" height="24" rx="4"/>
+    <text class="card-num" x="28" y="33" text-anchor="middle">04</text>
+    <text class="card-head" x="50" y="33">Acesso à Propriedade</text>
+    <rect class="note" x="16" y="54" width="156" height="44" rx="4"/>
+    <text class="note-txt" x="24" y="73">Estudos Fundiários</text>
+    <text class="meta-txt" x="24" y="89">Regularização e terra</text>
+    <rect class="note" x="186" y="54" width="158" height="44" rx="4"/>
+    <text class="note-txt" x="194" y="73">Direito à Moradia</text>
+    <text class="meta-txt" x="194" y="89">Pesquisa aplicada</text>
+    <rect class="note-blue" x="16" y="110" width="328" height="48" rx="4"/>
+    <text class="note-txt" x="26" y="130">Estado de Direito e acesso à propriedade</text>
+    <text class="meta-txt" x="26" y="147">Vínculo direto com pesquisador responsável e equipe</text>
+  </g>
+
+  <!-- Card 5 -->
+  <g transform="translate(420, 326)">
+    <rect class="panel" x="0" y="0" width="360" height="176" rx="8"/>
+    <rect fill="#0f2744" x="16" y="16" width="24" height="24" rx="4"/>
+    <text class="card-num" x="28" y="33" text-anchor="middle">05</text>
+    <text class="card-head" x="50" y="33">Acesso à Justiça</text>
+    <rect class="note" x="16" y="54" width="156" height="44" rx="4"/>
+    <text class="note-txt" x="24" y="73">Canais de Acesso</text>
+    <text class="meta-txt" x="24" y="89">Garantias e cidadania</text>
+    <rect class="note" x="186" y="54" width="158" height="44" rx="4"/>
+    <text class="note-txt" x="194" y="73">Diagnósticos Empíricos</text>
+    <text class="meta-txt" x="194" y="89">Relatórios e dados</text>
+    <rect class="note-blue" x="16" y="110" width="328" height="48" rx="4"/>
+    <text class="note-txt" x="26" y="130">Estado de Direito e acesso à Justiça</text>
+    <text class="meta-txt" x="26" y="147">Download direto de papers e relatórios em PDF</text>
+  </g>
+
+  <!-- Card 6 -->
+  <g transform="translate(804, 326)">
+    <rect class="panel" x="0" y="0" width="360" height="176" rx="8"/>
+    <rect fill="#0f2744" x="16" y="16" width="24" height="24" rx="4"/>
+    <text class="card-num" x="28" y="33" text-anchor="middle">06</text>
+    <text class="card-head" x="50" y="33">Sociedade Civil</text>
+    <rect class="note" x="16" y="54" width="156" height="44" rx="4"/>
+    <text class="note-txt" x="24" y="73">Transparência Pública</text>
+    <text class="meta-txt" x="24" y="89">Acesso à informação</text>
+    <rect class="note" x="186" y="54" width="158" height="44" rx="4"/>
+    <text class="note-txt" x="194" y="73">Debates Abertos</text>
+    <text class="meta-txt" x="194" y="89">Sociedade e instituições</text>
+    <rect class="note-blue" x="16" y="110" width="328" height="48" rx="4"/>
+    <text class="note-txt" x="26" y="130">Estado de Direito e sociedade civil</text>
+    <text class="meta-txt" x="26" y="147">Catalogação cruzada por linha temática e pesquisador</text>
+  </g>
+
+  <!-- Footer: 3 Architectural Decisions -->
+  <rect class="foot-bg" x="36" y="524" width="1128" height="92" rx="8"/>
+  <text class="foot-title" x="56" y="550">DECISÕES DE ARQUITETURA DERIVADAS DO AGRUPAMENTO</text>
+  <line x1="56" y1="560" x2="1144" y2="560" stroke="#cbd5e1" stroke-width="1"/>
+  <text class="foot-txt" x="56" y="582"><tspan font-weight="700" fill="#0f2744">1. Menu em 3 Blocos:</tspan> O Centro, Pesquisas e Mural.</text>
+  <text class="foot-txt" x="430" y="582"><tspan font-weight="700" fill="#0f2744">2. Pesquisador como Entidade:</tspan> Índice A–Z ligado às 6 linhas.</text>
+  <text class="foot-txt" x="830" y="582"><tspan font-weight="700" fill="#0f2744">3. PDF em 1 Clique:</tspan> Zero formulários intermediários.</text>
+  <text class="meta-txt" x="56" y="604">Reconstrução vetorial para documentação de portfólio — Tarcisio Bispo de Araujo</text>
+</svg>

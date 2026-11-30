@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>[Micro-case] — [Título com contexto] | Tarcisio Bispo</title>
+    <title>[Micro-case] — [Título com contexto] | Tarcisio Bispo de Araujo</title>
 
     <meta name="description" content="[Em 1 frase: o que foi resolvido + para quem + impacto].">
 
@@ -14,7 +14,7 @@
     <meta property="og:description" content="[Em 1 frase: problema + solução + impacto].">
     <meta property="og:image" content="../images/[cover].avif">
     <meta property="og:url" content="https://tarcisiobispo.github.io/portfolio/case-studies/[slug]/">
-    <meta property="og:site_name" content="Portfólio UX — Tarcisio Bispo">
+    <meta property="og:site_name" content="Portfólio UX — Tarcisio Bispo de Araujo">
     <meta property="og:locale" content="pt_BR">
 
     <!-- Twitter -->
@@ -28,12 +28,11 @@
 
     <!--Styling-->
     <link rel="stylesheet" href="../css/case-study-style.css">
-    <link rel="stylesheet" href="../css/nav.css">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/webp" href="/portfolio/favicon_uxproduct.webp">
-    <link rel="icon" type="image/png" href="/portfolio/favicon_uxproduct.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/portfolio/favicon_uxproduct.png">
+    <link rel="icon" type="image/webp" href="../favicon_uxproduct.webp">
+    <link rel="icon" type="image/png" href="../favicon_uxproduct.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="../favicon_uxproduct.png">
 
     <!--Google Fonts-->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -64,23 +63,13 @@
       "about": {
         "@type": "Thing",
         "name": "UX / Product Design",
-        "description": "[Tema: IA, Conversão, IA, Recrutamento, IA, etc.]"
+        "description": "[Tema: IA, Conversão, Recrutamento, etc.]"
       }
     }
     </script>
 
     <!-- Anti-flicker Theme Script (Execucao sincrona imediata) -->
-    <script>
-    (function(){
-      try {
-        var t = localStorage.getItem('theme');
-        if (!t && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
-          t = 'dark';
-        }
-        document.documentElement.setAttribute('data-theme', t || 'light');
-      } catch (e) {}
-    })();
-    </script>
+    <script src="../scripts/theme-init.js"></script>
 </head>
 
 <body>
@@ -171,6 +160,18 @@
         </header>
 
         <nav class="sticky-tools" aria-label="Ferramentas do artigo">
+            <button type="button" class="scan-mode-toggle-btn" id="scanModeToggle" aria-pressed="false" title="Alternar Modo Leitura Dinâmica para triagem executiva do RH em 3 minutos">
+                <span class="scan-mode-dot" aria-hidden="true"></span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <circle cx="12" cy="12" r="3"></circle>
+                    <path d="M3 7V5a2 2 0 0 1 2-2h2"></path>
+                    <path d="M17 3h2a2 2 0 0 1 2 2v2"></path>
+                    <path d="M21 17v2a2 2 0 0 1-2 2h-2"></path>
+                    <path d="M7 21H5a2 2 0 0 1-2-2v-2"></path>
+                </svg>
+                <span>Leitura Dinâmica (3 min)</span>
+                <span class="scan-mode-status" id="scanModeStatus">OFF</span>
+            </button>
             <details class="index-widget" id="indexWidget">
                 <summary aria-haspopup="listbox" aria-controls="index-list">
                     <svg class="icon-list" width="18" height="18" viewBox="0 0 24 24" fill="none"
@@ -178,7 +179,7 @@
                         <path d="M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01" stroke="currentColor"
                             stroke-width="2" stroke-linecap="round" stroke-linejoin="round"></path>
                     </svg>
-                    <span class="sr-only">Navegar neste estudo</span>
+                    <span>Navegar no Case</span>
                     <span class="reading-badge" aria-hidden="true">
                         <svg class="icon-clock" width="14" height="14" viewBox="0 0 24 24" fill="none"
                             xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -200,33 +201,15 @@
             </details>
         </nav>
 
-        <script>
-            document.querySelectorAll('.index-list a').forEach(function (link) {
-                link.addEventListener('click', function () {
-                    document.getElementById('indexWidget').open = false;
-                });
-            });
-            document.addEventListener('DOMContentLoaded', function () {
-                var article = document.querySelector('.case-content');
-                var badge = document.querySelector('.reading-time');
-                if (!article || !badge) return;
-                var text = article.textContent || '';
-                var words = (text.trim().match(/\S+/g) || []).length;
-                var wpm = 180;
-                var minutes = Math.max(1, Math.round(words / wpm));
-                badge.textContent = minutes + ' min';
-            });
-        </script>
-
         <div class="content-body">
-            <article class="case-content" style="max-width: var(--content-max-width, 1200px);">
+            <article class="case-content">
 
                 <h2><span class="underline-text">Teste dos 5 segundos</span></h2>
                 <p class="case-study-text">
                     Se alguém abrir esta página por 5 segundos, deve conseguir responder: o que foi feito, para quem,
                     qual problema, qual impacto.
                 </p>
-                <div class="result-grid" style="grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));">
+                <div class="result-grid result-grid-overview">
                     <div class="result-card">
                         <strong>O que foi entregue</strong>
                         <p class="case-study-text">[Ex: “Landing Page de candidatura + KV omnichannel + formulário
@@ -265,7 +248,7 @@
                     </div>
                     <div class="result-card">
                         <strong>Dor do usuário</strong>
-                        <p class="case-study-text">[1 frase clara. Ex: “Candidatar no celular era lento e confuso em
+                        <p class="case-study-text">[1 frase clara. Ex: “Candidatar-se no celular era lento e confuso em
                             rede móvel”.]</p>
                     </div>
                     <div class="result-card">
@@ -329,7 +312,7 @@
                 <h2 id="processo"><span class="underline-text">Processo (pensamento estratégico, não checklist)</span>
                 </h2>
                 <p class="case-study-text">
-                    [Aqui entra storytelling: o caminho, decisões e trade-offs. Foque no “por quê” do método e o que ele
+                    [Aqui entra storytelling: o caminho, decisões e trade-offs. Foque no “porquê” do método e no que ele
                     mudou no design.]
                 </p>
 
@@ -386,7 +369,7 @@
                     <div class="result-card">
                         <strong>[Métrica 2]</strong>
                         <p class="case-study-text">[Antes → Depois ou volume.]</p>
-                        <p class="case-study-text">Fonte: [..].</p>
+                        <p class="case-study-text">Fonte: [...].</p>
                     </div>
                     <div class="result-card">
                         <strong>[Métrica 3]</strong>
@@ -412,14 +395,13 @@
                     [3) Soft skills / colaboração / trade-offs e como isso evoluiu sua prática.]
                 </p>
 
-                <!-- cookie banner removed: site does not perform visitor tracking -->
-
             </article>
         </div>
 
     </main>
 
     <script src="../scripts/nav.js"></script>
+    <script src="../scripts/case-study.js"></script>
 
 </body>
 
