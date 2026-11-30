@@ -19,6 +19,7 @@
     margin-top: clamp(2.5rem, 5vw, 3.75rem);
     padding-top: 0;
     border-top: none;
+    scroll-margin-top: 148px;
 }
 
 .ce-section--first {
@@ -468,6 +469,10 @@
     .ce-compare,
     .ce-gallery-2 {
         grid-template-columns: 1fr;
+    }
+
+    .ce-section {
+        scroll-margin-top: 136px;
     }
 
     .ce-chapters {
