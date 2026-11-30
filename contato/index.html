@@ -187,6 +187,32 @@
             opacity: 1;
         }
 
+
+        .contact__copy-btn {
+            font-family: var(--font-family-sans);
+            font-size: 0.85rem;
+            font-weight: 600;
+            padding: 8px 16px;
+            min-height: 44px;
+            border-radius: 6px;
+            border: 1px solid var(--text-primary);
+            background: transparent;
+            color: var(--text-primary);
+            cursor: pointer;
+            transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+        }
+
+        .contact__copy-btn:hover {
+            background: var(--text-primary);
+            color: var(--bg-body, #ffffff);
+            border-color: var(--text-primary);
+        }
+
+        .contact__copy-btn:focus-visible {
+            outline: 2px solid var(--text-primary);
+            outline-offset: 2px;
+        }
+
         @media (min-width: 768px) {
             .contact__links {
                 flex-direction: row;
@@ -262,7 +288,7 @@
                 <h2 class="contact__label">E-mail</h2>
                 <div style="display:flex;flex-wrap:wrap;align-items:center;gap:12px;">
                     <a href="mailto:tarcisiobispodearaujo@gmail.com" class="contact__email" aria-label="Enviar e-mail para Tarcisio Bispo" data-tooltip="Enviar e-mail" style="text-decoration:underline;text-underline-offset:4px;">tarcisiobispodearaujo@gmail.com</a>
-                    <button type="button" id="copyEmailBtn" style="font-size:0.82rem;font-weight:600;padding:8px 14px;min-height:44px;border-radius:8px;border:1px solid var(--border-color);background:var(--bg-surface);color:var(--text-primary);cursor:pointer;">Copiar e-mail</button>
+                    <button type="button" id="copyEmailBtn" class="contact__copy-btn">Copiar e-mail</button>
                     <span id="copyEmailStatus" aria-live="polite" style="font-size:0.82rem;font-weight:600;color:var(--brand-accent-dark, var(--text-muted));"></span>
                 </div>
                 <script>
@@ -289,13 +315,6 @@
                             <path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/>
                         </svg>
                         LinkedIn
-                    </a>
-                    <a href="https://www.coroflot.com/tarcisio_bispo" target="_blank" rel="noopener noreferrer" class="contact__link" aria-label="Veja meu portfólio de designer no Coroflot" data-tooltip="Veja meu portfólio de designer (nova aba)">
-                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                            <rect x="2" y="7" width="20" height="14" rx="2" ry="2"></rect>
-                            <path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"></path>
-                        </svg>
-                        Coroflot
                     </a>
                 </div>
             </section>
