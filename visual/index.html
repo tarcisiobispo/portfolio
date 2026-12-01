@@ -624,6 +624,40 @@
                 ]
             },
             {
+                id: "portal-do-envelhecimento",
+                category: "branding",
+                categoryLabel: "Branding & Editorial",
+                year: "2026",
+                client: "Portal do Envelhecimento e Longeviver",
+                title: "Manual de Identidade Visual e Diretrizes WCAG 60+",
+                summary: "Reestruturação técnica de Brandbook em 11 pranchas unificando paleta cromática (HEX/RGB/CMYK), símbolo digital 1:1, tipografia Inter e regras de contraste para leitores 60+.",
+                cover: "../images/visual/portal-envelhecimento-brandbook-capa.png",
+                briefing: "Revisar e elevar o manual institucional do Portal do Envelhecimento e Longeviver para uso real em web e gráfica, eliminando inconsistências cromáticas e definindo critérios de acessibilidade compatíveis com o público longevo.",
+                direction: "Preservação integral do símbolo original (quatro figuras heterogêneas de mãos dadas em movimento) sobre um grid editorial limpo de alto contraste, com selos objetivos de aprovação/proibição e tokens tipográficos de alta legibilidade.",
+                process: "Auditoria completa do manual anterior com correção do Cinza Grafite oficial (#6D6F70), revisão de semáforos em fundos escuros e fotográficos, ajuste de redução mínima (32 px digital / 15 mm impresso), liberação do símbolo 1:1 para favicon/avatar e inclusão de tipografia e aplicações reais.",
+                specs: "Brandbook & Acessibilidade • Entregas: Manual completo em PDF (11 pranchas A4 paisagem) + Guia de contraste WCAG 2.1 AA.",
+                palette: ["#78B829", "#148ECF", "#F29200", "#6D6F70"],
+                caseUrl: "portal-do-envelhecimento-brandbook.pdf",
+                caseLabel: "Abrir Brandbook Completo (PDF)",
+                media: [
+                    {
+                        label: "Capa & Sumário",
+                        src: "../images/visual/portal-envelhecimento-brandbook-capa.png",
+                        caption: "Prancha 01: capa institucional limpa com símbolo oficial 1:1 e espectro cromático da marca."
+                    },
+                    {
+                        label: "Paleta & WCAG 60+",
+                        src: "../images/visual/portal-envelhecimento-paleta-wcag.png",
+                        caption: "Prancha 04: sistema cromático oficial corrigido (HEX/RGB/CMYK) e tabela de contraste WCAG 2.1 AA para leitura confortável."
+                    },
+                    {
+                        label: "Aplicações Reais",
+                        src: "../images/visual/portal-envelhecimento-aplicacoes.png",
+                        caption: "Prancha 11: aplicação em cabeçalho web (36 px), avatar social 1:1, rodapé escuro e diretrizes de integridade de contexto."
+                    }
+                ]
+            },
+            {
                 id: "fgv-protecao-dados",
                 category: "key-visual",
                 categoryLabel: "Key Visual",
@@ -888,7 +922,9 @@
 
             const linkWrap = document.getElementById("vaModalLinkWrap");
             if (item.caseUrl) {
-                linkWrap.innerHTML = '<a href="' + item.caseUrl + '" class="btn btn--primary va-modal-link">' + item.caseLabel + ' &rarr;</a>';
+                var isPdf = item.caseUrl.toLowerCase().endsWith('.pdf');
+                var extraAttrs = isPdf ? ' target="_blank" rel="noopener noreferrer"' : '';
+                linkWrap.innerHTML = '<a href="' + item.caseUrl + '" class="btn btn--primary va-modal-link"' + extraAttrs + '>' + item.caseLabel + ' &rarr;</a>';
             } else {
                 linkWrap.innerHTML = "";
             }
